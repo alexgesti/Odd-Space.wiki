@@ -23,6 +23,9 @@
 
 ## 2.1 Story
 
+### Introduction
+
+
 Long ago, humanity's research on space traveling advanced to the point where societies developed in diferent planets and even mid-space, space ships became the main transport and our story begins in one of the largest of them.
 
 Our main character is day-dreaming about his desired space pirate life, he sees himself as someone super powerfull and strong, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen.
@@ -33,6 +36,10 @@ The MC reunites wiht the ship's captain and after a few words he is ordered to c
 
 Moments after this accident the MC lands on something awfully hard and rusty, a few seconds pass until he realizes it's another ship, a very small, rusty and old ship, so he simply goes in to investigate it for a while until he arrives to the cockpit where he encounters an old, short and angry captain wich launches a beer botle straight up to the face of the MC knocking him at the instant.
 
+
+### Chapter 1
+
+
 After a long discusion with this captain they arrive at a sapce gas station where they begin speaking with an old friend of the captain wiht 10 beers at his side, he then proposes to our team that they should reunite his legendary armor and weapons to restore his long lost crew.
 
 The manager of the bar then offers to equip our team in exchange of some of the materials they bring back from their journey, but our captain is so drunk that he percieves the kitchens tools as weapons and armors, going to his ship equiped with a spatula and a pan.
@@ -40,6 +47,22 @@ The manager of the bar then offers to equip our team in exchange of some of the 
 After traveling for a while they arrive at a planet's dungeon, where the suposed "legendary sword" rests. In the dungeon our team is encountered wiht various enemies until they arrive to a large room with the seathed sword in the midle, our captain only takes the sheath, disposing the sword calling it useless piece of old metal.
 
 Before leaving the room a giant rat comes out of nowhere with a scar in the eye confusing our captain into thinking that the rat is some old pirate named "rat eye" and our team takes on the giant rat. After several hits without damaging the creature, this one leaves the battlefield, surprising the team.
+
+While they're about to enter the ship with their newly looted "treasure" our team encounters a poor looking girl trying to steal anything worth some coins of their ship, a combat initiates and this thieve doesn't even come close to hitting neither of the team's members with any skill, after some time she breaks down in tears and surrenders joining the team in exchange of practising combat skills and wiht the intention of stealing some treasures from them.
+
+When the new team arrives at the regular gas station the old captain and his drunk friend start arguing about the results of this adventure, not long after this starts they are already drinking together as if nothing happened talking about their new objective. Our MC and the new member are trading with the kitchen's manager as this one offers a job opportunity to the MC, take out the drunk customers to earn some coins.
+
+As he accepts the job our captain is about to leave without the team screaming that if they want to live adventures wiht him they must work on the ship too.
+
+### Chapter 2
+
+As our captain beggins explaining the team their new objective the name of the MC's captain comes across, then he reveals their objetive's location, arriving at a luxurious dock
+
+
+
+
+
+
 
 
 
