@@ -3,6 +3,7 @@
 
 1. Game pilars diagram.
 2. Narrative Structure.
+2.1 Story
 3. Controls.
 4. Gameplay Features.
 5. Maps.
@@ -11,3 +12,24 @@
 8. Buildings.
 9. Items stats.
 10. Quests and puzzles solved.
+
+
+
+# 1. Game pilars diagram.
+
+
+# 2. Narrative structure
+
+## 2.1 Story
+
+Long ago, humanity's research on space traveling advanced to the point where societies developed in diferent planets and even mid-space, space ships became the main transport and our story begins in one of the largest of them.
+
+Our main character starts day-dreaming about his desired space pirate life, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen, 
+
+
+
+
+
+
+
+
