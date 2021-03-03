@@ -25,7 +25,13 @@
 
 Long ago, humanity's research on space traveling advanced to the point where societies developed in diferent planets and even mid-space, space ships became the main transport and our story begins in one of the largest of them.
 
-Our main character starts day-dreaming about his desired space pirate life, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen, 
+Our main character is day-dreaming about his desired space pirate life, he sees himself as someone super powerfull and strong, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen.
+
+He is nowhere close to his own image as he is a young man, unathletic and lazy, he's actually one of the newest members of the crew so the worst tasks. While finishing cleaning up all the mess the crew left behind after dinner the kitchen's chef, a very charming and midle aged men, refers to him as "pawn" while ordering him to finish up fast because the capitain wants to see him.
+
+The MC reunites wiht the ship's captain and after a few words he is ordered to clean up the exterior engines with a special suit, letting him stick to walls so it can be easier to clean them. While on he is on it the ship suddently passes nearby an asteroid field, they do not put the ship in danger but none of the crew members seems to remember that the MC is cleaning the engine's exteriors, without realizing a rock crashes into the MC boot deactivating it and the other one simply slips, and now he is floating in space watching the ship go away in the distance.
+
+Moments after this accident the MC lands on something awfully hard and rusty, a few seconds pass until he realizes it's another ship, a very small, rusty and old ship, so he simply goes in to investigate it for a while until he arrives to the cockpit where he encounters an old, short and angry capitain wich launches a beer botle straight up to the face of the MC knocking him at the instant.
 
 
 
