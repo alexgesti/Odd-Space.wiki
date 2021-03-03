@@ -33,7 +33,11 @@ The MC reunites wiht the ship's captain and after a few words he is ordered to c
 
 Moments after this accident the MC lands on something awfully hard and rusty, a few seconds pass until he realizes it's another ship, a very small, rusty and old ship, so he simply goes in to investigate it for a while until he arrives to the cockpit where he encounters an old, short and angry capitain wich launches a beer botle straight up to the face of the MC knocking him at the instant.
 
+After a long discusion with this capitain they arrive at a sapce gas station where they begin speaking with an old friend of the capitain wiht 10 beers at his side, he then proposes to our team that they should reunite his legendary armor and weapons to restore his long lost crew.
 
+The manager of the bar then offers to equip our team in exchange of some of the materials they bring back from their journey, but our capitain is so drunk that he percieves the kitchens tools as weapons and armors, going to his ship equiped with a spatula and a pan.
+
+After traveling for a while they arrive at a planet's dungeon, where the suposed "legendary sword" rests.
 
 
 
