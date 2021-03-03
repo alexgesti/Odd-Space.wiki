@@ -52,7 +52,7 @@ While they're about to enter the ship with their newly looted "treasure" our tea
 
 When the new team arrives at the regular gas station the old captain and his drunk friend start arguing about the results of this adventure, not long after this starts they are already drinking together as if nothing happened talking about their new objective. Our MC and the new member are trading with the kitchen's manager as this one offers a job opportunity to the MC, take out the drunk customers to earn some coins.
 
-As he accepts the job our captain is about to leave without the team screaming that if they want to live adventures wiht him they must work on the ship too.
+As he accepts the job our captain is about to leave without the team, screaming that if they want to live adventures with him they must work on the ship too.
 
 ### Chapter 2
 
