@@ -1,9 +1,9 @@
 
 ## Index:
 
-1. Game pilars diagram.
-2. Narrative Structure.
-2.1 Story
+1. [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#1-game-pilars-diagram)
+2. [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)<br/>
+2.1 [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)
 3. Controls.
 4. Gameplay Features.
 5. Maps.
@@ -15,8 +15,9 @@
 
 
 
-# 1. Game pilars diagram.
-
+# 1. Game pilars diagram
+![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Game_pilars.png)
+> Diagram of the game pillars that we base our project on, with three characteristics of each one.
 
 # 2. Narrative structure
 
