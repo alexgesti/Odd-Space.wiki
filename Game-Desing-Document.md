@@ -56,7 +56,12 @@ As he accepts the job our captain is about to leave without the team, screaming 
 
 ### Chapter 2
 
-As our captain beggins explaining the team their new objective the name of the MC's captain comes across, then he reveals their objetive's location, arriving at a luxurious dock
+As our captain beggins explaining the team their new objective the name of the MC's captain comes across, then he reveals their objetive's location as they travel, arriving at a luxurious dock with elegant buildings and a huge amount of big ships as well as people celebrating their newest victories.
+
+Taking advantage of their small ship our team hides behind the huge one infiltrating inside without being seen, after some time they arrive at the captain's room, while searching important treasures to steal our captain finds a "great battle armor" this ends up being a thong, before getting away they end up being caught, before they beggin fighting the captain he starts laugthing at our team, criticizing the MC about him choosing his comrades, after a series of attacks the captain gives up as the laugthing is killing him and our team escapes "Victorious".
+
+After arriving at the bar the scene repeats as the old captain and his drunk friend start fighting again and end up drinking, this story ends with our team navigating the space once more as they live more bizarre adventures.
+
 
 
 
