@@ -62,14 +62,65 @@ Taking advantage of their small ship our team hides behind the huge one infiltra
 
 After arriving at the bar the scene repeats as the old captain and his drunk friend start fighting again and end up drinking, this story ends with our team navigating the space once more as they live more bizarre adventures.
 
+# 3. The game's controls
+
+### Battle controls:
 
 
 
+### World controls:
+
+
+### Menu navigation:
 
 
 
+# 4. Gameplay Features
 
 
+### Ship's features:
+
+- Gigantic stellar map where you can travel around freely.
+
+- You can only land in your objective's area or the bar itself.
+
+- While in your ship you may navigate around the menus and heal your team for the upcoming fights.
+
+
+### Bar features:
+
+- Here you can interact with various NPC or talk to your teamates.
+
+- The first NPC is the drunk friend, he will set your quests and objectives.
+
+- On the other side there's The Manager, he owns the place and will equip your team for the battles, both with new weapons and protection and healing related items in exchange of various materials.
+
+- You also can gather some fighting experience here fighting with countless irritating customers and sending them away for some rewards.
+
+
+### Dungeons
+
+- Inside a dungeon you control the whole team as one.
+
+- If you stay too close to an enemy they may attack you so be carefull.
+
+- Some chests may appear along your way fot the ultimate treasure, be sure to check for some new items.
+
+- Every dungeon has its tricks, solve puzles, defeat powerfull foes or deactivate the traps to keep advancing.
+
+
+### Combat
+
+- The game feature a clasic RPG turn-based combat sistem, make your actions count.
+
+- Everyone has its own pace, keep track of your team members speed and be carefull with the agile monsters.
+
+- Stamina is needed to perform some special skills, remember to keep track of it since it can only be recovered with some items.
+
+
+### Bestiary
+
+- This game presents a bestiary feature where you can keep track of your enemies info making you more likely to succed
 
 
 
