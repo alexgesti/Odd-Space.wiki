@@ -5,7 +5,7 @@
 2. [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)<br/>
 2.1 [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)
 3. [Controls.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#3-the-games-controls)
-4. Gameplay Features.
+4. [Gameplay Features.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#4-gameplay-features)
 5. Maps.
 6. Units.
 7. AI.
