@@ -6,12 +6,12 @@
 2.1 [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)
 3. [Controls.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#3-the-games-controls)
 4. [Gameplay Features.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#4-gameplay-features)
-5. [Maps.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#5maps)
-6. [Units.]()
-7. [AI.]()
-8. [Buildings.]()
-9. [Items stats.]()
-10. [Quests and puzzles solved.]()
+5. [Maps.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#5-maps)
+6. [Units.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#6-units)
+7. [AI.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#7-ai)
+8. [Buildings.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#8-buildings)
+9. [Items stats.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#9-items-stats)
+10. [Quests and puzzles solved.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#10-quests-and-puzzles-solved)
 
 
 
