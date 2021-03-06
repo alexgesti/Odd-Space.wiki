@@ -64,15 +64,6 @@ After arriving at the bar the scene repeats as the old captain and his drunk fri
 
 # 3. The game's controls
 
-### Battle controls:
-
-
-
-### World controls:
-
-
-### Menu navigation:
-
 
 
 # 4. Gameplay Features
@@ -120,7 +111,7 @@ After arriving at the bar the scene repeats as the old captain and his drunk fri
 
 ### Bestiary
 
-- This game presents a bestiary feature where you can keep track of your enemies info making you more likely to succed
+- This game presents a bestiary feature where you can keep track of your enemies info such as their defense parameters, attack values or their total health points value as well as a list of skills they may use against you, making you more likely to succeed.
 
 
 
