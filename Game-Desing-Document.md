@@ -114,7 +114,7 @@ After arriving at the bar the scene repeats as the old captain and his drunk fri
 - This game presents a bestiary feature where you can keep track of your enemies info at all times such as their defense parameters, attack values or their total health points as well as a list of skills they may use against you, making you more likely to succeed.
 
 
-
+# 5.Maps
 
 
 
