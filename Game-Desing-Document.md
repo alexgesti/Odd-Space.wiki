@@ -54,17 +54,19 @@ Our game is optimized for both keyboard and gamepad. For this reason, we offer p
 
 In the gamepad's case, we give the following set of buttons:
 
-![Gamepad controlls]()
+![Gamepad controlls](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Gamepad_preset.png)
 >Gamepad Controlls
 
 <br/>
 
 For keyboard, we propose 2 different predefined sets of keys that you can choose between in the pause menu (the first one is selected by default). These presets are the following:
 
-![Keyboard preset 1]()
+![Keyboard preset 1](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Keyboard_preset.png)
 >Keyboard preset 1
 
-![Keyboard preset 2]()
+<br/>
+
+![Keyboard preset 2](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Keyboard_preset_2.png)
 >Keyboard preset 2
 
 <br/>
