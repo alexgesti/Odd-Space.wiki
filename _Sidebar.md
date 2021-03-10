@@ -18,8 +18,19 @@
 
 
 3. [Tech Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Tech-Design-Document)
+
+
 4. [Production Plan](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan)
+
+
 5. [GUI Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document)
+
+
 6. [Art Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible)
+
+
 7. [Audio Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible)
+
+
 8. [QA Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow)
+
