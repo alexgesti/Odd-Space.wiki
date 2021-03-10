@@ -121,7 +121,13 @@ After arriving at the bar the scene repeats as the old captain and his drunk fri
 
 # 6. Units.
 
+### Player's Team:
 
+- Main character
+
+- Old Captain:
+
+. Mainly focuses on suport habilities
 
 # 7. AI.
 
@@ -136,4 +142,3 @@ After arriving at the bar the scene repeats as the old captain and his drunk fri
 
 
 # 10. Quests and puzzles solved.
-
