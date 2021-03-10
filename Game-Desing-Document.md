@@ -1,20 +1,4 @@
 
-## Index:
-
-1. [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#1-game-pilars-diagram)
-2. [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)<br/>
-2.1 [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)
-3. [Controls.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#3-the-games-controls)
-4. [Gameplay Features.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#4-gameplay-features)
-5. [Maps.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#5-maps)
-6. [Units.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#6-units)
-7. [AI.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#7-ai)
-8. [Buildings.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#8-buildings)
-9. [Items stats.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#9-items-stats)
-10. [Quests and puzzles solved.](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#10-quests-and-puzzles-solved)
-
-
-
 # 1. Game pilars diagram
 ![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Game_pilars.png)
 > Diagram of the game pillars that we base our project on, with three characteristics of each one.
@@ -64,7 +48,28 @@ After arriving at the bar the scene repeats as the old captain and his drunk fri
 
 # 3. The game's controls
 
+Our game is optimized for both keyboard and gamepad. For this reason, we offer predefined controlls for the game.
 
+<br/>
+
+In the gamepad's case, we give the following set of buttons:
+
+![Gamepad controlls]()
+>Gamepad Controlls
+
+<br/>
+
+For keyboard, we propose 2 different predefined sets of keys that you can choose between in the pause menu (the first one is selected by default). These presets are the following:
+
+![Keyboard preset 1]()
+>Keyboard preset 1
+
+![Keyboard preset 2]()
+>Keyboard preset 2
+
+<br/>
+
+These controlls can be fully modified by the player anytime if he/she does not like them.
 
 # 4. Gameplay Features
 
