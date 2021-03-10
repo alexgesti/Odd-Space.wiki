@@ -5,39 +5,39 @@ A general caledar that shows every important event on the development process. I
 ### March
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-07***|TODO|**_Sprint_**|TODO|TODO|TODO|TODO|TODO|
-|***08-14***|TODO|TODO|TODO|TODO|**_Sprint_**|TODO|Concept Discovery Deadline|
-|***15-21***|TODO|Pitch Presentation|TODO|TODO|TODO|TODO|TODO|
-|***22-28***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***29-31***|TODO|TODO|TODO|||||
+|***01-07***|_**Start Preproduction**_|**Sprint**|-|-|-|-|-|
+|***08-14***|-|-|Prod. Plan|-|**Sprint**|-|`Concept Discovery Deadline`|
+|***15-21***|-|Pitch Presentation / **_Finish Preproduction_**|**_Start Production_**|-|-|-|-|
+|***22-28***|-|-|-|-|-|-|-|
+|***29-31***|-|-|-|||||
 
 ### April
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-04***||||TODO|TODO|TODO|TODO|
-|***05-11***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***12-18***|TODO|TODO|TODO|TODO|TODO|TODO|Vertical Slice Deadline|
-|***19-25***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***26-30***|TODO|TODO|TODO|TODO|TODO|||
+|***01-04***||||-|-|-|-|
+|***05-11***|-|-|-|-|-|-|-|
+|***12-18***|-|-|-|-|-|-|`Vertical Slice Deadline`|
+|***19-25***|-|-|-|-|-|-|-|
+|***26-30***|-|-|-|-|-|||
 
 ### May
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-02***||||||TODO|TODO|
-|***03-09***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***10-16***|TODO|TODO|TODO|TODO|TODO|TODO|Alpha Deadline|
-|***17-23***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***26-30***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***31***|TODO|||||||
+|***01-02***||||||-|-|
+|***03-09***|-|-|-|-|-|-|-|
+|***10-16***|-|-|-|-|-|-|`Alpha Deadline`|
+|***17-23***|-|-|-|-|-|-|-|
+|***26-30***|-|-|-|-|-|-|-|
+|***31***|-|||||||
 
 ### June
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-06***||TODO|TODO|Gold Deadline|TODO|TODO|TODO|
-|***07-13***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***14-20***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***21-27***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***28-30***|TODO|TODO|TODO|||||
+|***01-06***||-|-|`Gold Deadline` / **_Finish Production_**|**_Start Postproduction_**|-|-|
+|***07-13***|-|-|-|-|-|-|-|
+|***14-20***|-|-|-|-|-|-|-|
+|***21-27***|-|-|-|-|-|-|-|
+|***28-30***|-|-|-|||||
 
 <br/><br/>
 
