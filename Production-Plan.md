@@ -1,13 +1,13 @@
-# Index:
-
 # **General Calendar of Work**
+
+A general caledar that shows every important event on the development process. It includes deadlines, meetings and any major occurrence along the making of the project.
 
 ### March
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-07***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
-|***08-14***|TODO|TODO|TODO|TODO|TODO|TODO|Concept Discovery Deadline|
-|***15-21***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
+|***01-07***|TODO|**_Sprint_**|TODO|TODO|TODO|TODO|TODO|
+|***08-14***|TODO|TODO|TODO|TODO|**_Sprint_**|TODO|Concept Discovery Deadline|
+|***15-21***|TODO|Pitch Presentation|TODO|TODO|TODO|TODO|TODO|
 |***22-28***|TODO|TODO|TODO|TODO|TODO|TODO|TODO|
 |***29-31***|TODO|TODO|TODO|||||
 
@@ -41,7 +41,10 @@
 
 <br/><br/>
 
-# Record of the meetings
+# Record of the Meetings
+
+A record of every sprint and meeting that takes place within the team.
+
 ### ***Meeting 01 - Sprint***
 - Date: 16/02/2021
 
@@ -155,7 +158,7 @@
 <br/>
 
 ### ***Meeting 05 - Sprint***
-- Date: 28/02/2021
+- Date: 02/03/2021
 
 - Outcome:
 
@@ -175,7 +178,7 @@
 
   - Type: sprint
 
-  - Date: 11-12/03/2021
+  - Date: 12/03/2021
 
   - Expected outcome:
 
@@ -186,6 +189,8 @@
 <br/><br/>
 
 # Risk and Contingency List
+
+Any problem that we may find thought the evolution of the game, indicating why it could happen, how it would affect the development process, and how we should proceed in order to solve it.
 
 |Risk|Effect|Trigger|Probability(1-5)|Impact(1-5)|Contingency Plan|
 |---|---|---|---|---|---|
