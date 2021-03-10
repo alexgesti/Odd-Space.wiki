@@ -4,9 +4,9 @@
 2. [Game Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document)
 
 
-    - [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#1-game-pilars-diagram)
-    - [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)<br/>
-      - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/_edit#2-narrative-structure)
+    - [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/#1-game-pilars-diagram)
+    - [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#21-story)<br/>
+      - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/#2-narrative-structure)
     - [Controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#3-the-games-controls)
     - [Gameplay Features](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#4-gameplay-features)
     - [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#5-maps)
@@ -22,6 +22,9 @@
 
 4. [Production Plan](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan)
 
+    - [General Calendar of Work](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#general-calendar-of-work)
+    - [Record of the Meetings](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#record-of-the-meetings)
+    - [Risk and Contingency List](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#risk-and-contingency-list)
 
 5. [GUI Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document)
 
