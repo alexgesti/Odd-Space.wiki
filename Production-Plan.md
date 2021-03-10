@@ -2,10 +2,18 @@
 
 A general caledar that shows every important event on the development process. It includes deadlines, meetings and any major occurrence along the making of the project.
 
+### February
+|***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|***01-07***|-|-|-|-|-|-|-|
+|***08-14***|-|-|-|-|-|-|-|
+|***15-21***|-|_**Start Preproduction**_ / **Sprint**|-|-|-|-|-|
+|***22-28***|-|-|**Sprint**|-|-|-|**Sprint**|
+
 ### March
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-07***|_**Start Preproduction**_|**Sprint**|-|-|-|-|-|
+|***01-07***|-|**Sprint**|-|-|-|-|-|
 |***08-14***|-|-|Prod. Plan|-|**Sprint**|-|`Concept Discovery Deadline`|
 |***15-21***|-|Pitch Presentation / **_Finish Preproduction_**|**_Start Production_**|-|-|-|-|
 |***22-28***|-|-|-|-|-|-|-|
