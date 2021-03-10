@@ -196,6 +196,10 @@ A record of every sprint and meeting that takes place within the team.
 
 <br/><br/>
 
+# Average Estimation Deviation
+
+<br/><br/>
+
 # Risk and Contingency List
 
 Any problem that we may find thought the evolution of the game, indicating why it could happen, how it would affect the development process, and how we should proceed in order to solve it.
