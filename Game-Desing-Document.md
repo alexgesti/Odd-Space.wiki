@@ -128,9 +128,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 # 6. Units.
 
-### Player's Team:
-
-- Main character:
+## Main character:
 
 - Mainly focused on damage dealing
 
@@ -138,7 +136,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 - Normal attacks deal extra damage 
 
-- Old Captain:
+## Old Captain:
 
 . Mainly focuses on suport habilities such as:
 
