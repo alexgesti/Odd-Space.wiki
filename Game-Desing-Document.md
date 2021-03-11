@@ -130,11 +130,25 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 ### Player's Team:
 
-- Main character
+- Main character:
+
+- Mainly focused on damage dealing
+
+- Special Skills to deal AoE damage
+
+- Normal attacks deal extra damage 
 
 - Old Captain:
 
-. Mainly focuses on suport habilities
+. Mainly focuses on suport habilities such as:
+
+- Healing the team
+
+- Encouraging the player to deal more damage 
+
+- Defensive skills to recieve less damage
+
+- Single target damage skills
 
 # 7. AI.
 
