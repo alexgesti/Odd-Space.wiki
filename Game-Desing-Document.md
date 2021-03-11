@@ -150,6 +150,14 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 # 10. Quests and puzzles solved.
 
+### Quick guide before reading the maps
+
+- Objects marked in blue block the player's way
+- Objects in red represent the expected route to complete the scene
+- Objects in white represent optional routes, usually leading to a secret room or chest
+- Objects in green mark interactuable objects, be it doors, levers or chests
+
+
 - Scene 1
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_1.png)
