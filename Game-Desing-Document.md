@@ -3,6 +3,8 @@
 ![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Game_pilars.png)
 > Diagram of the game pillars that we base our project on, with three characteristics of each one.
 
+*NEED TO BE EXPLAINED*
+
 # 2. Narrative structure
 
 ## 2.1 Story
@@ -126,7 +128,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 
 
-# 6. Units.
+# 6. Units
 
 ## Main character:
 
@@ -138,7 +140,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 ## Old Captain:
 
-. Mainly focuses on suport habilities such as:
+- Mainly focuses on suport habilities such as:
 
 - Healing the team
 
