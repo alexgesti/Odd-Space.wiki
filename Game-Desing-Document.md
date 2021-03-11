@@ -175,29 +175,44 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 ##  Scene 1
 
+In this scene the player appears in the "Spawn room kitchen" at the bottom left of the screen, after a dialog with the chef he is sent to clean the outer engines with a special suit, here you have complete control of the character's movement and you can go to the "general lunch room" but the objective is to go to the "Maintenance room" located at the right of the scene accesible through the small "maintenance hallway" sorting some of the pipes in the way.
+
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_1.png)
 
 ##  Scene 2
+
+What follows here is a cutscene where the character automaticly moves from the bottom left to the upper middle of the scene with the special suit ready to go clean the outer engines tied up in a rope, some barrels and unaccesible stair decorate the scenenary.
+
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_2.png)
 
 ##  Scene 3
 
+Next up the player finds himself on board of an small,old,rusty ship, appearing from the upper middle region of the scene the player must go to the "Acces to control room", some broken stairs as well as beer barrels and broken boxes block the player from going to other regions of the ship. There's also a closed trapdoor wich leads to the ship's rooms.
+
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_3.png)
 
 ##  Scene 3.2
+
+Once inside the "command room" the player may interact with the old captain to triger a cutscene where he will be wounded with a beer bottle
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_3_2.png)
 
 ##  Scene 4
 
+The player awakes inside the "command room" and exits the ship to find himself on a small ateroid with a gas station and a bar, the player cannot fall of the scenary, instead has to interact with the "bar's entrance" to enter the bar.
+
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_4.png)
 
 ##  Scene 5
 
+Once inside the bar the player gets called to the "batender's location" after some talk the player sees the old captain and his friend drinking in the "captin's drunk friend location", here the player will recieve his main quest, after completing it and returning to the bar the bartender will offer a job for the main character. Some tables and chairs full of drunk people decorate the scene as well as the bar full of beer and wine bottles and there's a blocked kitchen door too.
+
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_5.png)
 
 ##  Scene 6
+
+Upon leaving through the "bar's exit" and "team's ship entrance" seen in previous scenes the player will find himself at the main star map, starting from the "bar's location" the player must find the "landing zone" in the "abandoned planet location" going through some "asteroid fields orbiting the abandoned planet" and "space junk", if the player were to explore around this giant map he can find the "luxurious docks" in the upper right as well as some "spaceships passing by" in the upper left section of the map thus blocking his way into the "outer space non accesible regions", this regions can be found in all directions blocking the player from going to far away from his main objective.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_6.png)
 
