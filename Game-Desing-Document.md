@@ -221,3 +221,14 @@ Upon leaving through the "bar's exit" and "team's ship entrance" seen in previou
 ##  Scene 7
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_7.png)
+
+## Scene 8
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_8.png)
+
+## Scene 8.2
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_8_2.png)
+
+
+
