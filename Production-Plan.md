@@ -241,10 +241,15 @@ Therefore, we use this for every area (Production, Design, Art and Programming).
 
 |Risk|Effect|Trigger|Probability(1-5)|Impact(1-5)|Contingency Plan|
 |---|---|---|:-:|:-:|---|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Quest doesn't make sense in the game's story|Players may not want to complete it and quit the game|Making quests for pure grinding and not justifing them well|2|2|Give the player a special reward or a little NPC dialogue after completing the quest|
+|Ideas are too ambitious|Team is not able to pull of every feature of the game or complete the whole story|Being too motivated and not considering how much time we have  to develop the project|5|2-4 (depends on the stage of the game's development)|Deleting some of the ideas, reducing the size of the game and adating everything to the game's plot|
+|Levels look empty/oversaturated|How does it effect the development of the game?|What would make this risk appear?|1|2|How can we solve this problem if it appears?|
+|Puzzles are too hard or easy|How does it effect the development of the game?|What would make this risk appear?|2|3|How can we solve this problem if it appears?|
+|Argumental incoherence|How does it effect the development of the game?|What would make this risk appear?|2|3|How can we solve this problem if it appears?|
+|Dialogs are too long|How does it effect the development of the game?|What would make this risk appear?|3|3|How can we solve this problem if it appears?|
+|UI looks confusing or too complex|How does it effect the development of the game?|What would make this risk appear?|2|4|How can we solve this problem if it appears?|
+|Dificulty curve isn't well ballanced|How does it effect the development of the game?|What would make this risk appear?|3|4|How can we solve this problem if it appears?|
+|AI are too hard/easy to beat|How does it effect the development of the game?|What would make this risk appear?|4|5|How can we solve this problem if it appears?|
 
 <br/><br/>
 
@@ -256,6 +261,11 @@ Therefore, we use this for every area (Production, Design, Art and Programming).
 |Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
 |Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
 |Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
 
 <br/><br/>
 
@@ -263,6 +273,16 @@ Therefore, we use this for every area (Production, Design, Art and Programming).
 
 |Risk|Effect|Trigger|Probability(1-5)|Impact(1-5)|Contingency Plan|
 |---|---|---|:-:|:-:|---|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
 |Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
 |Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
 |Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
