@@ -1,3 +1,5 @@
+- Todo: revisar escenas mazmorra, ratas murcielagos y borrachos, imagenes mapeado edificios, escribir items: cerveza xxx revive, comida recupera HP bebida recupera Stamina
+
 
 # 1. Game pilars diagram
 ![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Game_pilars.png)
