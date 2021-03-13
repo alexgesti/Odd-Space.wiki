@@ -341,7 +341,7 @@ In this scene the player appears in the "Spawn room kitchen" at the bottom left 
 
 ##  Scene 2
 
-What follows here is a cutscene where the character automaticly moves from the bottom left to the upper middle of the scene with the special suit ready to go clean the outer engines tied up in a rope, some barrels and unaccesible stair decorate the scenenary.
+In this scene the player must move from the bottom left to the upper middle of the scene with the special suit ready to go clean the outer engines tied up in a rope, some barrels and unaccesible stair decorate the scenenary.
 
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_2.png)
