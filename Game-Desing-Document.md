@@ -182,17 +182,62 @@ Several years have passed since this old captain stood foot in a battleground, h
 With a bast experience on the field he can barelly fight anymore so he focuses on suporting his teammates raising their spirits, his abilities consist in improving the team's overall stats such as ATK, DEF or SPL but he can also deal a medium amount of damage to single targets and inflicting debuffs to his enemies lowering their stats.
 
 
-
 ## Stats
+
+Main character stats:
+
+HP:    15
+SP:    10
+ATK:    6
+DEF:    3
+SPL:    5
+SPD:    7
+AGL:    8
+LCK:    2
+
+Old captain stats:
+
+HP:    20
+SP:    16
+ATK:    3
+DEF:    6
+SPL:    5
+SPD:    3
+AGL:    2
+LCK:    1
 
 
 
 
 ## Special abilities
 
+### Main character
 
+On lvl 2:
 
+- Lucky slash, a standard slash with a boost to critical hit chance, costs 2 SP.
 
+On lvl 4:
+
+- Spatula-boomerang, Area of effect damage dealing skill, deals light damage to all enemies, costs 4 SP.
+
+- Light recovery, the user heals himself for 10% of his max HP, costs 3 SP.
+
+On lvl 7:
+
+- Steal, heavy damage to a single target from affar with a chance to steal an item, costs 8 SP.
+
+On lvl 9:
+
+- Triple spatula, Heavy damage to a maximun of 3 enemies but it deals damage to self, costs 10 SP an 10% of max HP.
+
+### Old captain
+
+-
+
+-
+
+-
 
 # 7. AI.
 
