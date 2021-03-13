@@ -249,20 +249,20 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 - Objects in green mark interactuable objects, be it doors, levers or chests
 
 
-##  Scene 1
+##  Scene 1 - Fancy Ship: Kitchen
 
 In this scene the player appears in the "Spawn room kitchen" at the bottom left of the screen, after a dialog with the chef he is sent to clean the outer engines with a special suit, here you have complete control of the character's movement and you can go to the "general lunch room" but the objective is to go to the "Maintenance room" located at the right of the scene accesible through the small "maintenance hallway" sorting some of the pipes in the way.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_1.png)
 
-##  Scene 2
+##  Scene 2 - Fancy Ship: Ship's main deck
 
 In this scene the player must move from the bottom left to the upper middle of the scene with the special suit ready to go clean the outer engines tied up in a rope, some barrels and unaccesible stair decorate the scenenary.
 
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_2.png)
 
-##  Scene 3
+##  Scene 3 - 
 
 Next up the player finds himself on board of an small,old,rusty ship, appearing from the upper middle region of the scene the player must go to the "Acces to control room", some broken stairs as well as beer barrels and broken boxes block the player from going to other regions of the ship. There's also a closed trapdoor wich leads to the ship's rooms.
 
