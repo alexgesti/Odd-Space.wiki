@@ -34,25 +34,25 @@ Odd Space is an RPG with a top down view, where our protagonist has to go throug
 - Programmer: [Òscar Canales](https://github.com/Osvak), [Raul Cano](https://github.com/ercanon), [Carles Garriga](https://github.com/FireAlfa), [Pol Pallarés](https://github.com/Zeta115)
 
 # Technical Goals
-- ### Top-Down Tile maps
-- ### Turn based combat
-- ### Friendly UI
-- ### Basic AI
-- ### Different worlds to explore
-- ### Animated Cutscenes
-- ### Dungeons with mini challenges
-- ### Particle System
-- ### Scripted Dialogs
-- ### Inventory System
-- ### Scripted Battles
-- ### Random Encounters
+- #### Top-Down Tile maps
+- #### Turn based combat
+- #### Friendly UI
+- #### Basic AI
+- #### Different worlds to explore
+- #### Animated Cutscenes
+- #### Dungeons with mini challenges
+- #### Particle System
+- #### Scripted Dialogs
+- #### Inventory System
+- #### Scripted Battles
+- #### Random Encounters
   To ensure that anyone can enjoy Odd Space, without being too difficult, we had the idea of having random encounters in specific locations so the player can grind levels if they can not progress in the game  properly. It also solves the problem of players going straight forward to finish the game, creating an artificial obstacle in the path. This is the logic behind the loop of this type of combats:
 
 
 ![Random Encounters](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/TDD/RNG_encounters.png)
 
 
-- ### Artificial Intelligence
+- #### Artificial Intelligence
 For the enemies we developed a basic AI loop depending on their health
 
 ![AI](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/TDD/Enem_%20ai.png)
