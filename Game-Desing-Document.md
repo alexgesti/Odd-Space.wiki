@@ -166,25 +166,33 @@ a
 
 # 6. Units
 
-## Main character:
+## Team members description
 
-- Mainly focused on damage dealing
+### Main character
 
-- Special Skills to deal AoE damage
+Growing up in a problematic neighborhood were being asaulted was at the order of the day, our little adventurer had to train himself in the offensive martial arts to survive, after joining the pirates he kept practising new moves to impress the ladies without any results to this day as he would always end up failing, he has great ambitions of his own but little to offer in a real combat situation.
 
-- Normal attacks deal extra damage 
+Mainly focused on damage dealing and scaping death, he uses a set of variant light weapons known as "spatulas" for his attacks, over the years he has been practising his combat moves but he has never been in a battle of his own, he has created his own set of moves to deal major damage to a single target or a medium amount of damage affecting more than one target.
 
-## Old Captain:
+### The old captain
 
-- Mainly focuses on suport habilities such as:
+Several years have passed since this old captain stood foot in a battleground, his defensive traits let him stand his ground when it comes to recieve damage and protecting his teamates, long ago he could have been in the largest crew among the galaxy but for now he mainly goes to the bar to drink with an old friend to talk about the long past glory days.
 
-- Healing the team
 
-- Encouraging the player to deal more damage 
+With a bast experience on the field he can barelly fight anymore so he focuses on suporting his teammates raising their spirits, his abilities consist in improving the team's overall stats such as ATK, DEF or SPL but he can also deal a medium amount of damage to single targets and inflicting debuffs to his enemies lowering their stats.
 
-- Defensive skills to recieve less damage
 
-- Single target damage skills
+
+## Stats
+
+
+
+
+## Special abilities
+
+
+
+
 
 # 7. AI.
 
