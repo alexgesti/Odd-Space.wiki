@@ -1,5 +1,5 @@
 # 1. Game pilars diagram
-![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Game_pilars.png)
+![Game Pilars](https://github.com/alexgesti/PROYECTO-2/tree/main/docs/Wiki_Resources/GDD/game_pilars.png)
 > Diagram of the game pillars that we base our project on, with three characteristics of each one.
 
 # 2. Narrative structure
