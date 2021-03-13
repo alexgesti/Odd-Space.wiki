@@ -6,7 +6,7 @@
 
     - [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/#1-game-pilars-diagram)
     - [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#21-story)<br/>
-      - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/#2-narrative-structure)
+    - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/#2-narrative-structure)
     - [Controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#3-the-games-controls)
     - [Gameplay Features](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#4-gameplay-features)
     - [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#5-maps)
