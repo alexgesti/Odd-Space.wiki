@@ -19,6 +19,14 @@
 
 3. [Technical Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document)
 
+   - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#introduction)
+   - [Technical Goals](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#technical-goals)
+   - [Code Style](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#code-style)
+   - [Third Party Tools](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#third-party-tools)
+   - [External Libraries](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#external-libraries)
+   - [Performance Budget](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#performance-budget)
+   - [Build Delivery Method](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#build-delivery-method)
+   - [Version List](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#version-list)
 
 4. [Production Plan](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan)
 
