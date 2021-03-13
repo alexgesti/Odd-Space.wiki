@@ -94,7 +94,7 @@ a
 - Stamina is needed to perform some special skills, remember to keep track of it since it can only be recovered with some items.
 
 
-### Random and Scripted Encounters:
+### Random and Scripted Encounters
 
 - The game contains are scripted battles, like the boss battles.
 
@@ -126,7 +126,7 @@ a
 - To make this experience more cinematic there are some cutscenes through the game that will explain the narrative in a better way.
 
 
-### Ship's features:
+### Ship features
 
 - Gigantic stellar map where you can travel around freely.
 
@@ -135,7 +135,7 @@ a
 - While in your ship you may navigate around the menus and heal your team for the upcoming fights.
 
 
-### Bar features:
+### Bar features
 
 - Here you can interact with various NPC or talk to your teamates.
 
