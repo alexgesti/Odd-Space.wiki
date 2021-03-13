@@ -17,7 +17,7 @@
     - [Quests and puzzles solved](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#10-quests-and-puzzles-solved)
 
 
-3. [Tech Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Tech-Design-Document)
+3. [Technical Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document)
 
 
 4. [Production Plan](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan)
