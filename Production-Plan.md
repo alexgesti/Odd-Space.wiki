@@ -35,7 +35,7 @@ A general caledar that shows every important event on the development process. I
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |***01-07***|-|**Sprint**|-|-|-|-|-|
-|***08-14***|-|-|Prod. Plan|-|**Sprint**|-|`Concept Discovery Deadline`|
+|***08-14***|-|-|-|-|**Sprint**|Prod. Plan / TDD|`Concept Discovery Deadline`|
 |***15-21***|-|Pitch Presentation / **_Finish Preproduction_**|**_Start Production_**|-|-|-|-|
 |***22-28***|-|-|-|-|-|-|-|
 |***29-31***|-|-|-|||||
