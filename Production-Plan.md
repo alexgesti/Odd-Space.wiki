@@ -292,15 +292,14 @@ Therefore, we use this for every area (Production, Design, Art and Programming).
 
 |Risk|Effect|Trigger|Probability(1-5)|Impact(1-5)|Contingency Plan|
 |---|---|---|:-:|:-:|---|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
-|Definition of the risk|How does it effect the development of the game?|What would make this risk appear?|Probability of the risk appearing|How much would it affect on the development?|How can we solve this problem if it appears?|
+|Audios volume is too high|Game sounds, by default, would be too loud and that could annoy the player|Not checking loudness before implementing the sounds|4|1|The artist should find a way to lower the volume without distorting the audios|
+|File is too heavy|If this occurs continuously, the game's weight could surpass the stablished limit of Ram memory usage (256mb)|Having big files with a lot of content on them|2|2|Dividie the content of the files in various ones or finding an online compressor that lowers the size of the file without it losing too much quality|
+|Sprite sizes are incoherent/don't match the maps size|Artist would have to change the sprites, and that takes time|Not checking sprite izes and choosing them just for their looks|2|2|Resize the sprites if posible or find new ones|
+|Typografy is hard to read|Dialogs would be illegible and players would not read them|Having a typography that is too small or complex (with serifs)|1|2|Find a new thypography, ideally a sans-serif one|
+|Sprites/animations take too long to create|Less time to do other tasks|Thinking we are able to do a big part of the art ourselfs|3|4|Find sprites online to reduce work|
+|Art or music styles are different between scenes|Artist would have to spend time, that we don't have, solving this issue|Using art and audios from different sources that don't match up|3|4|Find new files that blend correctly with what we already have or justify the change with lore|
+|Some element atracts player's attention unwantedly|That element should be modified by the artist|Having a sprite that stands out in a scene and not noticing it|3|4|Modify the assset woth photoshop or replace it with another one|
+|Files have copyright|The game cannot have this types of files, so it would be a major inconvenience if the team doesn't notice it|Not checking if the file is copirighted beforehand|2|5|If we notice it, replace the file as quickly as possible|
 
 <br/><br/>
 
