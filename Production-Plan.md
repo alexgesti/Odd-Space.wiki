@@ -258,7 +258,7 @@ In order to log how much time we spend developing the game we will use Hack'n Pl
 
 As an example, the image below shows that the "Product Plan" task is expected to take 2 hours to complete, and has already been worked on for 45 minutes. Moreover, this tool also indicates how much time each member has logged onto the spcecific task.
 
-![Estimation deviation](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Estimation_deviation.png)
+![Estimation deviation](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/PP/estimation_deviation.png)
 
 After each milestone, the producer, with the help of the rest of the team, will elaborate a document explaining how well time has been managed and how this can be improved.
 
