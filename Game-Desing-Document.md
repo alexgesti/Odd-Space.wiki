@@ -1,5 +1,3 @@
-- Todo: revisar escenas mazmorra, ratas murcielagos y borrachos, imagenes mapeado edificios
-
 # 1. Game pilars diagram
 ![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Game_pilars.png)
 > Diagram of the game pillars that we base our project on, with three characteristics of each one.
@@ -76,20 +74,21 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 # 4. Gameplay Features
 
-
 ### Top-Down Tile maps
 
 - The game is made with a Top-Down view in tile maps developed with Tiled tool.
 
+### Animated Cutscenes
+
+- To make this experience more cinematic there are some cutscenes through the game that will explain the narrative in a better way.
 
 ### Combat
 
 - The game feature a clasic RPG turn-based combat sistem, make your actions count.
 
 - Everyone has its own pace, keep track of your team members speed and be carefull with the agile monsters.
-a
-- Stamina is needed to perform some special skills, remember to keep track of it since it can only be recovered with some items.
 
+- Stamina is needed to perform some special skills, remember to keep track of it since it can only be recovered with some items.
 
 ### Random and Scripted Encounters
 
@@ -97,31 +96,13 @@ a
 
 - Some other fights depend on random number generation and a probability of encounter.
 
-
-### Bestiary
-
-- This game presents a bestiary feature where you can keep track of your enemies info at all times such as their defense parameters, attack values or their total health points as well as a list of skills they may use against you, making you more likely to succeed.
-
-
-### Friendly UI
-
-- With the use of a friendly UI we want to ensure that the player enjoys the game without any usability or accessibility problems.
-
-
 ### Basic AI
 
 - Because the most important gameplay feature in a RPG game is the combat we had to develop an AI that could control the enemies in combat choosing their actions determined by the behaviour of the enemy it will attack or be more defensive, this is mainly used in the boss.
 
-
 ### Different worlds to explore
 
 - All the levels are connected in the same galaxy so to move between them you will have to hop on your ship and travel through space to reach your destiny.
-
-
-### Animated Cutscenes
-
-- To make this experience more cinematic there are some cutscenes through the game that will explain the narrative in a better way.
-
 
 ### Ship features
 
@@ -130,7 +111,6 @@ a
 - You can only land in your objective's area or the bar itself.
 
 - While in your ship you may navigate around the menus and heal your team for the upcoming fights.
-
 
 ### Bar features
 
@@ -142,7 +122,6 @@ a
 
 - You also can gather some fighting experience here fighting with countless irritating customers and sending them away for some rewards.
 
-
 ### Dungeons
 
 - Inside a dungeon you control the whole team as one.
@@ -153,14 +132,15 @@ a
 
 - Every dungeon has its tricks, solve puzles, defeat powerfull foes or deactivate the traps to keep advancing.
 
+### Bestiary
 
+- This game presents a bestiary feature where you can keep track of your enemies info at all times such as their defense parameters, attack values or their total health points as well as a list of skills they may use against you, making you more likely to succeed.
 
+### Friendly UI
 
+- With the use of a friendly UI we want to ensure that the player enjoys the game without any usability or accessibility problems.
 
 # 5. Maps
-
-
-
 
 # 6. Units
 
@@ -182,77 +162,34 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 ## Stats
 
-Main character stats:
-
-HP:    15
-SP:    10
-ATK:    6
-DEF:    3
-SPL:    5
-SPD:    7
-AGL:    8
-LCK:    2
-
-Old captain stats:
-
-HP:    20
-SP:    16
-ATK:    3
-DEF:    6
-SPL:    5
-SPD:    3
-AGL:    2
-LCK:    1
-
-
-
+|  Character  | Heal (HP) | Special Points (SP) | Attack (ATK) | Defense (DEF) | Spell (SPL) | Speed (SPD) | Agility (AGL) | Luck (LCK) |
+| :---------: | :-------: | :-----------------: | :----------: | :-----------: | :---------: | :---------: | :-----------: | :--------: |
+| Protagonist | 15 | 10 | 6 | 3 | 5 | 7 | 8 | 2 |
+| Old captain | 20 | 16 | 3 | 6 | 5 | 3 | 2 | 1 |
 
 ## Special abilities
 
-### Main character
+### Protagonist 
 
-On lvl 2:
-
-- Lucky slash, a standard slash with a boost to critical hit chance, costs 2 SP.
-
-On lvl 4:
-
-- Spatula-boomerang, Area of effect damage dealing skill, deals light damage to all enemies, costs 4 SP.
-
-- Light recovery, the user heals himself for 10% of his max HP, costs 3 SP.
-
-On lvl 7:
-
-- Steal, heavy damage to a single target from affar with a chance to steal an item, costs 8 SP.
-
-On lvl 9:
-
-- Triple spatula, Heavy damage to a maximun of 3 enemies but it deals damage to self, costs 10 SP an 10% of max HP.
+| Name | Description | Cost | Learn |
+| :--: | :---------: | :--: | :---: |
+| Lucky Slash | A standard slash with a boost to critical hit chance. | 2 SP | LV 2 |
+| Spatula-boomerang | Area of effect damage dealing skill, deals light damage to all enemies. | 4 SP | LV 4 |
+| Light recovery | The user heals himself for 10% of his max HP. | 3 SP | LV 4 |
+| Steal | Heavy damage to a single target from affar with a chance to steal an item. | 8 SP | LV 7 |
+| Triple spatula | Heavy damage to a maximun of 3 enemies but it deals damage to self. | 10 SP & - 10% HP | LV 9 |
 
 ### Old captain
 
-On lvl 2:
-
-- Crazy noise, removes 1 DEF to one enemy, costs 3 SP
-
-On lvl 4:
-
-- Old scars, deals medium damage 2 times to a single target, costs 6 SP
-
-- Share a drink, heals up to 30% HP to all teammates, costs 5 SP
-
-On lvl 7:
-
-- War cry, adds +1 ATK & +1 SPD to all teammates, cost 8 SP
-
-On lvl 9:
-
-- Wake up, revives a fallen ally with 25% Hp, costs 12 SP
-
+| Name | Description | Cost | Learn |
+| :--: | :---------: | :--: | :---: |
+| Crazy noise | Removes 1 DEF to one enemy. | 3 SP | LV 2 |
+| Old scars | Deals medium damage 2 times to a single target. | 6 SP | LV 4 |
+| Share a drink | Heals up to 30% HP to all teammates. | 5 SP | LV 4 |
+| War cry | Adds +1 ATK & +1 SPD to all teammates. | 8 SP | LV 7 |
+| Wake up | Revives a fallen ally with 25% HP. | 12 SP | LV 9 |
 
 ## Actions
-
-
 
 - Attack: Slashes or strikes the enemy dealing a regular amount of damage with a chance of inflicting x2 damage.
 
@@ -263,16 +200,6 @@ On lvl 9:
 - Items: The player can choose to use up one item in the inventory.
 
 - Run: Chance to flee the battle, blocked in miniboss or boss battles.
-
-
-
-
-
-
-
-
-
-
 
 # 7. AI.
 
@@ -303,20 +230,15 @@ On lvl 9:
 
 ### As for the diferent items you can find or buy in your adventure we have:
 
-
-- Raw meat, a small piece of raw meat, heals 25% of HP.
-
-- Large raw meat, a large piece of raw meat, heals 50% of HP.
-
-- Cooked plate, some well cooked buffalo meat, heals 25% HP of all team members.
-
-- Elaborated plate, a nice plate of buffalo meat with roquefort cheese to boost the flavor, heals 50% HP of all team members.
-
-- 500 ml beer, a nice botle of standard beer, regens 25% of stamina.
-
-- 1 L beer, a nice botle of standard beer, regens 50% of stamina.
-
-- Ultra strong ron, the strongest ron one could find, strong enough to revive the dead, revives a fallen ally in combat at 50% of HP.
+| Name | Description | What it does |
+| :--: | :---------: | :----------: |
+| Raw meat | A small piece of raw meat. | + 25% HP |
+| Large raw meat | A large piece of raw meat. | + 50% HP |
+| Cooked plate | Some well cooked buffalo meat. | + 25% HP all team |
+| Elaborated plate | A nice plate of buffalo meat with roquefort cheese to boost the flavor. | + 50% HP all team |
+| 500ml beer | A nice botle of standard beer. | + 25% SP |
+| 1L beer | A nice botle of standard beer. | + 50% SP |
+| Ultra strong ron | The strongest ron one could find, strong enough to revive the dead. | Revives a fallen ally & + 50% HP |
 
 # 10. Quests and puzzles solved.
 
