@@ -58,10 +58,60 @@ For the enemies we developed a basic AI loop depending on their health
 ![AI](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/TDD/Enem_%20ai.png)
 
 # Code Style
-
+The programming languages used are C, C++ and XML.
 ## Naming Conventions
+The names used expresses their purpose.
+
+`int enemyHp` -> Expresses the health of an enemy
+
+#### Define
+The Screaming Snake case used for the defines is a variant of the Snake case where all letters are capital letters.
+
+`#define WINDOW_H`
+
+#### Variables
+We used the Camel case, the most common style.
+
+`int enemyHp`
+
+#### Functions
+The style used in the functions is the Pascal case, a cleaner variant of the Camel case. 
+In this style, the first letter of the name is a capital letter. 
+
+`void Draw();`
+
+#### Struct
+We used the Snake case: the words are separated by “_”.
+
+```
+struct pirate_enemy
+{
+}
+```
+
+#### Curly Brackets
+The brackets should be under its respective part of the code.
+
+```
+ if (a < b)
+{
+something;
+} 
+```
 
 ## Folder Management
+Files are organized in folders according to its function. 
+Files and folders names express their purpose.
+
+#### Project Folder
+Folders use Camel case and files use Snake case.
+```
+-> characters
+   -> mainCharacter
+	-> spritesheet_main_character.png
+   -> oldMan
+        -> spritesheet_old_man.png
+```
 
 # Third Party Tools
 
@@ -98,9 +148,9 @@ Odd Space is PC exclusive at the moment.
 | Hardware      | Requirements  |
 | ------------- |:-------------:|
 |**Operating System**    | Windows 10 64-bit |
-|**Processor**     | Intel Pentium N2840    |
+|**Processor**     | Intel Pentium N2830 / AMD A6-7000    |
 |**Memory** | 256 MB     |
-|**Graphics** | Intel HD Graphics      |
+|**Graphics** | Intel HD Graphics / Radeon R4 series      |
 |**Storage**| 1GB   |
  
 # Build Delivery Method
