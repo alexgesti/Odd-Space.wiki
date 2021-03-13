@@ -233,11 +233,23 @@ On lvl 9:
 
 ### Old captain
 
--
+On lvl 2:
 
--
+- Crazy noise, removes 1 DEF to one enemy, costs 3 SP
 
--
+On lvl 4:
+
+- Old scars, deals medium damage 2 times to a single target, costs 6 SP
+
+- Share a drink, heals up to 30% HP to all teammates, costs 5 SP
+
+On lvl 7:
+
+- War cry, adds +1 ATK & +1 SPD to all teammates, cost 8 SP
+
+On lvl 9:
+
+- Wake up, revives a fallen ally with 25% Hp, costs 12 SP
 
 # 7. AI.
 
