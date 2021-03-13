@@ -194,6 +194,41 @@ A record of every sprint and meeting that takes place within the team.
 
     - Check documentation status and set/modify deadlines
 
+<br/>
+
+### ***Meeting 06 - Sprint***
+- Date: 12/03/2021
+
+- Outcome:
+
+  - Presentation of map layouts
+
+  - Player and NPCs sprites are temporal
+
+  - Audio Bible doubts solved
+
+  - Overview on progress of each document
+
+  - New item: ron bottle (revives team members) 
+
+- TODO:
+
+  - Change the layout of some scenes
+
+  - Finish all documentation before next meeting
+
+- Next meeting:
+
+  - Type: sprint
+
+  - Date: 14/03/2021
+
+  - Expected outcome:
+
+    - Documentation revision
+
+    - Pich preparation
+
 <br/><br/>
 
 # Average Estimation Deviation
