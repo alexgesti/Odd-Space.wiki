@@ -251,6 +251,31 @@ On lvl 9:
 
 - Wake up, revives a fallen ally with 25% Hp, costs 12 SP
 
+
+## Actions
+
+
+
+- Attack: Slashes or strikes the enemy dealing a regular amount of damage with a chance of inflicting x2 damage.
+
+- Guard: In this turn you take a considerable less amount of damage.
+
+- Skills: Uses SP from the teammate to perform a selection of special actions.
+
+- Items: The player can choose to use up one item in the inventory.
+
+- Run: Chance to flee the battle, blocked in miniboss or boss battles.
+
+
+
+
+
+
+
+
+
+
+
 # 7. AI.
 
 
