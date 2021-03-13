@@ -1,5 +1,5 @@
 # Game pilars diagram
-![Game Pilars](https://github.com/alexgesti/PROYECTO-2/tree/main/docs/Wiki_Resources/GDD/game_pilars.png)
+![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/game_pilars.png)
 > Diagram of the game pillars that we base our project on, with three characteristics of each one.
 
 # Narrative structure
@@ -53,19 +53,19 @@ Our game is optimized for both keyboard and gamepad. For this reason, we offer p
 
 In the gamepad's case, we give the following set of buttons:
 
-![Gamepad controlls](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Gamepad_preset.png)
+![Gamepad controlls](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/gamepad_preset.png)
 >Gamepad Controlls
 
 <br/>
 
 For keyboard, we propose 2 different predefined sets of keys that you can choose between in the pause menu (the first one is selected by default). These presets are the following:
 
-![Keyboard preset 1](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Keyboard_preset.png)
+![Keyboard preset 1](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/keyboard_preset.png)
 >Keyboard preset 1
 
 <br/>
 
-![Keyboard preset 2](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Keyboard_preset_2.png)
+![Keyboard preset 2](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/keyboard_preset_2.png)
 >Keyboard preset 2
 
 <br/>
@@ -141,6 +141,48 @@ These controlls can be fully modified by the player anytime if he/she does not l
 - With the use of a friendly UI we want to ensure that the player enjoys the game without any usability or accessibility problems.
 
 # Maps
+
+
+
+### Scene 1 - Fancy Ship: Kitchen
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/bigship_map_1.png)
+
+### Scene 2 - Fancy Ship: Ship's main deck
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/bigship_map_2.png)
+
+### Scene 3 - Rusty Ship: Entrance
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/oldship_map_1.png)
+
+### Scene 3.2 - Rusty Ship: Command Room
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/oldship_map_2.png)
+
+### Scene 4 - Cantina: Fuel Station
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/bar_map_1.png)
+
+### Scene 5 - Cantina: Inside
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/bar_map_2.png)
+
+### Scene 6 - General Map
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/space_map_1.png)
+
+### Scene 7 - Dungeon: Entrance
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/dungeon_map_1.png)
+
+### Scene 8 - Dungeon: Level 1
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/)
+
+### Scene 8.2 - Dungeon: Level 2
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/)
 
 # Units
 
@@ -249,60 +291,60 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 - Objects in green mark interactuable objects, be it doors, levers or chests
 
 
-##  Scene 1 - Fancy Ship: Kitchen
+## Scene 1 - Fancy Ship: Kitchen
 
 In this scene the player appears in the "Spawn room kitchen" at the bottom left of the screen, after a dialog with the chef he is sent to clean the outer engines with a special suit, here you have complete control of the character's movement and you can go to the "general lunch room" but the objective is to go to the "Maintenance room" located at the right of the scene accesible through the small "maintenance hallway" sorting some of the pipes in the way.
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_1.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_1.png)
 
-##  Scene 2 - Fancy Ship: Ship's main deck
+## Scene 2 - Fancy Ship: Ship's main deck
 
 In this scene the player must move from the bottom left to the upper middle of the scene with the special suit ready to go clean the outer engines tied up in a rope, some barrels and unaccesible stair decorate the scenenary.
 
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_2.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_2.png)
 
-##  Scene 3 - Rusty Ship: Entrance
+## Scene 3 - Rusty Ship: Entrance
 
 Next up the player finds himself on board of an small, old ,rusty ship, appearing from the upper middle region of the scene the player must go to the "Acces to control room", some broken stairs as well as beer barrels and broken boxes block the player from going to other regions of the ship. There's also a closed trapdoor wich leads to the ship's rooms.
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_3.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_3.png)
 
-##  Scene 3.2 - Rusty Ship: Command Room
+## Scene 3.2 - Rusty Ship: Command Room
 
 Once inside the "command room" the player may interact with the old captain to triger a cutscene where he will be wounded with a beer bottle
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_3_2.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_3_2.png)
 
-##  Scene 4 - Cantina: Fuel Station
+## Scene 4 - Cantina: Fuel Station
 
 The player awakes inside the "command room" and exits the ship to find himself on a small ateroid with a gas station and a bar, the player cannot fall of the scenary, instead has to interact with the "bar's entrance" to enter the bar.
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_4.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_4.png)
 
-##  Scene 5 - Cantina: Inside
+## Scene 5 - Cantina: Inside
 
 Once inside the bar the player gets called to the "batender's location" after some talk the player sees the old captain and his friend drinking in the "captin's drunk friend location", here the player will recieve his main quest, after completing it and returning to the bar the bartender will offer a job for the main character. Some tables and chairs full of drunk people decorate the scene as well as the bar full of beer and wine bottles and there's a blocked kitchen door too.
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_5.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_5.png)
 
-##  Scene 6 - General Map
+## Scene 6 - General Map
 
 Upon leaving through the "bar's exit" and "team's ship entrance" seen in previous scenes the player will find himself at the main star map, starting from the "bar's location" the player must find the "landing zone" in the "abandoned planet location" going through some "asteroid fields orbiting the abandoned planet" and "space junk", if the player were to explore around this giant map he can find the "luxurious docks" in the upper right as well as some "spaceships passing by" in the upper left section of the map thus blocking his way into the "outer space non accesible regions", this regions can be found in all directions blocking the player from going to far away from his main objective.
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_6.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_6.png)
 
-##  Scene 7 - Dungeon: Entrance
+## Scene 7 - Dungeon: Entrance
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_7.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_7.png)
 
 ## Scene 8 - Dungeon: Level 1
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_8.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8.png)
 
 ## Scene 8.2 - Dungeon: Level 2
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_8_2.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2.png)
 
 
 
