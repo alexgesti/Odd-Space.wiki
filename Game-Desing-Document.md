@@ -1,3 +1,21 @@
+# Index
+- [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#game-pilars-diagram)
+- [Narrative structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#narrative-structure)
+  - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#story)
+- [The game's controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#the-games-controls)
+- [Gameplay Features](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#gameplay-features)
+- [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps)
+- [Units](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#units)
+  - [Team members description](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#team-members-description)
+  - [Stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#stats)
+  - [Special abilities](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#special-abilities)
+  - [Actions](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#actions)
+- [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps)
+- [Buildings](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#buildings)
+- [Items stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#items-stats)
+- [Quests and puzzles solved](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#quests-and-puzzles-solved)
+
+
 # Game pilars diagram
 ![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/game_pilars.png)
 > Diagram of the game pillars that we base our project on, with three characteristics of each one.
