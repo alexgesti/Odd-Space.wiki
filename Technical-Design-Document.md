@@ -1,16 +1,16 @@
 # Index
-- Introduction
-  - Game Concept
-  - Development Team
-- Technical Goals
-- Code Style
-  - Naming Conventions
-  - Folder Management
-- Third Party Tools
-- External Libraries
-- Performance Budget
-- Build Delivery Method
-- Version List
+- [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#introduction)
+  - [Game Concept](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#game-concept)
+  - [Development Team](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#development-team)
+- [Technical Goals](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#technical-goals)
+- [Code Style](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#code-style)
+  - [Naming Conventions](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#naming-conventions)
+  - [Folder Management](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#folder-management)
+- [Third Party Tools](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#third-party-tools)
+- [External Libraries](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#external-libraries)
+- [Performance Budget](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#performance-budget)
+- [Build Delivery Method](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#build-delivery-method)
+- [Version List](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#version-list)
 
 
 # Introduction
@@ -56,3 +56,19 @@ Odd Space is an RPG with a top down view, where our protagonist has to go throug
 For the enemies we developed a basic AI loop depending on their health
 
 ![AI](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/TDD/Enem_%20ai.png)
+
+# Code Style
+
+## Naming Conventions
+
+## Folder Management
+
+# Third Party Tools
+
+# External Libraries
+
+# Performance Budget
+ 
+# Build Delivery Method
+
+# Version List
