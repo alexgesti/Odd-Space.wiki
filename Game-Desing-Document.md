@@ -1,10 +1,10 @@
-# 1. Game pilars diagram
+# Game pilars diagram
 ![Game Pilars](https://github.com/alexgesti/PROYECTO-2/tree/main/docs/Wiki_Resources/GDD/game_pilars.png)
 > Diagram of the game pillars that we base our project on, with three characteristics of each one.
 
-# 2. Narrative structure
+# Narrative structure
 
-## 2.1 Story
+## Story
 
 ### Introduction
 
@@ -45,7 +45,7 @@ Taking advantage of their small ship our team hides behind the huge one infiltra
 
 After arriving at the bar the scene repeats as the old captain and his drunk friend start fighting again and end up drinking, this story ends with our team navigating the space once more as they live more bizarre adventures.
 
-# 3. The game's controls
+# The game's controls
 
 Our game is optimized for both keyboard and gamepad. For this reason, we offer predefined controlls for the game.
 
@@ -72,7 +72,7 @@ For keyboard, we propose 2 different predefined sets of keys that you can choose
 
 These controlls can be fully modified by the player anytime if he/she does not like them.
 
-# 4. Gameplay Features
+# Gameplay Features
 
 ### Top-Down Tile maps
 
@@ -112,7 +112,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 - While in your ship you may navigate around the menus and heal your team for the upcoming fights.
 
-### Bar features
+### Cantina features
 
 - Here you can interact with various NPC or talk to your teamates.
 
@@ -140,9 +140,9 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 - With the use of a friendly UI we want to ensure that the player enjoys the game without any usability or accessibility problems.
 
-# 5. Maps
+# Maps
 
-# 6. Units
+# Units
 
 ## Team members description
 
@@ -201,15 +201,15 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 - Run: Chance to flee the battle, blocked in miniboss or boss battles.
 
-# 7. AI.
+# AI
 
 
 
-# 8. Buildings.
+# Buildings
 
 
 
-# 9. Items stats
+# Items stats
 
 ## Weapons
 
@@ -236,7 +236,7 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 | 1L beer | A nice botle of standard beer. | + 50% SP |
 | Ultra strong ron | The strongest ron one could find, strong enough to revive the dead. | Revives a fallen ally & + 50% HP |
 
-# 10. Quests and puzzles solved.
+# Quests and puzzles solved
 
 ## Quick guide before reading the maps
 
@@ -262,45 +262,45 @@ In this scene the player must move from the bottom left to the upper middle of t
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_2.png)
 
-##  Scene 3 - 
+##  Scene 3 - Rusty Ship: Entrance
 
-Next up the player finds himself on board of an small,old,rusty ship, appearing from the upper middle region of the scene the player must go to the "Acces to control room", some broken stairs as well as beer barrels and broken boxes block the player from going to other regions of the ship. There's also a closed trapdoor wich leads to the ship's rooms.
+Next up the player finds himself on board of an small, old ,rusty ship, appearing from the upper middle region of the scene the player must go to the "Acces to control room", some broken stairs as well as beer barrels and broken boxes block the player from going to other regions of the ship. There's also a closed trapdoor wich leads to the ship's rooms.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_3.png)
 
-##  Scene 3.2
+##  Scene 3.2 - Rusty Ship: Command Room
 
 Once inside the "command room" the player may interact with the old captain to triger a cutscene where he will be wounded with a beer bottle
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_3_2.png)
 
-##  Scene 4
+##  Scene 4 - Cantina: Fuel Station
 
 The player awakes inside the "command room" and exits the ship to find himself on a small ateroid with a gas station and a bar, the player cannot fall of the scenary, instead has to interact with the "bar's entrance" to enter the bar.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_4.png)
 
-##  Scene 5
+##  Scene 5 - Cantina: Inside
 
 Once inside the bar the player gets called to the "batender's location" after some talk the player sees the old captain and his friend drinking in the "captin's drunk friend location", here the player will recieve his main quest, after completing it and returning to the bar the bartender will offer a job for the main character. Some tables and chairs full of drunk people decorate the scene as well as the bar full of beer and wine bottles and there's a blocked kitchen door too.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_5.png)
 
-##  Scene 6
+##  Scene 6 - General Map
 
 Upon leaving through the "bar's exit" and "team's ship entrance" seen in previous scenes the player will find himself at the main star map, starting from the "bar's location" the player must find the "landing zone" in the "abandoned planet location" going through some "asteroid fields orbiting the abandoned planet" and "space junk", if the player were to explore around this giant map he can find the "luxurious docks" in the upper right as well as some "spaceships passing by" in the upper left section of the map thus blocking his way into the "outer space non accesible regions", this regions can be found in all directions blocking the player from going to far away from his main objective.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_6.png)
 
-##  Scene 7
+##  Scene 7 - Dungeon: Entrance
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_7.png)
 
-## Scene 8
+## Scene 8 - Dungeon: Level 1
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_8.png)
 
-## Scene 8.2
+## Scene 8.2 - Dungeon: Level 2
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Scene_8_2.png)
 
