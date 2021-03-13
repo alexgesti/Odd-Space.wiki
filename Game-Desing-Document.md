@@ -194,8 +194,24 @@ a
 
 
 
-# 9. Items stats.
+# 9. Items stats
 
+## Weapons
+
+- Rusty spatula, an old rusty spatula used to scratch the grease out of the oven, +1 ATK.
+
+- Standard spatula, a not so used spatula, it still smells like new, +3 ATK, +2 SPL, +2 AGL.
+
+- Silver spatula, a new powerfull spatula, only used by the senior chefs in the galaxy, +5 ATK, +4 SPL, +4 AGL, +2 DEF.
+
+- The rusty pan, an old sticky pan very worn out from frying fish, +1 DEF.
+
+- Standard pan, this pan is only used for standard meat, +3 DEF, +2 ATK, +2 SPL.
+
+- Sliver pan, a new powerfull pan, this one is only used to elaborate the most select meat in the galaxy, +5 DEF, +4 ATK, +4 SPL, +2 LCK.
+
+
+## Consumable items
 
 ### As for the diferent items you can find or buy in your adventure we have:
 
