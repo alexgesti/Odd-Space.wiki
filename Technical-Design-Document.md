@@ -1,16 +1,16 @@
 # Index
 - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#introduction)
-  - [Game Concept](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#game-concept)
-  - [Development Team](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#development-team)
-- [Technical Goals](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#technical-goals)
-- [Code Style](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#code-style)
-  - [Naming Conventions](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#naming-conventions)
-  - [Folder Management](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#folder-management)
-- [Third Party Tools](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#third-party-tools)
-- [External Libraries](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#external-libraries)
-- [Performance Budget](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#performance-budget)
-- [Build Delivery Method](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#build-delivery-method)
-- [Version List](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document/_edit#version-list)
+  - [Game Concept](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#game-concept)
+  - [Development Team](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#development-team)
+- [Technical Goals](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#technical-goals)
+- [Code Style](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#code-style)
+  - [Naming Conventions](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#naming-conventions)
+  - [Folder Management](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#folder-management)
+- [Third Party Tools](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#third-party-tools)
+- [External Libraries](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#external-libraries)
+- [Performance Budget](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#performance-budget)
+- [Build Delivery Method](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#build-delivery-method)
+- [Version List](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#version-list)
 
 
 # Introduction
