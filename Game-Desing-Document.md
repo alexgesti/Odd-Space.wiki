@@ -1,5 +1,4 @@
-- Todo: revisar escenas mazmorra, ratas murcielagos y borrachos, imagenes mapeado edificios, escribir items: cerveza xxx revive, comida recupera HP bebida recupera Stamina
-
+- Todo: revisar escenas mazmorra, ratas murcielagos y borrachos, imagenes mapeado edificios
 
 # 1. Game pilars diagram
 ![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/Wiki_Resources/GDD/Game_pilars.png)
@@ -198,6 +197,22 @@ a
 # 9. Items stats.
 
 
+### As for the diferent items you can find or buy in your adventure we have:
+
+
+- Raw meat, a small piece of raw meat, heals 25% of HP.
+
+- Large raw meat, a large piece of raw meat, heals 50% of HP.
+
+- Cooked plate, some well cooked buffalo meat, heals 25% HP of all team members.
+
+- Elaborated plate, a nice plate of buffalo meat with roquefort cheese to boost the flavor, heals 50% HP of all team members.
+
+- 500 ml beer, a nice botle of standard beer, regens 25% of stamina.
+
+- 1 L beer, a nice botle of standard beer, regens 50% of stamina.
+
+- Ultra strong ron, the strongest ron one could find, strong enough to revive the dead, revives a fallen ally in combat at 50% of HP.
 
 # 10. Quests and puzzles solved.
 
