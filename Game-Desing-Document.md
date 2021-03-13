@@ -80,6 +80,52 @@ These controlls can be fully modified by the player anytime if he/she does not l
 # 4. Gameplay Features
 
 
+### Top-Down Tile maps
+
+- The game is made with a Top-Down view in tile maps developed with Tiled tool.
+
+
+### Combat
+
+- The game feature a clasic RPG turn-based combat sistem, make your actions count.
+
+- Everyone has its own pace, keep track of your team members speed and be carefull with the agile monsters.
+a
+- Stamina is needed to perform some special skills, remember to keep track of it since it can only be recovered with some items.
+
+
+### Random and Scripted Encounters:
+
+- The game contains are scripted battles, like the boss battles.
+
+- Some other fights depend on random number generation and a probability of encounter.
+
+
+### Bestiary
+
+- This game presents a bestiary feature where you can keep track of your enemies info at all times such as their defense parameters, attack values or their total health points as well as a list of skills they may use against you, making you more likely to succeed.
+
+
+### Friendly UI
+
+- With the use of a friendly UI we want to ensure that the player enjoys the game without any usability or accessibility problems.
+
+
+### Basic AI
+
+- Because the most important gameplay feature in a RPG game is the combat we had to develop an AI that could control the enemies in combat choosing their actions determined by the behaviour of the enemy it will attack or be more defensive, this is mainly used in the boss.
+
+
+### Different worlds to explore
+
+- All the levels are connected in the same galaxy so to move between them you will have to hop on your ship and travel through space to reach your destiny.
+
+
+### Animated Cutscenes
+
+- To make this experience more cinematic there are some cutscenes through the game that will explain the narrative in a better way.
+
+
 ### Ship's features:
 
 - Gigantic stellar map where you can travel around freely.
@@ -111,18 +157,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 - Every dungeon has its tricks, solve puzles, defeat powerfull foes or deactivate the traps to keep advancing.
 
 
-### Combat
 
-- The game feature a clasic RPG turn-based combat sistem, make your actions count.
-
-- Everyone has its own pace, keep track of your team members speed and be carefull with the agile monsters.
-
-- Stamina is needed to perform some special skills, remember to keep track of it since it can only be recovered with some items.
-
-
-### Bestiary
-
-- This game presents a bestiary feature where you can keep track of your enemies info at all times such as their defense parameters, attack values or their total health points as well as a list of skills they may use against you, making you more likely to succeed.
 
 
 # 5. Maps
