@@ -278,13 +278,13 @@ Therefore, we use this for every area (Production, Design, Art and Programming).
 |---|---|---|:-:|:-:|---|
 |Quest doesn't make sense in the game's story|Players may not want to complete it and quit the game|Making quests for pure grinding and not justifing them well|2|2|Give the player a special reward or a little NPC dialogue after completing the quest|
 |Ideas are too ambitious|Team is not able to pull of every feature of the game or complete the whole story|Being too motivated and not considering how much time we have  to develop the project|5|2-4 (depends on the stage of the game's development)|Deleting some of the ideas, reducing the size of the game and adating everything to the game's plot|
-|Levels look empty/oversaturated|How does it effect the development of the game?|What would make this risk appear?|1|2|How can we solve this problem if it appears?|
-|Puzzles are too hard or easy|How does it effect the development of the game?|What would make this risk appear?|2|3|How can we solve this problem if it appears?|
-|Argumental incoherence|How does it effect the development of the game?|What would make this risk appear?|2|3|How can we solve this problem if it appears?|
-|Dialogs are too long|How does it effect the development of the game?|What would make this risk appear?|3|3|How can we solve this problem if it appears?|
-|UI looks confusing or too complex|How does it effect the development of the game?|What would make this risk appear?|2|4|How can we solve this problem if it appears?|
-|Dificulty curve isn't well ballanced|How does it effect the development of the game?|What would make this risk appear?|3|4|How can we solve this problem if it appears?|
-|AI are too hard/easy to beat|How does it effect the development of the game?|What would make this risk appear?|4|5|How can we solve this problem if it appears?|
+|Levels look empty/oversaturated|Development would be delayed as we would have to redesign levels|Not having enough decorations or having too amny|1|2|Create more objects or delete some, in some cases this may cause a complete redesign of the level|
+|Puzzles are too hard or easy|Players would get bored or frustrated lowering the game's quality|Designing puzzles without fully testing them|2|3|Test puzzles with people outside the team before aprving them|
+|Argumental incoherence|Having to rewrite dialogs and implementing them again|Not understanding 100% the storyline probably due to misscomunication between team members|2|3|Talk with the teammates to find a solution and rewrite the story|
+|Dialogs are too long|Players might get bored and leave the game, so the playerbase would lower|Being too motivated and wanting to have a big storyline|3|3|Cut some dialog and summarize what we want to say|
+|UI looks confusing or too complex|User would get confused and frustrated so development would have to be delayed in order to reorganize the UI|A lack on knowledge on UI design and not testing it befor publishing the game|2|4|Make a reunion with the lead and designer to find a solution and inform the programmers and artist about the changes they have to do|
+|Dificulty curve isn't well ballanced|Designer would have to do many changes and therefore he would suddenly have a huge amount of work|Not considering well player and enemy stats and how levels affect these|3|4|Change the various formulas that change stats depending on levels and reducing the dificulty of som enemies and bosses|
+|AI are too hard/easy to beat|Restructuring the AI system is hard and would take a long time|Not communicating with the programming team and not knowing how to balance correctly the combats|4|5|Stop everything on the development, solve the problem on another branch (not the main branch), and when it's solved, continue where er left|
 
 <br/><br/>
 
