@@ -76,7 +76,7 @@ For the enemies we developed a basic AI loop depending on their health
  - [Tiled](https://www.mapeditor.org/)
 
  ### Sprite Editor
- - [Aseprite](https://www.aseprite.org/]
+ - [Aseprite](https://www.aseprite.org/)
 
  ### Audio Editor
  - [rFXGen](https://raylibtech.itch.io/rfxgen)
