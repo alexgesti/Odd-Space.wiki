@@ -130,6 +130,36 @@ The external milestones that are stablished as of 14/03/2021 are:
 
 # Bug properties
 
+If a bug appears while coding or testing the game and can't be solved quickly, an issue will be opened on github offering a guide of the bug with plenty of detail. Same will happen if a bug is found in a QA session.
+
+Once the issue is opened, the team will organize how it will be solved, assigning one or more members to that task.
+
+### Properties
+
+A bug, frequently has the following properties:
+
+  - Type: defines a category for the bug. It could be a UI bug, a memory leak or a mechanic related one to name a few.
+  - Frequency: how often the bug happens.
+  - Step by step of how to reproduce it: is very important to explain this property in detail as it can be key on solving the problem.
+  - State: what's the bug current state. Is it fixed? been worked on? solved?
+
+### Issue template
+
+As said before, we are using github issues to repor bugs. The following is a template showing how we are going to manage these:
+
+![Issue template](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/bug_report_template.PNG)
+
+  - Bug name: a short name for the bug that makes it easy to understand what it is about.
+  - Expected result: how it should behave
+  - Actual result: how it's actually behaving
+  - Type: category of the bug. What aspect of the game does it afects?
+  - Frequency: how much does it happen?
+  - Reproduce the bug: a step by step guide on hoy to make the bug appear.
+  - Assignees: the people assigned to solve it.
+  - Labels: define the state of the bug. There are 3 states:
+
+![Labels](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/labels.PNG)
+
 # Quality Testing process
 
 
