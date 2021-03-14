@@ -31,7 +31,7 @@
 
 Long ago, humanity's research on space traveling advanced to the point where societies developed in diferent planets and even mid-space, space ships became the main transport and our story begins in one of the largest of them.
 
-Our main character is day-dreaming about his desired space pirate life, he sees himself as someone super powerfull and strong, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen.
+Our main character is daydreaming about his desired space pirate life, he sees himself as someone super powerful and strong, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen.
 
 He is nowhere close to his own image as he is a young man, unathletic and lazy, he's actually one of the newest members of the crew so the worst tasks. While finishing cleaning up all the mess the crew left behind after dinner the kitchen's chef, a very charming and midle aged men, refers to him as "pawn" while ordering him to finish up fast because the captain wants to see him.
 
