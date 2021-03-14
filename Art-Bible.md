@@ -11,7 +11,6 @@
 - [Environment Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#environment-design)
 - [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#user-interface)
 - [Dialog Art](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#dialog-art)
-- [References](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#references)
 
 # Introduction
 This document defines the Art Style for the game Odd Space and must be followed during the creation of assets and their design. 
@@ -79,32 +78,40 @@ The game will use a top-down view such as the ones from the following images.
 
 # Color Palettes
 ### Main Character
-[main1]: https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/main_character_palette_1.png
-[main2]: https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/main_character_palette_2.png
-![][main1]
-![][main2]
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/main_character_palette_1.png)
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/main_character_palette_2.png)
 
 ### Space Pirates
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/space_pirates_palette_.png)
 ### Head Chef
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/head_cheff_palette.png)
 ### Old Captain
-![]()
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/old_captain_palette_1.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/old_captain_palette_2.png)
 ### Drunk Men
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/drunk_man_palette.png)
 ### Bat
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/bat_palette.png)
 ### Rat
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/rat_palette.png)
 ### Giant Rat Boss
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/giant_rat_palette.png)
 ### Fancy Ship
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/ship_palette_1.png)
 ### Rusty Ship
-![]()
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/ship_palette_2.png)
 # Character Design
 # Environment Design
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_1_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_2_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_3_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_3_2_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_4_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_5_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_6_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_7_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_8_sketch.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_8_2_sketch.png)
 # Dialog Art
 # User Interface
-# References
