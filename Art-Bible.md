@@ -70,20 +70,38 @@ Instead, we will use a point in the middle, such as the following examples:
 
 # Camera Position
 The game will use a top-down view such as the ones from the following images.
-![]()
->**
+
+![Stardew Valley]()
+>*Stardew Valley (2016)*
+
+![Eastward]()
+>*Eastward (to be released in 2021)*
+
 # Color Palettes
 ### Main Character
+![]()
+![]()
 ### Space Pirates
+![]()
 ### Head Chef
+![]()
+### Old Captain
+![]()
+![]()
 ### Drunk Men
+![]()
 ### Bat
+![]()
 ### Rat
+![]()
 ### Giant Rat Boss
+![]()
 ### Fancy Ship
+![]()
 ### Rusty Ship
+![]()
 # Character Design
 # Environment Design
-# User Interface
 # Dialog Art
+# User Interface
 # References
