@@ -90,15 +90,29 @@ Odd space is a RPG turn based game for PC, where the protagonist gets lost from 
 
 5. [GUI Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document)
 
+    - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#introduction)
+    - [Technical Guidelines](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#technical-guidelines)
+    - [Artistic Guidelines](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#artistic-guidelines)
+    - [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#user-interface)
 
 6. [Art Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible)
 
+    - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#introduction)
+    - [Format](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#format)
+    - [Art Style and Level of Detail](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#art-style-and-level-of-detail)
+    - [Camera Position](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#camera-position)
+    - [Color Palettes](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#color-palettes)
+    - [Character Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#character-design)
+    - [Environment Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#environment-design)
+    - [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#user-interface)
+    - [Dialog Art](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#dialog-art)
 
 7. [Audio Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible)
    - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#introduction)
    - [Audio Style](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-style)
    - [Technical Guideline](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#technical-guideline)
    - [Audio Assets](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-assets)
+
 
 8. [QA Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow)
 
@@ -107,6 +121,7 @@ Odd space is a RPG turn based game for PC, where the protagonist gets lost from 
    - [Milestone delivery protocol](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#milestone-delivery-protocol)
    - [Bug properties](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#bug-properties)
    - [Quality Testing process](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#quality-testing-process)
+
 
 
 
