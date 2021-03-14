@@ -20,7 +20,7 @@ Our protagonist ends in old and rusty ship with a crazy captain, where, equiped 
 
 ### Production
 
-![Denis]()
+![Denis](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/denis_avatar.png)
 
 + Name: Denis Deconinck
 + Github: https://github.com/Denisdrk6
