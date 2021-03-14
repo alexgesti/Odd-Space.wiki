@@ -54,33 +54,36 @@ Below are examples of low level of detail and high level of detail, which we are
 ![Superbrothers](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/superbrothers.png)
 >*Superbrothers: Sword and Sorcery (2011)*
 
-![Coffee Talk]()
+![Coffee Talk](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/coffee_talk.png)
 >*Coffee Talk (2020)*
 
 Instead, we will use a point in the middle, such as the following examples:
 
-![Starbound]()
+![Starbound](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/starbound.png)
 >*Starbound (2016)*
 
-![Dead Cells]()
+![Dead Cells](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/dead_cells.png)
 >*Dead Cells (2018)*
 
-![Skul: The Hero Slayer]()
+![Skul: The Hero Slayer](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/skul_the_hero_slayer.png)
 >*Skul: The Hero Slayer (2021)*
 
 # Camera Position
 The game will use a top-down view such as the ones from the following images.
 
-![Stardew Valley]()
+![Stardew Valley](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/stardew_valley.png)
 >*Stardew Valley (2016)*
 
-![Eastward]()
+![Eastward](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/eastward.png)
 >*Eastward (to be released in 2021)*
 
 # Color Palettes
 ### Main Character
-![]()
-![]()
+[main1]: https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/main_character_palette_1.png
+[main2]: https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/main_character_palette_2.png
+![][main1]
+![][main2]
+
 ### Space Pirates
 ![]()
 ### Head Chef
