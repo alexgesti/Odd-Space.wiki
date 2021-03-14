@@ -17,6 +17,7 @@
 - [Items stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#items-stats)
 - [Quests and puzzles solved](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#quests-and-puzzles-solved)
 
+***
 
 # Game pilars diagram
 ![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/game_pilars.png)
@@ -29,41 +30,41 @@
 ### Introduction
 
 
-Long ago, humanity's research on space traveling advanced to the point where societies developed in diferent planets and even mid-space, space ships became the main transport and our story begins in one of the largest of them.
+Long ago, humanity's research on space traveling advanced to the point where societies developed in diferent planets and even in the middle of space, space ships became the main mean of transport and our story begins in one of the largest of them.
 
-Our main character is daydreaming about his desired space pirate life, he sees himself as someone super powerful and strong, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen.
+Our main character is daydreaming about his desired space pirate life, he sees himself as someone super powerful and strong, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies and our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen.
 
-He is nowhere close to his own image as he is a young man, unathletic and lazy, he's actually one of the newest members of the crew so the worst tasks. While finishing cleaning up all the mess the crew left behind after dinner, the kitchen's chef, a very charming and middle aged men, refers to him as "pawn" while ordering him to finish up fast because the captain wants to see him.
+He is nowhere close to his real image as he is a young man, unathletic and lazy, he's actually one of the newer members of the crew so the worst tasks. While finishing cleaning up all the mess the crew left behind after dinner, the kitchen's Chef, a very charming middle aged man, refers to him as "pawn" while ordering him to finish up fast because the captain wants to see him.
 
-The MC reunites with the ship's captain and after a few words he is ordered to clean up the exterior engines with a special suit, letting him stick to walls so it can be easier to clean them. While he is cleaning, the ship suddenly passes nearby an asteroid field. They do not put the ship in danger, but none of the crew members seems to remember that the MC is cleaning the engine's exteriors. Without realizing it, a rock crashes into the MC boot, deactivating it, and the other one simply slips. He ends up floating in space, watching the ship go away in the distance.
+The main character reunites with the ship's captain and after a few words he is ordered to clean up the exterior engines with a special suit, letting him stick to walls so it can be easier to clean them. While he is cleaning, the ship suddenly passes nearby an asteroid field. They do not put the ship in danger, but none of the crew members seem to remember that the MC is cleaning the engine's exteriors. Without realizing it, a rock crashes into the main character's boot, deactivating it, and the other one simply slips. He ends up floating in space, watching the ship go away in the distance.
 
-Moments after this accident the MC lands on something awfully hard and rusty, a few seconds pass until he realizes it's another ship, a very small, rusty and old ship, so he simply goes in to investigate it for a while until he arrives to the cockpit where he encounters an old, short and angry captain which launches a beer bottle straight up to the face of the MC knocking him at the instant.
+Moments after this accident, the main character lands on something awfully hard and rusty, a few seconds pass until he realizes it's another ship, a very small, rusty and old ship, so he simply goes inside to investigate it for a while until he arrives at the cockpit where he encounters an old, short and angry captain who launches a beer bottle straight up to the face of the main character knocking him out in an instant.
 
 
 ### Chapter 1
 
 
-After a long discussion with this captain they arrive at a space gas station where they begin speaking with an old friend of the captain with 10 beers at his side, he then proposes to our team that they should reunite his legendary armor and weapons to restore his long lost crew.
+After a long discussion with this captain, they arrive at a space gas station where they begin speaking with an old friend of the captain with 10 beers by his side, he then proposes to our team that they should reunite his legendary armor and weapons to restore his long lost crew.
 
 The manager of the bar then offers to equip our team in exchange of some of the materials they bring back from their journey, but our captain is so drunk that he percieves the kitchens tools as weapons and armors, going to his ship equipped with a spatula and a pan.
 
-After traveling for a while they arrive at a planet's dungeon, where the suposed "legendary sword" rests. In the dungeon our team is encountered wiht various enemies until they arrive to a large room with the seathed sword in the midle, our captain only takes the sheath, disposing the sword calling it useless piece of old metal.
+After traveling for a while they arrive at a planet's dungeon, where the suposed "legendary sword" rests. In the dungeon, our team is encountered with various enemies until they arrive to a large room with the sheathed sword in the middle, our captain only takes the sheath, disposing of the sword calling it a useless piece of old metal.
 
-Before leaving the room a giant rat comes out of nowhere with a scar in the eye confusing our captain into thinking that the rat is some old pirate named "rat eye" and our team takes on the giant rat. After several hits without damaging the creature, this one leaves the battlefield, surprising the team.
+Before leaving the room a giant rat comes out of nowhere with a scar in the eye, confusing our captain into thinking that the rat is some old pirate named "Rat-Eye" and our team takes on the giant rat. After several hits without damaging the creature, this one leaves the battlefield, surprising the team.
 
-While they're about to enter the ship with their newly looted "treasure" our team encounters a poor looking girl trying to steal anything worth some coins of their ship, a combat initiates and this thieve doesn't even come close to hitting neither of the team's members with any skill, after some time she breaks down in tears and surrenders joining the team in exchange of practising combat skills and wiht the intention of stealing some treasures from them.
+While they're about to enter the ship with their newly looted "treasure" our team encounters a poor looking girl trying to steal anything worth some coins from their ship, a combat initiates and this thief doesn't even come close to hitting neither of the team's members with any skill. After some time, she breaks down in tears and surrenders joining the team in exchange of practising combat skills and wiht the intention of stealing some treasures from them.
 
-When the new team arrives at the regular gas station the old captain and his drunk friend start arguing about the results of this adventure, not long after this starts they are already drinking together as if nothing happened talking about their new objective. Our MC and the new member are trading with the kitchen's manager as this one offers a job opportunity to the MC, take out the drunk customers to earn some coins.
+When the new team arrives at the regular gas station, the old captain and his drunk friend start arguing about the results of this adventure, not long after this starts they are already drinking together as if nothing happened talking about their new objective. Our main character and the new member are trading with the kitchen's manager as this one offers a job opportunity to the main character, take out the drunk customers to earn some coins.
 
 As he accepts the job our captain is about to leave without the team, screaming that if they want to live adventures with him they must work on the ship too.
 
 ### Chapter 2
 
-As our captain beggins explaining the team their new objective the name of the MC's captain comes across, then he reveals their objetive's location as they travel, arriving at a luxurious dock with elegant buildings and a huge amount of big ships as well as people celebrating their newest victories.
+As our captain beggins explaining the team their new objective, the name of the main charachter's old captain comes across, then he reveals their objetive's location as they travel, arriving at a luxurious dock with elegant buildings and a huge amount of big ships as well as people celebrating their newest victories.
 
-Taking advantage of their small ship our team hides behind the huge one infiltrating inside without being seen, after some time they arrive at the captain's room, while searching important treasures to steal our captain finds a "great battle armor" this ends up being a thong, before getting away they end up being caught, before they beggin fighting the captain he starts laugthing at our team, criticizing the MC about him choosing his comrades, after a series of attacks the captain gives up as the laugthing is killing him and our team escapes "Victorious".
+Taking advantage of their small ship, our team hides behind the huge one, infiltrating inside without being seen. After some time, they arrive at the captain's room, while searching important treasures to steal our captain finds a "great battle armor" this ends up being a thong, instead of getting away they end up being caught. Before they begin fighting, the captain he starts laugthing at our team, criticizing the main character for choosing his comrades. After a series of attacks, the captain gives up as all the laughing is killing him and our team escapes "Victorious".
 
-After arriving at the bar the scene repeats as the old captain and his drunk friend start fighting again and end up drinking, this story ends with our team navigating the space once more as they live more bizarre adventures.
+After arriving at the bar, the scene repeats as the old captain and his drunk friend start fighting again and end up drinking, this story ends with our team navigating the space once more as they live more bizarre adventures.
 
 # The game's controls
 
@@ -104,25 +105,25 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 ### Combat
 
-- The game feature a clasic RPG turn-based combat sistem, make your actions count.
+- The game features a clasic RPG turn-based combat system, make your actions count.
 
-- Everyone has its own pace, keep track of your team members speed and be carefull with the agile monsters.
+- Everyone has its own pace, keep track of your team members speed and be careful with the agile monsters.
 
-- Stamina is needed to perform some special skills, remember to keep track of it since it can only be recovered with some items.
+- Stamina is needed to perform some special skills, remember to keep track of it since it can only be recovered with a few items.
 
 ### Random and Scripted Encounters
 
-- The game contains are scripted battles, like the boss battles.
+- The game contains nscripted battles, like the boss battles.
 
-- Some other fights depend on random number generation and a probability of encounter.
+- Other fights depend on random number generation and a probability of encounter.
 
 ### Basic AI
 
-- Because the most important gameplay feature in a RPG game is the combat we had to develop an AI that could control the enemies in combat choosing their actions determined by the behaviour of the enemy it will attack or be more defensive, this is mainly used in the boss.
+- Because the most important gameplay feature of a RPG game is the combat, we have to develop an AI that can control the enemies in combat choosing their actions determined by the behaviour of the enemy it will attack or be more defensive, this is mainly used by the boss.
 
 ### Different worlds to explore
 
-- All the levels are connected in the same galaxy so to move between them you will have to hop on your ship and travel through space to reach your destiny.
+- All the levels are connected within the same galaxy, so to move between them you will have to hop on your ship and travel through space to reach your destination.
 
 ### Ship features
 
@@ -130,25 +131,25 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 - You can only land in your objective's area or the bar itself.
 
-- While in your ship you may navigate around the menus and heal your team for the upcoming fights.
+- While in your ship, you may navigate around the menus and heal your team for the upcoming fights.
 
-### Cantina features
+### Bar features
 
-- Here you can interact with various NPC or talk to your teamates.
+- Here you can interact with various NPCs or talk to your teamates.
 
-- The first NPC is the drunk friend, he will set your quests and objectives.
+- The first NPC is the drunk friend, he will give you quests and objectives.
 
-- On the other side there's The Manager, he owns the place and will equip your team for the battles, both with new weapons and protection and healing related items in exchange of various materials.
+- On the other side there's The Innkeeper, he owns the place and will equip your team for the battles, both with new weapons and protection and healing related items in exchange of various materials.
 
-- You also can gather some fighting experience here fighting with countless irritating customers and sending them away for some rewards.
+- You can also gather some fighting experience here fighting with countless irritating customers and sending them away for some rewards.
 
 ### Dungeons
 
 - Inside a dungeon you control the whole team as one.
 
-- If you stay too close to an enemy they may attack you so be carefull.
+- If you stay too close to an enemy they may attack you, so be carefull.
 
-- Some chests may appear along your way fot the ultimate treasure, be sure to check for some new items.
+- Some chests may appear along your way for the ultimate treasure, be sure to check for some new items.
 
 - Every dungeon has its tricks, solve puzles, defeat powerfull foes or deactivate the traps to keep advancing.
 
@@ -182,7 +183,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 + Main ship and movement of the protagonist and his team.
 
-+ This ship, although in poor condition, is a reliable old woman capable of moving throughout the galaxy with ease. 
++ This ship, although in poor condition, is a reliable old piece of machinery capable of moving through the galaxy with ease.
 
 + Despite its poor conditions, it has a good place to live and it turns out to be welcoming.
 
@@ -198,9 +199,9 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 + Place in which it will play the role of *Town* and main center of advancement of history.
 
-+ In this the player will be able to talk to different unimportant NPCs or buy items.
++ In here, the player will be able to talk to different unimportant NPCs or buy items.
 
-+ Here the player can fight drunken NPCs who are not very friendly.
++ Here, the player can fight drunken NPCs who are not very friendly.
 
 + The player will receive missions from different characters within the Cantina.
 
@@ -226,7 +227,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 + First dungeon the player will find.
 
-+ In this, the player must be an observer to be able to solve the puzzles.
++ In this, the player must be observant to be able to solve the puzzles.
 
 + The player must be well equipped with enough potions to be able to defeat some hordes of enemies.
 
@@ -252,7 +253,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 ### Main character
 
-Growing up in a problematic neighborhood were being asaulted was at the order of the day, our little adventurer had to train himself in the offensive martial arts to survive, after joining the pirates he kept practising new moves to impress the ladies without any results to this day as he would always end up failing, he has great ambitions of his own but little to offer in a real combat situation.
+Growing up in a problematic neighborhood were being asaulted was at the order of the day, our little adventurer had to train himself in the offensive martial arts to survive, after joining the pirates, he kept practising new moves to impress the ladies without any results to this day as he would always end up failing. He has great ambitions of his own but little to offer in a real combat situation.
 
 Mainly focused on damage dealing and scaping death, he uses a set of variant light weapons known as "spatulas" for his attacks, over the years he has been practising his combat moves but he has never been in a battle of his own, he has created his own set of moves to deal major damage to a single target or a medium amount of damage affecting more than one target.
 
@@ -261,7 +262,7 @@ Mainly focused on damage dealing and scaping death, he uses a set of variant lig
 Several years have passed since this old captain stood foot in a battleground, his defensive traits let him stand his ground when it comes to recieve damage and protecting his teamates, long ago he could have been in the largest crew among the galaxy but for now he mainly goes to the bar to drink with an old friend to talk about the long past glory days.
 
 
-With a bast experience on the field he can barelly fight anymore so he focuses on suporting his teammates raising their spirits, his abilities consist in improving the team's overall stats such as ATK, DEF or SPL but he can also deal a medium amount of damage to single targets and inflicting debuffs to his enemies lowering their stats.
+With a bast experience on the field, he can barelly fight anymore so he focuses on suporting his teammates raising their spirits, his abilities consist on improving the team's overall stats such as ATK, DEF or SPL but he can also deal a medium amount of damage to single targets and inflicting debuffs to his enemies lowering their stats.
 
 
 ## Stats
@@ -309,15 +310,15 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 ## Enemy description
 
-+ Standard pirates: this pirates are only seen in the main character's dream, can be called *Dream Pirates*. They are very weak and can only use a basic slash.
++ Standard pirates: these pirates are only seen in the main character's dream, they can be called *Dream Pirates*. They are very weak and can only use a basic slash.
 
-+ Mutant rat: is quite sturdy and really restless. He usually attack all the travelers he finds because he always want to eat his cheese but they confuse the cheese with the smell of feet.
++ Mutant rat: is quite sturdy and really restless. It usually attacks all the travelers it finds because it always want to eat its cheese but they confuse the cheese with the smell of feet.
 
-+ Giant bat: usually comes in pairs. He is always in the dark of the dungeon, trying to aboid all the sun they can. It's if you attack a bat can appear a man with a strange disguise.
++ Giant bat: usually comes in pairs. It is always in the dark of the dungeon, trying to avoid all the sun they can. If you attack a bat, a wealthy man with a strange disguise may appear.
 
-+ Drunk customer: can be found in the Cantine, the bartender may offer rewards upon defeating them. Sometimes they start fighting each other.
++ Drunk customer: can be found in the Cantine, the Innkeeper may offer rewards upon defeating them. Sometimes they start fighting with each other.
 
-+ Captain Rat-eye: the main boss of the first dungeon. It said that he was a human captain long time ago, but after arriving to the moon and try to eat a piece of it, he transformed into a Captain Rat-eye.
++ Captain Rat-Eye: the main boss of the first dungeon. It said that it was a human captain long time ago, but after arriving to the moon and trying to eat a piece of it, he transformed into a Captain Rat-Eye.
 
 ## Enemy stats
 
@@ -335,8 +336,8 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 | Name | Description | 
 | :--: | :---------: | 
-| Enraged bite | It's the main attack. Consists in a bite to one team member to deal basic damage. |
-| Tail whip | The mutant rat uses his tail as a whip to deal light damage to all team members. |
+| Enraged bite | It's the main attack. It consists of a bite to one team member to deal basic damage. |
+| Tail whip | The mutant rat uses its tail as a whip to deal light damage to all team members. |
 
 ### Giant bat
 
@@ -359,7 +360,7 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 | :--: | :---------: | 
 | Summon the pack | Calls for help and summons up to 1 or 2 Mutant rats. |
 | Intensive cheese eating | Spends 1 turn eating cheese to restore 15% of HP. |
-| Hard bite | Deals heavy damage to one target, in the next turn he can't move as he's cleaning his teeth. |
+| Hard bite | Deals heavy damage to one target, in the next turn it can't move as it's cleaning his teeth. |
 | Body slam | Deals moderate damage to all his enemies. |
 | Old special | Just before dying the Captian Rat-eye prepares a tornado tail whip hitting all creatures in the field with heavy damage. |
 
@@ -404,44 +405,44 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 ## Scene 0 - Tutorial battle
 
-First of all you will be introduced in an unrealistic battle to teach you the ropes of the UI menus and how the battles work, this battle will be held in a massive deck later seen in the Fancy Ship
+First of all you will be introduced to an unrealistic battle to teach you the ropes of the UI menus and how the battles work, this battle will be held in a massive deck later seen in the Fancy Ship
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/bigship_map_2.png)
 
 ## Scene 1 - Fancy Ship: Kitchen
 
-In this scene the player appears in the "Spawn room kitchen" at the bottom left of the screen, after a dialog with the chef he is sent to clean the outer engines with a special suit, here you have complete control of the character's movement and you can go to the "general lunch room" but the objective is to go to the "Maintenance room" located at the right of the scene accesible through the small "maintenance hallway" sorting some of the pipes in the way.
+In this scene, the player appears in the "Spawn room kitchen" at the bottom left of the screen, after a dialog with the chef he is sent to clean the outer engines with a special suit, here you have complete control of the character's movement and you can go to the "general lunch room" but the objective is to go to the "Maintenance room" located at the right of the scene accesible through the small "maintenance hallway" sorting some of the pipes in the way.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_1.png)
 
 ## Scene 2 - Fancy Ship: Ship's main deck
 
-In this scene the player must move from the bottom left to the upper middle of the scene with the special suit ready to go clean the outer engines tied up in a rope, some barrels and unaccesible stair decorate the scenenary.
+In this scene, the player must move from the bottom left to the upper middle of the scene with the special suit ready to go clean the outer engines tied up in a rope, some barrels and unaccesible stair decorate the scenenary.
 
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_2.png)
 
 ## Scene 3 - Rusty Ship: Entrance
 
-Next up the player finds himself on board of an small, old ,rusty ship, appearing from the upper middle region of the scene the player must go to the "Acces to control room", some broken stairs as well as beer barrels and broken boxes block the player from going to other regions of the ship. There's also a closed trapdoor wich leads to the ship's rooms.
+Next up, the player finds himself on board of a small, old, rusty ship, appearing from the upper middle region of the scene the player must go to the "Acces to control room", some broken stairs as well as beer barrels and broken boxes block the player from going to other regions of the ship. There's also a closed trapdoor wich leads to the ship's rooms.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_3.png)
 
 ## Scene 3.2 - Rusty Ship: Command Room
 
-Once inside the "command room" the player may interact with the old captain to triger a cutscene where he will be wounded with a beer bottle
+Once inside of the "command room" the player may interact with the old captain to trigger a cutscene where he will be wounded by a beer bottle
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_3_2.png)
 
 ## Scene 4 - Cantina: Fuel Station
 
-The player awakes inside the "command room" and exits the ship to find himself on a small ateroid with a gas station and a bar, the player cannot fall of the scenary, instead has to interact with the "bar's entrance" to enter the bar.
+The player awakes inside the "command room" and exits the ship to find themselves on a small ateroid with a gas station and a bar, the player cannot fall off the scenary, instead, they have to interact with the "bar's entrance" to enter the bar.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_4.png)
 
 ## Scene 5 - Cantina: Inside
 
-Once inside the bar the player gets called to the "batender's location" after some talk the player sees the old captain and his friend drinking in the "captin's drunk friend location", here the player will recieve his main quest, after completing it and returning to the bar the bartender will offer a job for the main character. Some tables and chairs full of drunk people decorate the scene as well as the bar full of beer and wine bottles and there's a blocked kitchen door too.
+Once inside the bar, the player gets called to the "batender's location". After a talk, the player sees the old captain and his friend drinking in the "captain's drunk friend location", here the player will recieve his main quest, after completing it and returning to the bar the bartender will offer a job for the main character. Some tables and chairs full of drunk people decorate the scene as well as the bar full of beer and wine bottles and there's a blocked kitchen door too.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_5.png)
 
