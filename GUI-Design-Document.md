@@ -12,8 +12,19 @@
   - [Narrative Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#narrative-screen)
 
 # Introduction
+
+In this page you will find any information needed for all the UI elements in our game, ambientation wise we liked the space/pirates theme as explained in the GDD Narrative Structure and the pixel art style.
+
+We thought of keeping the UI elements as clear as posible so that any player will find it easy to navigate between menus and options
+
 # Technical Guidelines
+
+
+
 # Artistic Guidelines
+
+
+
 # User Interface
 
 ### Main Menu Screen
