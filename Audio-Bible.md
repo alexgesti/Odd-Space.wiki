@@ -19,11 +19,17 @@ Some instruments of the music are the ones old sailors used, like accordions, hu
 
 ## References
 [Randy Dandy Oh](https://youtu.be/XriL1z1xElE)
+
 [Drunken Sailor](https://youtu.be/QAmKqy-Vz6c)
+
 [The Sims 2 - Edge of Town](https://youtu.be/1VslefyBAp4)
+
 ["The Mutineer" - Among Us Space Shanty](https://soundcloud.com/jt_musicteam/the-mutineer-among-us-space-shanty)
+
 [Bojack Horseman - Opening Credits Theme Song](https://www.youtube.com/watch?v=rQvIR1oL1vE&ab_channel=Netflix)
+
 [Futurama - Main Theme](https://www.youtube.com/watch?v=Tz8HmN2uvuk&ab_channel=ChristopherTyng-Topic)
+
 [Accordion Secret Boss Theme](https://youtu.be/h5wwMf31Afg)
 
 # Technical Guideline
