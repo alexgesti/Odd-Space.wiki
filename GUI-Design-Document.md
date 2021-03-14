@@ -59,6 +59,7 @@ The game over screen trigers upon team's defeat, it lets you retry from the last
 
 ### Narrative screen
 
+This screen shows up in within the cutscenes and any written dialog will be shown belog
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/narrative_ui.png)
 
