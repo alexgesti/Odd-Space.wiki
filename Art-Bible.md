@@ -115,3 +115,6 @@ The game will use a top-down view such as the ones from the following images.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_8_2_sketch.png)
 # Dialog Art
 # User Interface
+
+***
+Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
