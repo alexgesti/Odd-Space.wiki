@@ -40,8 +40,8 @@ A general caledar that shows every important event on the development process. I
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |***01-07***|-|**Sprint**|-|-|-|-|-|
 |***08-14***|-|-|-|-|**Sprint**|END: Prod. Plan / TDD|**Sprint** / `Concept Discovery Deadline`|
-|***15-21***|-|Pitch Presentation / **_Finish Preproduction_**|**_Start Production_**|-|-|-|-|
-|***22-28***|-|-|-|-|-|-|-|
+|***15-21***|-|Pitch Presentation / **_Finish Preproduction_**|**_Start Production_**|-|-|**Sprint**|-|
+|***22-28***|-|-|-|-|-|**Sprint**|-|
 |***29-31***|-|-|-|||||
 
 ### April
