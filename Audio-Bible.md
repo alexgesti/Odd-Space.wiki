@@ -38,7 +38,7 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 ## Sound
 - Sounds (Fx) format: .wav 
 - The files are in their respective folder inside “output/assets/audio/fx”
-- The sounds will appear from time to time or as feedback of an action.
+- The sounds will appear from time to time or as feedback for an action.
 
 ## Music
 - Music format: .ogg 
