@@ -1,13 +1,17 @@
 # Index
-- [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#introduction)
-- [Audio Style](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-style)
-  - [References](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#introduction)
-- [Technical Guideline](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#technical-guideline)
-  - [Sound](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#sound)
-  - [Music](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#music)
-- [Audio Assets](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-assets)
-  - [Sound](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#sound-1)
-  - [Music](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#music-1)
+- [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#introduction)
+- [Format](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#format)
+  - [Sprite Size](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#sprite-size)
+  - [Naming Convention](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#naming-convention)
+  - [Color options](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#color-options)
+- [Art Style and Level of Detail](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#art-style-and-level-of-detail)
+- [Camera Position](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#camera-position)
+- [Color Palettes](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#color-palettes)
+- [Format](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#format)
+- [Format](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#format)
+- [Format](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#format)
+- [Format](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#format)
+- [Format](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#format)
 
 # Introduction
 # Format
