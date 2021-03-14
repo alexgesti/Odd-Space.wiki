@@ -459,7 +459,7 @@ Upon arriving to the second floor a miniboss encounter with a orde of 5 enemies.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_1.png)
 
 
-- A secret door can be unlocked if the player interacts with the levers to form a star shape.
+- A secret door can be unlocked if the player interacts with the levers to form a star shape if the previous sequence has been completed.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_4.png)
 
