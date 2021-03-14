@@ -18,50 +18,70 @@ We thought of keeping the UI elements as clear as posible so that any player wil
 
 # User Interface
 
-### Main Menu Screen
+## Main Menu Screen
 
-This is the main menu of our game, from here you can start a new game, continue from last save file, open the options menu, show the credits screen or exit the game, the menu shows an animation of your current ship and the game's title.
+- This is the main menu of our game from here you can:
+- Start a new game
+- Continue from last save file
+- Open the options menu
+- Show the credits screen 
+- Exit the game
+
+The menu also shows an animation of your current ship if the options screen is disabled and the game's title.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/main_menu_ui.png)
 
 
-### Settings Screen
+## Settings Screen
 
-From the options menu you can adjust the volume of the music or the sound effects in the game, enable fullscreen mode, use the Vsync feature, enable the gamepad configuration and show the controls for both gamepad and keyboard configurations.
+- From the options menu you can:
+- Adjust the volume of the music 
+- Adjust the volume of the sound effects in the game
+- Enable fullscreen mode
+- Enable the Vsync feature
+- Enable the gamepad configuration 
+
+As well as showing the controls for both gamepad and keyboard configurations.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/settings_menu_ui.png)
 
-### Credits Screen
+## Credits Screen
 
-The credits screen shows the team members, their roles and a personal quote from each other.
+- The credits screen shows the team members, their roles and a personal quote from each other.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/credits_ui.png)
 
-### Battle Screen
+## Battle Screen
 
-In the battle screen you can see your character's turn posible actions in the upper left, in the uper right section you can acces to all the special skills the character has learned, in the bottom of the screen you can see the team's Health Points and Special Points.
+- In the battle screen you can see your character's turn posible actions in the upper left
+- In the upper right section you can acces to all the special skills the character has learned
+- In the bottom of the screen you can see the team's Health Points and Special Points.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/combat_ui.png)
 
-### Pause Screen
+## Pause Screen
 
-From the pause screen you can resume your game, load from the last save file, enter the settings menu or go back to the game's main title screen
+- From the pause screen you can:
+- Resume your game
+- Load from the last save file
+- Enter the settings menu
+- Go back to the game's main title screen
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/pause_ui.png)
 
-### Win/Lose Screen
+## Win/Lose Screen
 
-The win screen shows at the end of your adventure, it lets you decide if you want to start the game keeping your level and items or exiting to the main title.
+- The win screen shows at the end of your adventure, it lets you decide if you want to start the game keeping your level and items previously aquired or exit to the main title.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/win_screen_ui.png)
 
-The game over screen trigers upon team's defeat, it lets you retry from the last save file or leave to the main menu
+- The game over screen trigers upon team's defeat, it lets you retry from the last save file or leave to the main menu
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/lose_screen_ui.png)
 
-### Narrative screen
+## Narrative screen
 
-This screen shows up in within the cutscenes and any written dialog will be shown belog
+- This screen shows up in within the cutscenes and any written dialog will be shown belog
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/narrative_ui.png)
 
