@@ -173,19 +173,19 @@ As told above, a week before from the delivery of the final product, we will mak
 
 Finishing the last *sprint meet* on Saturday, the team will create a build for *Internal QA session* on Friday and Saturday. 
 
-That build will have the current part of the game working, in case it dosen't work, the lead ammong the teammates will errase that part of the coding doing the bug or crash and then release a build. Later the lead will upload a issue with the problem and espicification on how to repair that bug.
+That build will have the current part of the game working, in case it dosen't work, the lead ammong the teammates will erase that part of the code doing the bug or crash and then release a build. Later the lead will upload an issue with the problem and spicification on how to repair that bug.
 
-On Friday, an 3 teammates, usually 1 coding, 1 designer and lead, will be performing *Internal QA sessions* 3 times during the day with 3 hours of playtesting. 
-If the lead sees that there is a major bug, the whole team will came to test the game to report the issue, but for minor bugs, the bugs will be report for later and then, talk with the teammates about that. 
+On Friday, 3 teammates, usually 1 coding, 1 designer and lead, will be performing *Internal QA sessions* 3 times during the day with 3 hours of playtesting. 
+If the lead sees that there is a major bug, the whole team will come to test the game and report the issue, but for minor bugs, they will be reported for later and then, talk with the teammates about that. 
 
 The objective of these sessions is to check if the features implemented work as expected and then try to find as many bugs as possible. When the session is finished, the lead will be checking the issues reported and begin to analize them and communicate to the teammates.
 
 ## External Quality Assurance
 
-Finishing the last *Internal QA session* on Saturday, the team will prepare some a questions for the externals testers. 
+Finishing the last *Internal QA session* on Friday, the team will prepare some questions for the externals testers.
 
-On Saturday, an 2 teammates, usually 1 designer and the lead, will be performing *External QA sessions* with 3 different testers during a period of 2-3 hours. 
-If the testers sees that there is a major bug, the lead will be communicate inmediatly and then the whole team will be informed about the issue, but for minor bugs, the bugs will be report for later and then, talk with the teammates about that. 
+On Saturday, 2 teammates, usually 1 designer and the lead, will be performing *External QA sessions* with 3 different testers during a period of 2-3 hours. 
+If the testers see that there is a major bug, the lead will be communicated inmediatly and then the whole team will be informed about the issue, but for minor bugs, they will be reported for later and then, talk with the teammates about that.
 
 The objective of these sessions is to check if the features implemented work as expected and then try to find as many bugs as possible. When the session is finished, the lead will be checking the issues reported and begin to analize them and communicate to the teammates.
 
