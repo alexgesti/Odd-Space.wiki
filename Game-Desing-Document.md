@@ -11,6 +11,9 @@
   - [Special abilities](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#special-abilities)
   - [Actions](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#actions)
 - [AI](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#ai)
+  - [Enemy description](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#enemy-description)
+  - [Enemy stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#enemy-stats)
+  - [Enemy abilities](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#enemy-abilities)
 - [Items stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#items-stats)
 - [Quests and puzzles solved](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#quests-and-puzzles-solved)
 
@@ -304,7 +307,7 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 # AI
 
-## Enemies description
+## Enemy description
 
 + Standard pirates: this pirates are only seen in the main character's dream, can be called *Dream Pirates*. They are very weak and can only use a basic slash.
 
@@ -316,7 +319,7 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 + Captain Rat-eye: the main boss of the first dungeon. It said that he was a human captain long time ago, but after arriving to the moon and try to eat a piece of it, he transformed into a Captain Rat-eye.
 
-## Stats
+## Enemy stats
 
 |  Character  | LV | Heal (HP) | Attack (ATK) | Defense (DEF) | Spell (SPL) | Speed (SPD) | Agility (AGL) | Luck (LCK) |
 | :---------: | :-: | :-------: | :----------: | :-----------: | :---------: | :---------: | :-----------: | :--------: |
@@ -326,7 +329,7 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 | Drunk customer | 2 | 40 | 14 | 4 | 2 | 4 | 2 | 6 | 
 | Captain Rat-eye | 7 | 175 | 105 | 56 | 14 | 84 | 98 | 42 | 
 
-## Abilities
+## Enemy abilities
 
 ### Mutant rat
 
