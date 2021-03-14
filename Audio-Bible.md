@@ -71,16 +71,16 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 ### Enemy
 | PROP | SUBTYPE | ACTION | DESCRIPTION | NAME |
 | ---- | ------- | ------ | ----------- | ---- |
-
-| Rat | Enemy | Appear | Rat appear | rat_appear |
-| Bat | Enemy | Appear | Bat appear | bat_appear |
-| Drunk Customer | Enemy | Appear | Drunk customer appear | drunk_appear |
-| Captain Rat-eye | Enemy | Appear | Captain Rat-eye appear | captain_rat_appear |
+| Pirate | Enemy | Appear | Pirate appear | pirate_appear |
 | Pirate | Enemy | Attack | Pirate attack cry | pirate_attack |
+| Rat | Enemy | Appear | Rat appear | rat_appear |
 | Rat | Enemy | Attack | Rat attack cry | rat_attack |
+| Bat | Enemy | Appear | Bat appear | bat_appear |
 | Bat | Enemy | Attack | Bat attack cry | bat_attack |
-| Drunk Customer | Enemy | Attack cry | Drunk customer attack | drunk_attack |
-| Captain Rat-eye | Enemy | Attack cry | Captain Rat-eye attack | captain_rat_attack |
+| Drunk Customer | Enemy | Appear | Drunk customer appear | drunk_appear |
+| Drunk Customer | Enemy | Attack | Drunk customer attack cry | drunk_attack |
+| Captain Rat-eye | Enemy | Appear | Captain Rat-eye appear | captain_rat_appear |
+| Captain Rat-eye | Enemy | Attack | Captain Rat-eye attack cry | captain_rat_attack |
 | All enemies | Enemy | Death | All enemies death | enemy_death |
 | All enemies | Enemy | Hit | All enemies hit | enemy_death |
 | All enemies | Enemy | Ability | All enemies physical ability | enemy_physical_death |
@@ -99,6 +99,23 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 ### Environment
 | PROP | SUBTYPE | ACTION | DESCRIPTION | NAME |
 | ---- | ------- | ------ | ----------- | ---- |
+| General | Environment | Conversation | NPC talking | NPC_talking |
+| General | Environment | Chest | Opening chest | opening_chest |
+| Cutscene 1 | Environment | Restaurant | Environment sounds of loud people in a restaurant | restaurant_sounds |
+| Scene 1 | Environment | Crowd | Environment sounds of crowd walking | crowd_sound |
+| Cutscene 1 | Environment | Buzz | Loud buzz | buzz_sound |
+| Scene 3/3.2 | Environment | Engine | Loud Engine | engine_sound |
+| Scene 3/3.2 | Environment | Rudder | Rudder rotating | rudder_sound |
+| Scene 4 | Environment | Light | Flicking light | flickling_light |
+| Scene 5 | Environment | Drunk | Drunk Gibberish | gibberish_sound |
+| Scene 5 | Environment | Drunk | Drunk Burp | burp_sound |
+| Scene 6 | Environment | Rocket | Movement | Rocket movement sound from the ship | rocket_sound |
+| Scene 7 | Environment | Wind | Wind blowing | wind_sound |
+| Scene 7/8 | Environment | Dungeon | Rat | rat_sound |
+| Scene 7/8 | Environment | Dungeon | Bat | bat_sound |
+| Scene 8 | Environment | Dungeon | Water drops | water_drops |
+| Scene 8 | Environment | Dungeon | Bones falling | bones_falling |
+| Scene 8 | Environment | Dungeon | Stone falling | stone_falling |
 
 ## Music
 | SCENE | SUBTYPE | ACTION | DESCRIPTION | NAME |
