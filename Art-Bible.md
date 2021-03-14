@@ -77,31 +77,51 @@ The game will use a top-down view such as the ones from the following images.
 >*Eastward (to be released in 2021)*
 
 # Color Palettes
-### Main Character
+## Main Character
+The main character has a basic clothing with drapes and leather, apart from that, it will have two main accents that give detail to the character. There's two different versions of these accents for possible iterations of the character in different game loops.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/main_character_palette_1.png)
-
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/main_character_palette_2.png)
 
-### Space Pirates
+## Space Pirates
+The space pirates that appear in the first scene need to have a clean look and have a "sciency" appearance, that's why we use the blue cold colors with a pastel or white-ish tone.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/space_pirates_palette_.png)
-### Head Chef
+
+## Head Chef
+The Head Chef we encounter in the first Scene has to appear like a working man, but still denote cleanliness, we will do that by using white colors and the vivid color of the hair in combination with the stains colors.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/head_cheff_palette.png)
-### Old Captain
+
+## Old Captain
+This character has dark tones in his clothes and has a white (or blonde) beard, he has a pink skin typical of the classical drunk men skin.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/old_captain_palette_1.png)
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/old_captain_palette_2.png)
-### Drunk Men
+
+## Drunk Men
+The drunk men at the bar will have brown colors that are similar to the ale they drink, they are designed this way to signify they are basic enemies with nothing too special or crazy about them.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/drunk_man_palette.png)
-### Bat
+
+## Bat
+The bat will be the first enemy we find in the wild, we will give them bright colors in the red/purple scale that remind us of the blood sucking abilities.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/bat_palette.png)
-### Rat
+
+## Rat
+The small rats will be a smaller enemy in a space where we will also find a boss, that's why we keep the colors simple with minor red touches.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/rat_palette.png)
-### Giant Rat Boss
+
+## Giant Rat Boss
+This is the strong boss we fight, it follows the same color palette as the normal rat, but ads some clothing and will have more red accents.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/giant_rat_palette.png)
-### Fancy Ship
+
+## Fancy Ship
+This is the ship we find ourselves in at the beginning of the came, to show the contrast with the latter ship, it will have blue colors as well as the wood and the metal ones.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/ship_palette_1.png)
-### Rusty Ship
+
+## Rusty Ship
+This rusty ship will have used metal and rusty tones, along with dirty green.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/ship_palette_2.png)
+
 # Character Design
+
+
 # Environment Design
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_1_sketch.png)
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_2_sketch.png)
