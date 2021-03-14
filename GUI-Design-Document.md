@@ -1,6 +1,7 @@
 # Index
 - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#introduction)
 - [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#user-interface)
+- [References]()
   - [Main Menu Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#main-menu-screen)
   - [Settings Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#settings-screen)
   - [Credits Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#credits-screen)
@@ -87,6 +88,7 @@ As well as showing the controls for both gamepad and keyboard configurations.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/narrative_ui.png)
 
+# References
 
 ***
 Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
