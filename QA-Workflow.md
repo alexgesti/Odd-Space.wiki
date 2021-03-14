@@ -23,6 +23,8 @@ There are 2 different workflows that we will use during production of the game i
 
 ### ***QA session***
 
+Dates of these seasions are specified in the [General calendar 0f work](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#general-calendar-of-work)
+
 1. Create playtesting document.
 2. Brief explanation of the game so far.
 3. Play the game, analizing every step the tester makes.
@@ -79,6 +81,52 @@ There are 2 different workflows that we will use during production of the game i
     - File type: NONE
 
 # Milestone delivery protocol
+
+In order to organize the development of the project, our team has two different tipes of milestones: internal and external ones.
+
+Internal milestones refers to weekly objectives that we try to achive in order to create the game at the correct pace so we have to crunch as little as possible.
+
+External ones are those set by the university calendar. There are 4: concept discovery, vertical slice, alpha and gold, but we are centering the delivery protocol only for the last 3.
+
+## Internal milestone
+
+Each week, on saturdays, the team gets reunited to do a sprint meeting. In these, each member will expose the work they have done during the week, and that information will be processed to check if the weekly objectives have been fulfilled.
+
+After that, new objectives for the following week will be set.
+
+You can see the sprint process in more detail in the [sprint workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#sprint-workflow)
+
+## External milestone
+
+For the external milestones, our team will conduct 2 QA sessions (friday and saturday) the week before the due date and, after the second one, there will be a sprint meeting to talk about the results of these sessions.
+
+The following week, the one with the milestone deadline, will be dedicated to solve the various issues found in the QA sessions and on saturday, a sprint meeting will be done to check if everything is fixed.
+
+The external milestones that are stablished as of 14/03/2021 are:
+
+### Vertical slice
+
+  - Due date: 18/04/2021
+  - Content:
+    - Basic screens (Logo, Title, Gameplay and Battle)
+    - Player movement
+    - Combat system
+
+### Alpha
+
+  - Due date: 16/05/2021
+  - Content:
+    - Game configuration on Options screen
+    - Puzzles and dungeons
+    - Stats menu
+
+### Gold
+
+  - Due date: 02/06/2021
+  - Content:
+    - Webpage and trailer
+    - Game installer
+    - Responsive menus
 
 # Bug properties
 
