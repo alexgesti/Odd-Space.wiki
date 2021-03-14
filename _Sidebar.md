@@ -36,9 +36,8 @@
 5. [GUI Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document)
 
     - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#introduction)
-    - [Technical Guidelines](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#technical-guidelines)
-    - [Artistic Guidelines](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#artistic-guidelines)
     - [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#user-interface)
+    - [References](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#references)
 
 6. [Art Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible)
 
@@ -49,15 +48,12 @@
     - [Color Palettes](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#color-palettes)
     - [Character Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#character-design)
     - [Environment Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#environment-design)
-    - [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#user-interface)
-    - [Dialog Art](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#dialog-art)
 
 7. [Audio Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible)
    - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#introduction)
    - [Audio Style](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-style)
    - [Technical Guideline](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#technical-guideline)
    - [Audio Assets](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-assets)
-
 
 8. [QA Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow)
 
