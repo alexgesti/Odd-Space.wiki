@@ -46,7 +46,7 @@ There are 2 different workflows that we will use during production of the game i
  ### Repository Platform
  - [GitHub](https://github.com/)
     - Owner: Microsoft
-    - Explanation of use: project organization, working platform and repository management.
+    - Explanation of use: project organization, working platform and repository management, bug report using issues.
     - File type: NONE
 
  ### Map Editor
