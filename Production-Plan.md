@@ -48,8 +48,8 @@ A general caledar that shows every important event on the development process. I
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |***01-04***||||-|-|**Sprint**|-|
-|***05-11***|-|-|-|-|-|**Sprint**|-|
-|***12-18***|-|-|-|-|QA session|QA session / **Sprint**|`Vertical Slice Deadline`|
+|***05-11***|-|-|-|-|QA session|QA session / **Sprint**|-|
+|***12-18***|-|-|-|-|-|**Sprint**|`Vertical Slice Deadline`|
 |***19-25***|-|-|-|-|-|**Sprint**|-|
 |***26-30***|-|-|-|-|-|||
 
@@ -57,16 +57,16 @@ A general caledar that shows every important event on the development process. I
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |***01-02***||||||**Sprint**|-|
-|***03-09***|-|-|-|-|-|**Sprint**|-|
-|***10-16***|-|-|-|-|QA session|QA session / **Sprint**|`Alpha Deadline`|
+|***03-09***|-|-|-|-|QA session|QA session / **Sprint**|-|
+|***10-16***|-|-|-|-|-|**Sprint**|`Alpha Deadline`|
 |***17-23***|-|-|-|-|-|**Sprint**|-|
-|***26-30***|-|-|-|-|-|**Sprint**|-|
+|***26-30***|-|-|-|-|QA session|QA session / **Sprint**|-|
 |***31***|-|||||||
 
 ### June
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-06***||QA session|QA session / **Sprint**|`Gold Deadline` / **_Finish Production_**|**_Start Postproduction_**|-|-|
+|***01-06***|||**Sprint**|`Gold Deadline` / **_Finish Production_**|**_Start Postproduction_**|-|-|
 |***07-13***|-|-|-|-|-|-|-|
 |***14-20***|-|-|-|-|-|-|-|
 |***21-27***|-|-|-|-|-|-|-|
