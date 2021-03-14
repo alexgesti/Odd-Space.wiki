@@ -8,11 +8,11 @@
      - [Alpha](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#alpha)
      - [Gold](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#gold)
 - [Bug properties](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#bug-properties)
-    -[Properties](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#properties)
-    -[Issue template](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#issue-template)
+    - [Properties](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#properties)
+    - [Issue template](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#issue-template)
 - [Quality Testing process](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#quality-testing-process)
-    -[Internal Quality Assurance](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#internal-quality-assurance)
-    -[External Quality Assurance](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#external-quality-assurance)
+    - [Internal Quality Assurance](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#internal-quality-assurance)
+    - [External Quality Assurance](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#external-quality-assurance)
 
 
 # Workflow
