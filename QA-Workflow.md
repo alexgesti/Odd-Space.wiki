@@ -8,7 +8,7 @@
 
 # Workflow
 
-There are 2 different workflow that we will use during production of the game in preproduction, alpha and beta stages:
+There are 2 different workflows that we will use during production of the game in preproduction, alpha and beta stages:
 
 ### ***Sprint workflow***
 
@@ -31,6 +31,52 @@ There are 2 different workflow that we will use during production of the game in
 6. Talk about them on the next sprint.
 
 # Software
+
+### Code Editor
+ - [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/es/)
+    - Owner: Microsoft
+    - Explanation of use: coding and creation of the project.
+    - File type: .sln, .dll, .lib, .c, .cpp, .h, .exe, ...
+
+ - [Beyond Compare](https://www.scootersoftware.com/)
+    - Owner: Scooter Software
+    - Explanation of use: compare various folders or code files.
+    - File type: NONE
+
+ ### Repository Platform
+ - [GitHub](https://github.com/)
+    - Owner: Microsoft
+    - Explanation of use: project organization, working platform and repository management.
+    - File type: NONE
+
+ ### Map Editor
+ - [Tiled](https://www.mapeditor.org/)
+    - Owner: Thorbjørn Lindeije
+    - Explanation of use: map creation and edition.
+    - File type: .tmx, .xml
+
+ ### Sprite Editor
+ - [Aseprite](https://www.aseprite.org/)
+    - Owner: David Capello
+    - Explanation of use: creation, edition and animation of sprites
+    - File type: .png
+
+ ### Audio Editor
+ - [rFXGen](https://raylibtech.itch.io/rfxgen)
+    - Owner: Raylib Technologies
+    - Explanation of use: creation of randomly generated fx.
+    - File type: .wav
+
+ - [Adobe Audition CC 2019](https://www.adobe.com/es/products/audition.html)
+    - Owner: Adobe Creative Cloud
+    - Explanation of use: creation and modification of audio files.
+    - File type: .ogg, .wav
+
+### Organization
+- [HacknPlan](https://hacknplan.com/)
+    - Owner: Christian Estévez López
+    - Explanation of use: organize tasks individually with full detailed information.
+    - File type: NONE
 
 # Milestone delivery protocol
 
