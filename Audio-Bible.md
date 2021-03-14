@@ -17,6 +17,8 @@ Odd Space uses sound effects and music form the [Fresh Start Game Dev Assets Bun
 The audios used are 8-bit style. The music is based on sea shanties and futuristic songs. 
 Some instruments of the music are the ones old sailors used, like accordions, hurdy gurdies, drums, etc; and futuristic instruments like theremin and synthesizers. 
 
+Dialogues are white noise adapted to the text that the character is speaking, like the dialogues in [Undertale](https://store.steampowered.com/app/391540/Undertale/)
+
 ## References
 [Randy Dandy Oh](https://youtu.be/XriL1z1xElE)
 
@@ -32,12 +34,21 @@ Some instruments of the music are the ones old sailors used, like accordions, hu
 
 [Accordion Secret Boss Theme](https://youtu.be/h5wwMf31Afg)
 
+[Undertale Voice SFX](https://www.youtube.com/watch?v=-HEhl8kq1rA)
+
 # Technical Guideline
 ## Sound
+- Sounds (Fx) format: .wav 
+- The files are in their respective folder inside “output/assets/audio/fx”
+- The sounds will appear from time to time or as feedback of an action.
+
 ## Music
-## Dialoge
+- Music format: .ogg 
+- The files are inside “output/assets/audio/music”
+- The music will be in loop at its respective scene or event.
+
 # Audio Assets
 ## Sound
 ## Music
-## Dialoge
+
 
