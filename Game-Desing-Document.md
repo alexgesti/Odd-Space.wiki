@@ -397,25 +397,22 @@ The moment the player reaches the planet, he must enter the dungeon straight ahe
 
 ## Scene 8 - Dungeon: Level 1
 
-Once inside the dungeon the player must find out how to open the main 2 doors, the first door opens upon a sequence of lever activations in the same floor, the sequence can be guessed from an interactualble in the same room as the ladder to the second floor. For the second door the player must repeat the sequence but this time he has to move to the second floor and draw the figures with lever activations in the same order as he did for the first door
+Once inside the dungeon the player must find out how to open the main 2 doors, the first door opens upon a sequence of lever activations in the same floor, upon activation of each lever an encouter is trigered with 3 enemies ,the sequence can be guessed from an interactualble in the same room as the ladder to the second floor. For the second door the player must repeat the sequence but this time he has to move to the second floor and draw the figures with lever activations in the same order as he did for the first door.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_1.png)
 
 ## Scene 8.2 - Dungeon: Level 2
 
+Upon arriving to the second floor a miniboss encounter with a orde of 5 enemies. In this floor the player must draw the figures used to open the first door in the same order activating a series of levers.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_3.png)
 
-
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_2.png)
-
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_1.png)
 
 
-
 A secret door can be unlocked if the player interacts with the levers to form a star shape.
-
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_4.png)
 
