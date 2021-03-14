@@ -4,7 +4,7 @@
   - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#story)
 - [The game's controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#the-games-controls)
 - [Gameplay Features](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#gameplay-features)
-- [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps-&-buidlings)
+- [Maps & buildings](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps)
 - [Units](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#units)
   - [Team members description](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#team-members-description)
   - [Stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#stats)
