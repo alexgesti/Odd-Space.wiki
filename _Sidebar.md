@@ -35,6 +35,10 @@
 
 5. [GUI Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document)
 
+- [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#introduction)
+- [Technical Guidelines](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#technical-guidelines)
+- [Artistic Guidelines](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#artistic-guidelines)
+- [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#user-interface)
 
 6. [Art Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible)
 
