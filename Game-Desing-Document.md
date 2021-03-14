@@ -10,7 +10,7 @@
   - [Stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#stats)
   - [Special abilities](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#special-abilities)
   - [Actions](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#actions)
-- [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps)
+- [AI](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#ai)
 - [Buildings](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#buildings)
 - [Items stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#items-stats)
 - [Quests and puzzles solved](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#quests-and-puzzles-solved)
@@ -160,7 +160,13 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 # Maps
 
+## Fancy Ship
 
++ First map of the game, where our protagonist strats in the kitchen doing his work like a kitchen boy.
+
++ This ship belongs to a famous pirate well know in all galaxy.
+
++ It is built with ebony wood and well decorated in the dining room and main living room, meanwhile the kitchen and maintenance parts are very poorly maintained and full of pipes, smoke and grease.
 
 ### Scene 1 - Fancy Ship: Kitchen
 
@@ -170,6 +176,14 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/bigship_map_2.png)
 
+## Rusty Ship
+
++ Main ship and movement of the protagonist and his team.
+
++ This ship, although in poor condition, is a reliable old woman capable of moving throughout the galaxy with ease. 
+
++ Despite its poor conditions, it has a good place to live and it turns out to be welcoming.
+
 ### Scene 3 - Rusty Ship: Entrance
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/oldship_map_1.png)
@@ -177,6 +191,16 @@ These controlls can be fully modified by the player anytime if he/she does not l
 ### Scene 3.2 - Rusty Ship: Command Room
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/oldship_map_2.png)
+
+## Cantina
+
++ Place in which it will play the role of *Town* and main center of advancement of history.
+
++ In this the player will be able to talk to different unimportant NPCs or buy items.
+
++ Here the player can fight drunken NPCs who are not very friendly.
+
++ The player will receive missions from different characters within the Cantina.
 
 ### Scene 4 - Cantina: Fuel Station
 
@@ -186,9 +210,27 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/bar_map_2.png)
 
+## General Map
+
++ The main map of the game, in which the player can move from one point to another.
+
++ This map, at the moment, only shows the places found by the captain, perhaps one day in one of his adventures they will come to find unknown places.
+
 ### Scene 6 - General Map
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/space_map_1.png)
+
+## Dungeon
+
++ First dungeon the player will find.
+
++ In this, the player must be an observer to be able to solve the puzzles.
+
++ The player must be well equipped with enough potions to be able to defeat some hordes of enemies.
+
++ This dungeon will be a cave with some curious writings.
+
++ The particular creatures of this place are usually rats and bats, although the player may find some unexpected surprise at the bottom of this cave.
 
 ### Scene 7 - Dungeon: Entrance
 
@@ -353,6 +395,8 @@ Upon leaving through the "bar's exit" and "team's ship entrance" seen in previou
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_6.png)
 
 ## Scene 7 - Dungeon: Entrance
+
+The moment the player reaches the planet, he must enter the dungeon straight ahead.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_7.png)
 
