@@ -304,6 +304,53 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 # AI
 
+As for the selection of the enemies one may encounter along the way:
+
+### Standard pirates
+
+- This pirates are only seen in the main character's dream.
+
+- They are very weak and can only use a basic slash.
+
+### Mutant rat
+
+- This enemy is quite sturdy and has two types of attacks:
+
+- Enraged bite, it's the main attack consists in a bite to one team member to deal basic damage.
+
+- Tail whip, with this attack the mutant rat uses his tail as a whip to deal light damage to all team members.
+
+### Giant bat
+
+- The Giant bat usually comes in pairs and has two types of moves:
+
+- Screech, all bats in battle screech at the same time lowering the DEF of all team members by the amount of bats screeching.
+
+- Blood drain, the Giant bat attacks one target with basic damage and converts a 25% of the damage dealt into HP.
+
+### The drunk customers
+
+- The drunk customers can be found in The Cantine, the bartender may offer rewards upon defeating them, they have 3 types of moves:
+
+- Drink, the drunk customer drinks from an infinite source of beer and heals up to 25% of HP.
+
+- Alcohol rush, charges into all team members dealing regular damage to all of them.
+
+- Secret bottle throwing technique, throws up to 5 beer bottles to the team dealing light damage witch each of them to a single target, then pays up for the wasted beer.
+
+### Captain Rat-eye
+
+- This is the main boss of the dungeon, he has 5 types of moves consisting in:
+
+- Summon the pack, calls for help and summons up to 2 Mutant rats.
+
+- Intensive cheese eating, spends his turn eating cheese to restore 15% of HP to all of his alies in battle.
+
+- Hard bite, deals heavy damage to one target, in the next turn he can't move as he's cleaning his teeth.
+
+- Body slam, deals moderate damage to all his enemies.
+
+- Old special, just before dying the Captian Rat-eye prepares a tornado tail whip hitting all creatures in the field with heavy damage.
 
 
 # Items stats
