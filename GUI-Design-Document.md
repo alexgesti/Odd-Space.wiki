@@ -20,7 +20,8 @@ We thought of keeping the UI elements as clear as posible so that any player wil
 
 ## Main Menu Screen
 
-- This is the main menu of our game from here you can:
+This is the main menu of our game from here you can:
+
 - Start a new game
 - Continue from last save file
 - Open the options menu
@@ -34,7 +35,8 @@ The menu also shows an animation of your current ship if the options screen is d
 
 ## Settings Screen
 
-- From the options menu you can:
+From the options menu you can:
+
 - Adjust the volume of the music 
 - Adjust the volume of the sound effects in the game
 - Enable fullscreen mode
