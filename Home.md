@@ -7,44 +7,46 @@ Our protagonist ends in old and rusty ship with a crazy captain, where, equiped 
 
 ## Chatoic Evil - Team
 
-![]()
+### Logo
+
+![Logo](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/logo_chaoticevil.png)
 
 ### Lead
 
-![]()
+![Alex](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/alex_avatar.png)
 
 + Name: Alex Gesti
 + Github: https://github.com/alexgesti
 
 ### Production
 
-![]()
+![Denis]()
 
 + Name: Denis Deconinck
 + Github: https://github.com/Denisdrk6
 
 ### Design
 
-![]()
+![Pol](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/pol_avatar.png)
 
 + Name: Pol Pallarés
 + Github: https://github.com/Zeta115
 
 ### Art
 
-![]()
+![Carles](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/carles_avatar.png)
 
 + Name: Carles Garriga
 + Github: https://github.com/FireAlfa
 
 ### Code
 
-![]()
+![Raul](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/raul_avatar.png)
 
 + Name: Raul Cano
 + Github: https://github.com/ercanon
 
-![]()
+![Òscar](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/oscar_avatar.png)
 
 + Name: Òscar Canales 
 + Github: https://github.com/Osvak
