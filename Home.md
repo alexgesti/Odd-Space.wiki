@@ -2,8 +2,7 @@
 
 ## Welcome to a crazy and strange galaxy!
  
-Odd space is a RPG turn based for PC in which our protagonist get lost of his old space pirates crew, a great and famous one, where he has was working like a kitchen boy, and get lost in space because he got hit by a asteroid.
-Our protagonist ends in old and rusty ship with a crazy captain, where, equiped with a spatula and a pan, he has some stranges and crazy adventures with a old and crazy captaing fighting drunk people and exploring some strange and odd planets and finding treasures with zero value.
+Odd space is a RPG turn based game for PC, where the protagonist gets lost from his space pirates crew, a great and famous one where he has been working as a kitchen boy. Our protagonist ends up in an old and rusty ship with a crazy captain. Equipped with a spatula and a pan, he lives some strange and crazy adventures with the captain, fighting drunk people, exploring some strange and odd planets and finding treasures with zero value.
 
 ## Chaotic Evil - Team
 
