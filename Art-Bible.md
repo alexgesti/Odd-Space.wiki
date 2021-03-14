@@ -12,9 +12,11 @@
 - [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#user-interface)
 - [Dialog Art](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#dialog-art)
 
+
 # Introduction
 This document defines the Art Style for the game Odd Space and must be followed during the creation of assets and their design. 
 A set of guidelines and pillars will be shown in this document to define the art for the characters, the environments and the UI.
+
 
 # Format
 ## Sprite Size
@@ -44,6 +46,7 @@ A set of guidelines and pillars will be shown in this document to define the art
 ## Color options
 RGB will be used for all digital content (sprites, textures, particles, logos, promotional art).
 CMYK will be used for printable art (posters, promotional art).
+
 
 # Art Style and Level of Detail
 The game will have a 2D Pixel Art Style. To allow the development to advance at a decent speed, the target level of detail of the sprites we produce is going to be medium. Nonetheless, the asset packs we can obtain will allow the game to have a higher level of detail in things such as the environment or the props.
@@ -75,6 +78,7 @@ The game will use a top-down view such as the ones from the following images.
 
 ![Eastward](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/eastward.png)
 >*Eastward (to be released in 2021)*
+
 
 # Color Palettes
 ## Main Character
@@ -120,6 +124,17 @@ This rusty ship will have used metal and rusty tones, along with dirty green.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/ship_palette_2.png)
 
 # Character Design
+## Main Character
+The main character is a young adult that has a carefree personality, he is also witty and tries to make things go his way, although he is always shocked by the minor weird things that happen. He weilds an amazing spatula to attack his enemies as he is only a kitchen boy aspiring to be a pirate.
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/characterDesign/main_character_mood_board.png)
+
+## Old Captain
+He is a crazy man with crazy ideas and even crazier drinking. He looks like a grumpy old person who used to be somewhat important in the piracy world.
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/characterDesign/old_captain_mood_board.png)
+
+## Rat enemies
+The rats are the classic enemies that will annoy you. They look like they've fought a lot, maybe even between themselves, that's why the're scarred. Their leader will be a much bigger rat with a scar on it's eye.
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/characterDesign/giant_rat_mood_board.png)
 
 
 # Environment Design
