@@ -396,7 +396,7 @@ As for the selection of the enemies one may encounter along the way:
 
 First of all you will be introduced in an unrealistic battle to teach you the ropes of the UI menus and how the battles work, this battle will be held in a massive deck later seen in the Fancy Ship
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_2.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/bigship_map_2.png)
 
 ## Scene 1 - Fancy Ship: Kitchen
 
