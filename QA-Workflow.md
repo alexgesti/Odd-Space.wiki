@@ -2,8 +2,12 @@
 - [Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#workflows)
 - [Software](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#software)
 - [Milestone delivery protocol](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#milestone-delivery-protocol)
+  - [Internal milestone](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#internal-milestone)
+  - [External milestone](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#external-milestone)
 - [Bug properties](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#bug-properties)
 - [Quality Testing process](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#quality-testing-process)
+  - [Internal QA](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#internal-quality-assurance)
+  - [External QA](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#external-quality-assurance)
 
 
 # Workflow
