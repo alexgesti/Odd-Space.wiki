@@ -138,6 +138,20 @@ The rats are the classic enemies that will annoy you. They look like they've fou
 
 
 # Environment Design
+## Mood Boards
+### Ships
+The ships will have a bit of a steampunk style and draws inspiration from the Treasure Planet ship. Depending on the quality of the ship, they'll be more or less futuristic and have different levels of cleanliness.
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/ships_mood_board.png)
+
+### Space Bar
+This will be a small base on an asteroid that will have a bar and a broken gas station on it. The bar tender could have a similar style to the one from the movie Passengers. The people there would be drunken grunts that are always ready for a brawl.
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/bar_mood_board.png)
+
+### Dungeon
+The dungeon will be set on a remote, dark and cold planet. It will have old ruins with skeletons and broken structures.
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/dungeon_mood_board.png)
+
+## Level Sketches
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_1_sketch.png)
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_2_sketch.png)
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_3_sketch.png)
@@ -148,8 +162,7 @@ The rats are the classic enemies that will annoy you. They look like they've fou
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_7_sketch.png)
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_8_sketch.png)
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/scene_8_2_sketch.png)
-# Dialog Art
-# User Interface
+
 
 ***
 Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
