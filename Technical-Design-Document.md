@@ -46,7 +46,7 @@ Odd Space is an RPG with a top down view, where our protagonist has to go throug
 - #### Inventory System
 - #### Scripted Battles
 - #### Random Encounters
-  To ensure that anyone can enjoy Odd Space, without being too difficult, we had the idea of having random encounters in specific locations so the player can grind levels if they can not progress in the game  properly. It also solves the problem of players going straight forward to finish the game, creating an artificial obstacle in the path. This is the logic behind the loop of this type of combats:
+  To ensure that anyone can enjoy Odd Space, without being too difficult, we had the idea of having random encounters in specific locations so the player can grind levels if they can not progress in the game properly. It also solves the problem of players going straight forward to finish the game, creating an artificial obstacle in the path. This is the logic behind the loop of this type of combats:
 
 
 ![Random Encounters](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/TDD/RNG_encounters.png)
