@@ -254,6 +254,35 @@ A record of every sprint and meeting that takes place within the team.
 
     - Pich preparation
 
+<br/>
+
+### ***Meeting 06 - Sprint***
+- Date: 14/03/2021
+
+- Outcome:
+
+  - Finished documentation
+
+  - Started pitch preparation
+
+  - Concept delivery crunch
+
+- TODO:
+
+  - Finish pitch
+
+- Next meeting:
+
+  - Type: sprint
+
+  - Date: 20/03/2021
+
+  - Expected outcome:
+
+    - Start production
+
+    - Define initial tasks for Vertical Slice delivery
+
 <br/><br/>
 
 # Average Estimation Deviation
