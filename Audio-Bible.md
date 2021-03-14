@@ -12,6 +12,7 @@
   - [Dialoge](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#dialoge-1)
 
 # Introduction
+Odd Space uses sound effects and music form the [Fresh Start Game Dev Assets Bundle](https://es.humblebundle.com/software/fresh-start-game-dev-assets-software) in [Humble Bundle](https://es.humblebundle.com/)
 # Audio Style
 ## References
 # Audio Assets
