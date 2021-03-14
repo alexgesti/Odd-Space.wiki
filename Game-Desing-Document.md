@@ -33,19 +33,19 @@ Long ago, humanity's research on space traveling advanced to the point where soc
 
 Our main character is daydreaming about his desired space pirate life, he sees himself as someone super powerful and strong, taking down every single enemy in one go with his crew, this part serves as combat tutorial, after taking down several enemies our main character is about to make his last action the dream ends and we see the real scene where our main character is cleaning dishes at a very large kitchen.
 
-He is nowhere close to his own image as he is a young man, unathletic and lazy, he's actually one of the newest members of the crew so the worst tasks. While finishing cleaning up all the mess the crew left behind after dinner, the kitchen's chef, a very charming and midle aged men, refers to him as "pawn" while ordering him to finish up fast because the captain wants to see him.
+He is nowhere close to his own image as he is a young man, unathletic and lazy, he's actually one of the newest members of the crew so the worst tasks. While finishing cleaning up all the mess the crew left behind after dinner, the kitchen's chef, a very charming and middle aged men, refers to him as "pawn" while ordering him to finish up fast because the captain wants to see him.
 
-The MC reunites with the ship's captain and after a few words he is ordered to clean up the exterior engines with a special suit, letting him stick to walls so it can be easier to clean them. While on he is on it the ship suddently passes nearby an asteroid field, they do not put the ship in danger but none of the crew members seems to remember that the MC is cleaning the engine's exteriors, without realizing a rock crashes into the MC boot deactivating it and the other one simply slips, and now he is floating in space watching the ship go away in the distance.
+The MC reunites with the ship's captain and after a few words he is ordered to clean up the exterior engines with a special suit, letting him stick to walls so it can be easier to clean them. While he is cleaning, the ship suddenly passes nearby an asteroid field. They do not put the ship in danger, but none of the crew members seems to remember that the MC is cleaning the engine's exteriors. Without realizing it, a rock crashes into the MC boot, deactivating it, and the other one simply slips. He ends up floating in space, watching the ship go away in the distance.
 
-Moments after this accident the MC lands on something awfully hard and rusty, a few seconds pass until he realizes it's another ship, a very small, rusty and old ship, so he simply goes in to investigate it for a while until he arrives to the cockpit where he encounters an old, short and angry captain wich launches a beer botle straight up to the face of the MC knocking him at the instant.
+Moments after this accident the MC lands on something awfully hard and rusty, a few seconds pass until he realizes it's another ship, a very small, rusty and old ship, so he simply goes in to investigate it for a while until he arrives to the cockpit where he encounters an old, short and angry captain which launches a beer bottle straight up to the face of the MC knocking him at the instant.
 
 
 ### Chapter 1
 
 
-After a long discusion with this captain they arrive at a sapce gas station where they begin speaking with an old friend of the captain wiht 10 beers at his side, he then proposes to our team that they should reunite his legendary armor and weapons to restore his long lost crew.
+After a long discussion with this captain they arrive at a space gas station where they begin speaking with an old friend of the captain with 10 beers at his side, he then proposes to our team that they should reunite his legendary armor and weapons to restore his long lost crew.
 
-The manager of the bar then offers to equip our team in exchange of some of the materials they bring back from their journey, but our captain is so drunk that he percieves the kitchens tools as weapons and armors, going to his ship equiped with a spatula and a pan.
+The manager of the bar then offers to equip our team in exchange of some of the materials they bring back from their journey, but our captain is so drunk that he percieves the kitchens tools as weapons and armors, going to his ship equipped with a spatula and a pan.
 
 After traveling for a while they arrive at a planet's dungeon, where the suposed "legendary sword" rests. In the dungeon our team is encountered wiht various enemies until they arrive to a large room with the seathed sword in the midle, our captain only takes the sheath, disposing the sword calling it useless piece of old metal.
 
