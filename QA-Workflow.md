@@ -167,8 +167,6 @@ As said before, we are using github issues to repor bugs. The following is a tem
 
 # Quality Testing process
 
-In this section will be explained the organization and processes to perform Quality Testings within Quality Assurance Sessions.
-
 ## Internal Quality Assurance
 
 As told above, a week before from the delivery of the final product, we will make a testing build to begin on the QA sessions. 
