@@ -14,12 +14,64 @@
 - [References](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#references)
 
 # Introduction
+This document defines the Art Style for the game Odd Space and must be followed during the creation of assets and their design. 
+A set of guidelines and pillars will be shown in this document to define the art for the characters, the environments and the UI.
+
 # Format
 ## Sprite Size
+- **Characters, NPCs, Enemies:** 64x64px or 48x48px
+- **Weapons, Armor, Objects, Key objects:** 32x32px
+- **Buildings, Vehicles, Props, Background:** 48x48px
 ## Naming Convention
+“m” stands for “map”, it is used for sprites that will be used in the map.
+“c” stands for “combat”, it is used for sprites that will be used during combat scenes.
+“w” stands for “world”, it is used for sprites that will be used in the world.
+“mn” stands for “menu”, it is used for sprites that will be used in menus like start or pause.
+“XX” is the number of the current file version.
+
+- **Characters:** char_name_vXX_w/c
+- **NPCs:** npc_name_vXX_w/c
+- **Enemies:** nme_name_vXX_w/c
+- **Weapons:** wpn_name_vXX
+- **Armor:** arm_name_vXX
+- **Objects:** obj_name_vXX
+- **Key objects:** kobj_name_vXX
+- **Buildings:** bld_name_vXX
+- **Vehicles:** vhe_name_vXX_m/w
+- **Props:** prop_name_vXX_m/c/w
+- **Background:** bg_name_vXX_m/c/w/mn
+- **User Interface:** ui_name_vXX_m/c/w/mn
+
 ## Color options
+RGB will be used for all digital content (sprites, textures, particles, logos, promotional art).
+CMYK will be used for printable art (posters, promotional art).
+
 # Art Style and Level of Detail
+The game will have a 2D Pixel Art Style. To allow the development to advance at a decent speed, the target level of detail of the sprites we produce is going to be medium. Nonetheless, the asset packs we can obtain will allow the game to have a higher level of detail in things such as the environment or the props.
+
+Below are examples of low level of detail and high level of detail, which we are going to try to avoid as much as possible to keep the consistency.
+
+![Superbrothers](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/superbrothers.png)
+>*Superbrothers: Sword and Sorcery (2011)*
+
+![Coffee Talk]()
+>*Coffee Talk (2020)*
+
+Instead, we will use a point in the middle, such as the following examples:
+
+![Starbound]()
+>*Starbound (2016)*
+
+![Dead Cells]()
+>*Dead Cells (2018)*
+
+![Skul: The Hero Slayer]()
+>*Skul: The Hero Slayer (2021)*
+
 # Camera Position
+The game will use a top-down view such as the ones from the following images.
+![]()
+>**
 # Color Palettes
 ### Main Character
 ### Space Pirates
