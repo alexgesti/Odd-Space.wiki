@@ -8,7 +8,8 @@
   - [Credits Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#credits-screen)
   - [Battle Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#battle-screen)
   - [Pause Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#pause-screen)
-  - [Win/Lose Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#winlose-screen)
+  - [Win/Lose Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#winlose-screen) 
+  - [Narrative Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#wNarrative-screen)
 
 # Introduction
 # Technical Guidelines
@@ -56,6 +57,10 @@ The game over screen trigers upon team's defeat, it lets you retry from the last
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/lose_screen_ui.png)
 
+### Narrative screen
+
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/narrative_ui.png)
 
 
 ***
