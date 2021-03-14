@@ -8,7 +8,7 @@
   - [Pause Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#pause-screen)
   - [Win/Lose Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#winlose-screen) 
   - [Narrative Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#narrative-screen)
-- [References]()
+- [References](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#references)
 
 # Introduction
 
