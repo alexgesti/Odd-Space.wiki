@@ -210,3 +210,5 @@ The game will be updated as the team progressively improves it.
 - The information menu is interactive
 - Lose menu
 
+***
+Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
