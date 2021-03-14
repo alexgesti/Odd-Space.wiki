@@ -107,7 +107,7 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 | Scene 4 | Environment | Light | Flicking light | flickling_light |
 | Scene 5 | Environment | Drunk | Drunk Gibberish | gibberish_sound |
 | Scene 5 | Environment | Drunk | Drunk Burp | burp_sound |
-| Scene 6 | Environment | Rocket | Movement | Rocket movement sound from the ship | rocket_sound |
+| Scene 6 | Environment | Rocket | Rocket movement sound from the ship | rocket_sound |
 | Scene 7 | Environment | Wind | Wind blowing | wind_sound |
 | Scene 7/8 | Environment | Dungeon | Rat | rat_sound |
 | Scene 7/8 | Environment | Dungeon | Bat | bat_sound |
@@ -117,7 +117,7 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 
 ## Music
 | SCENE | SUBTYPE | ACTION | DESCRIPTION | NAME |
-| ---- | ------- | ------ | ----------- | ---- |
+| ----- | ------- | ------ | ----------- | ---- |
 | Scene 1/2 | Music | Big Boat | Big boat song | big_boat_theme |
 | Scene 3/3.2 | Music | Small Boat | Small boat song | small_boat_theme |
 | Scene 4/5 | Music | Canteen | Canteen/Bar song | canteen_theme |
