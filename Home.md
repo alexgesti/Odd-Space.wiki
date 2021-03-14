@@ -1,4 +1,121 @@
-# Welcome Page
+# Odd space
+
+## Welcome to a crazy and strange galaxy!
+ 
+Odd space is a RPG turn based for PC in which our protagonist get lost of his old space pirates crew, a great and famous one, where he has was working like a kitchen boy, and get lost in space because he got hit by a asteroid.
+Our protagonist ends in old and rusty ship with a crazy captain, where, equiped with a spatula and a pan, he has some stranges and crazy adventures with a old and crazy captaing fighting drunk people and exploring some strange and odd planets and finding treasures with zero value.
+
+## Chatoic Evil - Team
+
+![]()
+
+### Lead
+
+![]()
+
++ Name: Alex Gesti
++ Github: https://github.com/alexgesti
+
+### Production
+
+![]()
+
++ Name: Denis Deconinck
++ Github: https://github.com/Denisdrk6
+
+### Design
+
+![]()
+
++ Name: Pol Pallarés
++ Github: https://github.com/Zeta115
+
+### Art
+
+![]()
+
++ Name: Carles Garriga
++ Github: https://github.com/FireAlfa
+
+### Code
+
+![]()
+
++ Name: Raul Cano
++ Github: https://github.com/ercanon
+
+![]()
+
++ Name: Òscar Canales 
++ Github: https://github.com/Osvak
+
+## Index
+
+1. [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
+
+
+2. [Game Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document)
+
+
+    - [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#game-pilars-diagram)
+    - [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#narrative-structure)<br/>
+    - [Controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#the-games-controls)
+    - [Gameplay Features](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#gameplay-features)
+    - [Maps & buildings](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps--buildings)
+    - [Units](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#units)
+    - [AI](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#ai)
+    - [Items stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#items-stats)
+    - [Quests and puzzles solved](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#quests-and-puzzles-solved)
+
+
+3. [Technical Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document)
+
+   - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#introduction)
+   - [Technical Goals](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#technical-goals)
+   - [Code Style](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#code-style)
+   - [Third Party Tools](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#third-party-tools)
+   - [External Libraries](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#external-libraries)
+   - [Performance Budget](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#performance-budget)
+   - [Build Delivery Method](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#build-delivery-method)
+   - [Version List](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#version-list)
+
+4. [Production Plan](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan)
+
+    - [General Calendar of Work](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#general-calendar-of-work)
+    - [Record of the Meetings](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#record-of-the-meetings)
+    - [Average Estimation Deviation](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#average-estimation-deviation)
+    - [Risk and Contingency List](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#risk-and-contingency-list)
+
+5. [GUI Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document)
+
+
+6. [Art Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible)
+
+
+7. [Audio Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible)
+   - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#introduction)
+   - [Audio Style](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-style)
+   - [Audio Assets](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-assets)
+   - [Technical Guideline](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#technical-guideline)
+
+8. [QA Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow)
+
+   - [Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#workflows)
+   - [Software](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#software)
+   - [Milestone delivery protocol](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#milestone-delivery-protocol)
+   - [Bug properties](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#bug-properties)
+   - [Quality Testing process](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#quality-testing-process)
 
 
 
+## License
+
+MIT License
+
+Copyright (c) 2021 Chaotic Evil
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+**THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.**
