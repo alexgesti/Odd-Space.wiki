@@ -1,51 +1,52 @@
 # Odd space
 
 ## Welcome to a crazy and strange galaxy!
- 
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/home/odd_space_logo.png)
+
 Odd space is a RPG turn based game for PC, where the protagonist gets lost from his space pirates crew, a great and famous one where he has been working as a kitchen boy. Our protagonist ends up in an old and rusty ship with a crazy captain. Equipped with a spatula and a pan, he lives some strange and crazy adventures with the captain, fighting drunk people, exploring some strange and odd planets and finding treasures with zero value.
 
 ## Chaotic Evil - Team
 
 ### Logo
 
-![Logo](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/logo_chaoticevil.png)
+![Logo](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/home/logo_chaoticevil.png)
 
 ### Lead
 
-![Alex](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/alex_avatar.png)
+![Alex](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/home/alex_avatar.png)
 
 + Name: Alex Gesti
 + Github: https://github.com/alexgesti
 
 ### Production
 
-![Denis](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/denis_avatar.png)
+![Denis](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/home/denis_avatar.png)
 
 + Name: Denis Deconinck
 + Github: https://github.com/Denisdrk6
 
 ### Design
 
-![Pol](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/pol_avatar.png)
+![Pol](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/home/pol_avatar.png)
 
 + Name: Pol Pallarés
 + Github: https://github.com/Zeta115
 
 ### Art
 
-![Carles](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/carles_avatar.png)
+![Carles](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/home/carles_avatar.png)
 
 + Name: Carles Garriga
 + Github: https://github.com/FireAlfa
 
 ### Code
 
-![Raul](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/raul_avatar.png)
+![Raul](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/home/raul_avatar.png)
 
 + Name: Raul Cano
 + Github: https://github.com/ercanon
 
-![Òscar](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/HOME/oscar_avatar.png)
+![Òscar](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/home/oscar_avatar.png)
 
 + Name: Òscar Canales 
 + Github: https://github.com/Osvak
