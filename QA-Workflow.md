@@ -131,3 +131,8 @@ The external milestones that are stablished as of 14/03/2021 are:
 # Bug properties
 
 # Quality Testing process
+
+
+
+***
+Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
