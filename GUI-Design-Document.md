@@ -15,7 +15,7 @@
 
 In this page you will find any information needed for all the UI elements in our game, ambientation wise we liked the space/pirates theme as explained in the GDD Narrative Structure and the pixel art style.
 
-We thought of keeping the UI elements as clear as posible so that any player will find it easy to navigate between menus and options, every element in any UI screen is as selfexplanatory as it could be so that the players dont have to think and the transicions are as fluid as posible.
+We thought of keeping the UI elements as clear as posible so that any player will find it easy to navigate between menus and options, every element in any UI screen is as selfexplanatory as it could be so that the players dont have to think and the transicions are as fluid as posible and everything is connected.
 
 # Technical Guidelines
 
