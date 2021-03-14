@@ -23,6 +23,10 @@
 
 A general caledar that shows every important event on the development process. It includes deadlines, meetings and any major occurrence along the making of the project.
 
+* **Sprint**: weekly meetings that show what has been done in that week, report bugs and problems inside the team, and define what has to be done for the following week.
+
+* QA sessions: quality assurance sessions in which team members and external tester will play the game and make a report on which aspects of it don't work and what changes should be done.
+
 ### February
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -35,7 +39,7 @@ A general caledar that shows every important event on the development process. I
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |***01-07***|-|**Sprint**|-|-|-|-|-|
-|***08-14***|-|-|-|-|**Sprint**|Prod. Plan / TDD|`Concept Discovery Deadline`|
+|***08-14***|-|-|-|-|**Sprint**|END: Prod. Plan / TDD|**Sprint** / `Concept Discovery Deadline`|
 |***15-21***|-|Pitch Presentation / **_Finish Preproduction_**|**_Start Production_**|-|-|-|-|
 |***22-28***|-|-|-|-|-|-|-|
 |***29-31***|-|-|-|||||
@@ -43,26 +47,26 @@ A general caledar that shows every important event on the development process. I
 ### April
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-04***||||-|-|-|-|
-|***05-11***|-|-|-|-|-|-|-|
-|***12-18***|-|-|-|-|-|-|`Vertical Slice Deadline`|
-|***19-25***|-|-|-|-|-|-|-|
+|***01-04***||||-|-|**Sprint**|-|
+|***05-11***|-|-|-|-|-|**Sprint**|-|
+|***12-18***|-|-|-|-|QA session|QA session / **Sprint**|`Vertical Slice Deadline`|
+|***19-25***|-|-|-|-|-|**Sprint**|-|
 |***26-30***|-|-|-|-|-|||
 
 ### May
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-02***||||||-|-|
-|***03-09***|-|-|-|-|-|-|-|
-|***10-16***|-|-|-|-|-|-|`Alpha Deadline`|
-|***17-23***|-|-|-|-|-|-|-|
-|***26-30***|-|-|-|-|-|-|-|
+|***01-02***||||||**Sprint**|-|
+|***03-09***|-|-|-|-|-|**Sprint**|-|
+|***10-16***|-|-|-|-|QA session|QA session / **Sprint**|`Alpha Deadline`|
+|***17-23***|-|-|-|-|-|**Sprint**|-|
+|***26-30***|-|-|-|-|-|**Sprint**|-|
 |***31***|-|||||||
 
 ### June
 |***Date***|Mon|Tue|Wed|Thu|Fri|Sat|Sun|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|***01-06***||-|-|`Gold Deadline` / **_Finish Production_**|**_Start Postproduction_**|-|-|
+|***01-06***||QA session|QA session / **Sprint**|`Gold Deadline` / **_Finish Production_**|**_Start Postproduction_**|-|-|
 |***07-13***|-|-|-|-|-|-|-|
 |***14-20***|-|-|-|-|-|-|-|
 |***21-27***|-|-|-|-|-|-|-|
