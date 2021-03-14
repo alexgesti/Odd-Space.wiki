@@ -342,3 +342,6 @@ Therefore, we use this for every area (Production, Design, Art and Programming).
 |Corrupted files|If a file gets corrupted, it won't appear in the game, making it useles|When saving a file, program crashes and the file gets broken // changing the name of a file that doesn't allow this (maya files for example)|2|5|Make safety copies regularly of all the files to use them in case this happens|
 |Game crashes|The game is not playable|Usually using a null pointer is the cause of this, but there are many other situations that can trigger a crash|4|5|Stop developing the game and center all team members on solving this|
 |Memory leaks|Having this problem makes the ram memory usage increase constantly, even surpassing the limit of 256mb|Not deleting variables from the heap memory|5|5|Finding what variables we are creating and not deleting and delete them when code stops using it|
+
+***
+Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
