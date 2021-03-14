@@ -90,5 +90,16 @@ As well as showing the controls for both gamepad and keyboard configurations.
 
 # References
 
+As for the references we based our UIs of some clasic RPG games such as Final Fantasy VII, Mother and Dragon quest
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/reference_1.jpg)
+(Final Fantasy VII combat UI)
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/reference_2.jpg)
+(Dragon quest combat UI)
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/reference_3.png)
+(Mother narrative UI)
+
 ***
 Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
