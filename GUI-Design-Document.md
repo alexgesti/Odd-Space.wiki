@@ -9,7 +9,7 @@
   - [Battle Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#battle-screen)
   - [Pause Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#pause-screen)
   - [Win/Lose Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#winlose-screen) 
-  - [Narrative Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#wNarrative-screen)
+  - [Narrative Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#narrative-screen)
 
 # Introduction
 # Technical Guidelines
