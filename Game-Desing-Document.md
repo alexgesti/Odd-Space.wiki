@@ -478,6 +478,5 @@ Upon arriving to the second floor a miniboss encounter with a orde of 5 enemies.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_4.png)
 
-
-
-
+***
+Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
