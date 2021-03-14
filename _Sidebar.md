@@ -42,8 +42,9 @@
 7. [Audio Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible)
    - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#introduction)
    - [Audio Style](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-style)
-   - [Audio Assets](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-assets)
    - [Technical Guideline](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#technical-guideline)
+   - [Audio Assets](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#audio-assets)
+
 
 8. [QA Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow)
 
