@@ -296,7 +296,7 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 - Guard: In this turn you take a considerable less amount of damage.
 
-- Skills: Uses SP from the teammate to perform a selection of special actions.
+- Skills: Uses SP from the character to perform a selection of special actions.
 
 - Items: The player can choose to use up one item in the inventory.
 
@@ -304,54 +304,55 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 # AI
 
-As for the selection of the enemies one may encounter along the way:
+## Enemies description
 
-### Standard pirates
++ Standard pirates: this pirates are only seen in the main character's dream, can be called *Dream Pirates*. They are very weak and can only use a basic slash.
 
-- This pirates are only seen in the main character's dream.
++ Mutant rat: is quite sturdy and really restless. He usually attack all the travelers he finds because he always want to eat his cheese but they confuse the cheese with the smell of feet.
 
-- They are very weak and can only use a basic slash.
++ Giant bat: usually comes in pairs. He is always in the dark of the dungeon, trying to aboid all the sun they can. It's if you attack a bat can appear a man with a strange disguise.
+
++ Drunk customer: can be found in the Cantine, the bartender may offer rewards upon defeating them. Sometimes they start fighting each other.
+
++ Captain Rat-eye: the main boss of the first dungeon. It said that he was a human captain long time ago, but after arriving to the moon and try to eat a piece of it, he transformed into a Captain Rat-eye.
+
+## Stats
+
+
+
+## Abilities
 
 ### Mutant rat
 
-- This enemy is quite sturdy and has two types of attacks:
-
-- Enraged bite, it's the main attack consists in a bite to one team member to deal basic damage.
-
-- Tail whip, with this attack the mutant rat uses his tail as a whip to deal light damage to all team members.
+| Name | Description | 
+| :--: | :---------: | 
+| Enraged bite | It's the main attack. Consists in a bite to one team member to deal basic damage. |
+| Tail whip | The mutant rat uses his tail as a whip to deal light damage to all team members. |
 
 ### Giant bat
 
-- The Giant bat usually comes in pairs and has two types of moves:
+| Name | Description | 
+| :--: | :---------: | 
+| Screech | Screech lowering the DEF of all team members by 1. |
+| Blood drain | Attacks one target with basic damage and can deal bled out. |
 
-- Screech, all bats in battle screech at the same time lowering the DEF of all team members by the amount of bats screeching.
+### Drunk customer
 
-- Blood drain, the Giant bat attacks one target with basic damage and converts a 25% of the damage dealt into HP.
-
-### The drunk customers
-
-- The drunk customers can be found in The Cantine, the bartender may offer rewards upon defeating them, they have 3 types of moves:
-
-- Drink, the drunk customer drinks from an infinite source of beer and heals up to 25% of HP.
-
-- Alcohol rush, charges into all team members dealing regular damage to all of them.
-
-- Secret bottle throwing technique, throws up to 5 beer bottles to the team dealing light damage witch each of them to a single target, then pays up for the wasted beer.
+| Name | Description | 
+| :--: | :---------: | 
+| Drink | Drinks from an infinite source of beer and heals up to 25% of HP or deal up to 25% of HP. |
+| Alcohol rush | Charges into all team members dealing regular damage to all of them. |
+| Secret bottle throwing technique | Throws up to 5 beer bottles to the team dealing light damage witch each of them to a single target, then pays you for the wasted beer. |
 
 ### Captain Rat-eye
 
-- This is the main boss of the dungeon, he has 5 types of moves consisting in:
-
-- Summon the pack, calls for help and summons up to 2 Mutant rats.
-
-- Intensive cheese eating, spends his turn eating cheese to restore 15% of HP to all of his alies in battle.
-
-- Hard bite, deals heavy damage to one target, in the next turn he can't move as he's cleaning his teeth.
-
-- Body slam, deals moderate damage to all his enemies.
-
-- Old special, just before dying the Captian Rat-eye prepares a tornado tail whip hitting all creatures in the field with heavy damage.
-
+| Name | Description | 
+| :--: | :---------: | 
+| Summon the pack | Calls for help and summons up to 1 or 2 Mutant rats. |
+| Intensive cheese eating | Spends 1 turn eating cheese to restore 15% of HP. |
+| Hard bite | Deals heavy damage to one target, in the next turn he can't move as he's cleaning his teeth. |
+| Body slam | Deals moderate damage to all his enemies. |
+| Old special | Just before dying the Captian Rat-eye prepares a tornado tail whip hitting all creatures in the field with heavy damage. |
 
 # Items stats
 
