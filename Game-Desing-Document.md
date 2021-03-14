@@ -4,7 +4,7 @@
   - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#story)
 - [The game's controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#the-games-controls)
 - [Gameplay Features](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#gameplay-features)
-- [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps)
+- [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps-&-buidlings)
 - [Units](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#units)
   - [Team members description](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#team-members-description)
   - [Stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#stats)
@@ -158,7 +158,7 @@ These controlls can be fully modified by the player anytime if he/she does not l
 
 - With the use of a friendly UI we want to ensure that the player enjoys the game without any usability or accessibility problems.
 
-# Maps
+# Maps & buildings
 
 ## Fancy Ship
 
@@ -304,10 +304,6 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 - Run: Chance to flee the battle, blocked in miniboss or boss battles.
 
 # AI
-
-
-
-# Buildings
 
 
 
