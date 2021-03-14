@@ -4,17 +4,17 @@
 2. [Game Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document)
 
 
-    - [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/#1-game-pilars-diagram)
-    - [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#21-story)<br/>
-    - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document/#2-narrative-structure)
-    - [Controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#3-the-games-controls)
-    - [Gameplay Features](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#4-gameplay-features)
-    - [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#5-maps)
-    - [Units](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#6-units)
-    - [AI](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#7-ai)
-    - [Buildings](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#8-buildings)
-    - [Items stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#9-items-stats)
-    - [Quests and puzzles solved](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#10-quests-and-puzzles-solved)
+    - [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#game-pilars-diagram)
+    - [Narrative Structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#narrative-structure)<br/>
+      - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#story)
+    - [Controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#the-games-controls)
+    - [Gameplay Features](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#gameplay-features)
+    - [Maps](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#maps)
+    - [Units](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#units)
+    - [AI](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#ai)
+    - [Buildings](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#buildings)
+    - [Items stats](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#items-stats)
+    - [Quests and puzzles solved](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#quests-and-puzzles-solved)
 
 
 3. [Technical Design Document](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document)
