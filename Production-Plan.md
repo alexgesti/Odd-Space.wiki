@@ -256,7 +256,7 @@ A record of every sprint and meeting that takes place within the team.
 
 <br/>
 
-### ***Meeting 06 - Sprint***
+### ***Meeting 07 - Sprint***
 - Date: 14/03/2021
 
 - Outcome:
