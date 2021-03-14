@@ -129,3 +129,5 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 | Battle | Music | Win | Music that plays when you win a battle | win_theme |
 | Battle | Music | Lose | Music that plays when you lose a battle | lose_theme |
 
+***
+Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
