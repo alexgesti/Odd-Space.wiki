@@ -50,5 +50,16 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 # Audio Assets
 ## Sound
 ## Music
-
+| PROP | SUBTYPE | ACTION | DESCRIPTION | NAME |
+| ---- | ------- | ------ | ----------- | ---- |
+| Scene 1/2 | Music | Big Boat | Big boat song | big_boat_theme |
+| Scene 3/3.2 | Music | Small Boat | Small boat song | small_boat_theme |
+| Scene 4/5 | Music | Canteen | Canteen/Bar song | canteen_theme |
+| Scene 6 | Music | General Map | General map song | map_theme |
+| Scene 7/8/8.2 | Music | Dungeon | Dungeon song | dungeon_theme |
+| Scene 8 | Music | Boss | Boss song | boss_theme |
+| Battle | Music | Encounter | Music that plays when you encounter an enemy | start_theme |
+| Battle | Music | Music | Music that plays during the battles | battle_theme |
+| Battle | Music | Win | Music that plays when you win a battle | win_theme |
+| Battle | Music | Lose | Music that plays when you lose a battle | lose_theme |
 
