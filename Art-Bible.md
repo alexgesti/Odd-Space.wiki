@@ -7,11 +7,28 @@
 - [Art Style and Level of Detail](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#art-style-and-level-of-detail)
 - [Camera Position](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#camera-position)
 - [Color Palettes](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#color-palettes)
+  - [Main Character](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#main-character)
+  - [Space Pirates](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#space-pirates)
+  - [Head Chef](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#head-chef)
+  - [Old Captain](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#old-captain)
+  - [Drunk Men](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#drunk-men)
+  - [Bat](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#bat)
+  - [Rat](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#rat)
+  - [Giant Rat Boss](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#giant-rat-boss)
+  - [Fancy Ship](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#fancy-ship)
+  - [Rusty Ship](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#rusty-ship)
 - [Character Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#character-design)
+  - [Main Character](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#main-character-1)
+  - [Old Captain](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#old-captain-1)
+  - [Rat enemies](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#rat-enemies)
 - [Environment Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#environment-design)
-- [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#user-interface)
-- [Dialog Art](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#dialog-art)
+  - [Mood Boards](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#mood-boards)
+    - [Ships](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#ships)
+    - [Space Bar](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#space-bar)
+    - [Dungeon](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#dungeon)
+  - [Level Sketches](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#level-sketches)
 
+***
 
 # Introduction
 This document defines the Art Style for the game Odd Space and must be followed during the creation of assets and their design. 
