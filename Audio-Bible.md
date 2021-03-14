@@ -98,7 +98,7 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 
 ### Environment
 | PROP | SUBTYPE | ACTION | DESCRIPTION | NAME |
-| ---- | ------- | ------ | ----------- | ---- |
+| ----- | ------- | ------ | ----------- | ---- |
 | General | Environment | Conversation | NPC talking | NPC_talking |
 | General | Environment | Chest | Opening chest | opening_chest |
 | Cutscene 1 | Environment | Restaurant | Environment sounds of loud people in a restaurant | restaurant_sounds |
