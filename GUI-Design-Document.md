@@ -1,12 +1,14 @@
 # Index
-- []()
-- []()
-- []()
-- []()
-  -[]()
-  -[]()
-  -[]()
-  -[]()
+- [Introduction]()
+- [Technical Guidelines]()
+- [Artistic Guidelines]()
+- [User Interface]()
+  -[Main Menu Screen]()
+  -[Settings Screen]()
+  -[Credits Screen]()
+  -[Battle Screen]()
+  -[Pause Screen]()
+  -[Win/Lose Screen]()
 
 # Introduction
 # Technical Guidelines
@@ -14,7 +16,7 @@
 # User Interface
 ### Main Menu Screen
 ### Settings Screen
-### Credits
+### Credits Screen
 ### Battle Screen
-### ause Screen
+### Pause Screen
 ### Win/Lose Screen
