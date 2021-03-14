@@ -14,12 +14,33 @@
 # Technical Guidelines
 # Artistic Guidelines
 # User Interface
+
 ### Main Menu Screen
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/main_menu_ui.png)
+
+
 ### Settings Screen
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/settings_menu_ui.png)
+
 ### Credits Screen
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/credits_ui.png)
+
 ### Battle Screen
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/combat_ui.png)
+
 ### Pause Screen
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/pause_ui.png)
+
 ### Win/Lose Screen
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/win_screen_ui.png)
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/lose_screen_ui.png)
+
 
 
 ***
