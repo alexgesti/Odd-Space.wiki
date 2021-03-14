@@ -115,25 +115,51 @@ Folders use Camel case and files use Snake case.
 
 # Third Party Tools
 
- ### Code Editor
+### Code Editor
  - [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/es/)
+    - Owner: Microsoft
+    - Explanation of use: coding and creation of the project.
+    - File type: .sln, .dll, .lib, .c, .cpp, .h, .exe, ...
+
  - [Beyond Compare](https://www.scootersoftware.com/)
+    - Owner: Scooter Software
+    - Explanation of use: compare various folders or code files.
+    - File type: NONE
 
  ### Repository Platform
  - [GitHub](https://github.com/)
+    - Owner: Microsoft
+    - Explanation of use: project organization, working platform and repository management.
+    - File type: NONE
 
  ### Map Editor
  - [Tiled](https://www.mapeditor.org/)
+    - Owner: Thorbjørn Lindeije
+    - Explanation of use: map creation and edition.
+    - File type: .tmx, .xml
 
  ### Sprite Editor
  - [Aseprite](https://www.aseprite.org/)
+    - Owner: David Capello
+    - Explanation of use: creation, edition and animation of sprites
+    - File type: .png
 
  ### Audio Editor
  - [rFXGen](https://raylibtech.itch.io/rfxgen)
+    - Owner: Raylib Technologies
+    - Explanation of use: creation of randomly generated fx.
+    - File type: .wav
+
  - [Adobe Audition CC 2019](https://www.adobe.com/es/products/audition.html)
+    - Owner: Adobe Creative Cloud
+    - Explanation of use: creation and modification of audio files.
+    - File type: .ogg, .wav
 
-
-# External Libraries
+### Organization
+- [HacknPlan](https://hacknplan.com/)
+    - Owner: Christian Estévez López
+    - Explanation of use: organize tasks individually with full detailed information.
+    - File type: NONE# External Libraries
  - [Simple DirectMedia Layer](https://www.libsdl.org/)
  - [Electronic Arts Standard Template Library](https://github.com/electronicarts/EASTL)
  - [pugixml](https://pugixml.org/)
