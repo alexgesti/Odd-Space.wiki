@@ -38,6 +38,16 @@
 
 6. [Art Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible)
 
+    - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#introduction)
+    - [Format](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#format)
+    - [Art Style and Level of Detail](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#art-style-and-level-of-detail)
+    - [Camera Position](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#camera-position)
+    - [Color Palettes](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#color-palettes)
+    - [Character Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#character-design)
+    - [Environment Design](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#environment-design)
+    - [User Interface](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#user-interface)
+    - [Dialog Art](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#dialog-art)
+    - [References](https://github.com/alexgesti/PROYECTO-2/wiki/Art-Bible#references)
 
 7. [Audio Bible](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible)
    - [Introduction](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#introduction)
