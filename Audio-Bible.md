@@ -14,6 +14,7 @@
 # Introduction
 Odd Space uses sound effects and music form the [Fresh Start Game Dev Assets Bundle](https://es.humblebundle.com/software/fresh-start-game-dev-assets-software) in [Humble Bundle](https://es.humblebundle.com/)
 # Audio Style
+For the style of the game we wanted to develop some themes that are not usually related as the space and the pirates
 ## References
 # Audio Assets
 ## Sound
