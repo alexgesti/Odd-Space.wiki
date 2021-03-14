@@ -49,8 +49,59 @@ Dialogues are white noise adapted to the text that the character is speaking, li
 
 # Audio Assets
 ## Sound
-## Music
+
+### Playable Character
 | PROP | SUBTYPE | ACTION | DESCRIPTION | NAME |
+| ---- | ------- | ------ | ----------- | ---- |
+| PC | Metal | Steps | Steps in a metal surface | metal_steps |
+| PC | Wood | Steps | Steps in a wood surface | wood_steps |
+| PC | Stone | Steps | Steps in a stone surface | stone_steps |
+| PC | Dirt | Steps | Steps in a dirt surface | dirt_steps |
+| PC | Main Character | Death | Main character death | character_death |
+| PC | Main Character | Attack | Main character attack cry | character_attack |
+| PC | Old Man | Death | Old man death | old_man_death |
+| PC | Old Man | Attack | Old man attack cry | old_man_attack |
+| PC | Girl | Death | Girl death | girl_death |
+| PC | Girl | Attack | Girl attack cry | girl_attack |
+| PC | Character | Ability | All playable characters physical ability | characters_physical_ability |
+| PC | Character | Ability | All playable characters spell ability | characters_spell_ability |
+| PC | Character | Hit | All playable characters hit | characters_hit |
+| PC | Character | Escape | All playable characters escape battle sound | characters_escape |
+
+### Enemy
+| PROP | SUBTYPE | ACTION | DESCRIPTION | NAME |
+| ---- | ------- | ------ | ----------- | ---- |
+
+| Rat | Enemy | Appear | Rat appear | rat_appear |
+| Bat | Enemy | Appear | Bat appear | bat_appear |
+| Drunk Customer | Enemy | Appear | Drunk customer appear | drunk_appear |
+| Captain Rat-eye | Enemy | Appear | Captain Rat-eye appear | captain_rat_appear |
+| Pirate | Enemy | Attack | Pirate attack cry | pirate_attack |
+| Rat | Enemy | Attack | Rat attack cry | rat_attack |
+| Bat | Enemy | Attack | Bat attack cry | bat_attack |
+| Drunk Customer | Enemy | Attack cry | Drunk customer attack | drunk_attack |
+| Captain Rat-eye | Enemy | Attack cry | Captain Rat-eye attack | captain_rat_attack |
+| All enemies | Enemy | Death | All enemies death | enemy_death |
+| All enemies | Enemy | Hit | All enemies hit | enemy_death |
+| All enemies | Enemy | Ability | All enemies physical ability | enemy_physical_death |
+| All enemies | Enemy | Ability | All enemies spell ability | enemy_spell_death |
+
+### Interaction
+| PROP | SUBTYPE | ACTION | DESCRIPTION | NAME |
+| ---- | ------- | ------ | ----------- | ---- |
+| UI | Menu | Hover Selection | Fx when you change between the options of the menu | hover_menu_fx |
+| UI | Menu | Cancel | Fx when you cancel an action | cancelation_fx |
+| UI | Menu | Selection | Fx when you select an action | selection_fx |
+| Scene 1/2/4 | Action | Door | Metal door | metal_door |
+| Scene 3/3.2 | Action | Door | Old wood door | wood_door |
+| Scene 8/8.2 | Action | Lever | Fx of the lever | lever_sound |
+
+### Environment
+| PROP | SUBTYPE | ACTION | DESCRIPTION | NAME |
+| ---- | ------- | ------ | ----------- | ---- |
+
+## Music
+| SCENE | SUBTYPE | ACTION | DESCRIPTION | NAME |
 | ---- | ------- | ------ | ----------- | ---- |
 | Scene 1/2 | Music | Big Boat | Big boat song | big_boat_theme |
 | Scene 3/3.2 | Music | Small Boat | Small boat song | small_boat_theme |
