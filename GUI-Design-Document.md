@@ -20,3 +20,7 @@
 ### Battle Screen
 ### Pause Screen
 ### Win/Lose Screen
+
+
+***
+Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
