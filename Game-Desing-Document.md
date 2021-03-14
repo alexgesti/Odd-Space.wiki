@@ -403,14 +403,19 @@ Once inside the dungeon the player must find out how to open the main 2 doors, t
 
 ## Scene 8.2 - Dungeon: Level 2
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_1.png)
-
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_2.png)
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_3.png)
 
 
-To open the secret door the player must interact with the levers to form a star shape
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_2.png)
+
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_1.png)
+
+
+
+A secret door can be unlocked if the player interacts with the levers to form a star shape.
+
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/scene_8_2_4.png)
 
