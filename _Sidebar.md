@@ -45,10 +45,7 @@
 
 8. [QA Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow)
 
-   - [Workflows](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#workflows)
-     - [Preproduction](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#preproduction)
-     - [Alpha](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#alpha)
-     - [Beta](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#beta)
+   - [Workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#workflows)
    - [Software](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#software)
    - [Milestone delivery protocol](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#milestone-delivery-protocol)
    - [Bug properties](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#bug-properties)
