@@ -318,7 +318,13 @@ With a bast experience on the field he can barelly fight anymore so he focuses o
 
 ## Stats
 
-
+|  Character  | LV | Heal (HP) | Attack (ATK) | Defense (DEF) | Spell (SPL) | Speed (SPD) | Agility (AGL) | Luck (LCK) |
+| :---------: | :-: | :-------: | :----------: | :-----------: | :---------: | :---------: | :-----------: | :--------: |
+| Standard pirates | 1 | 15 | 4 | 4 | 1 | 3 | 3 | 1 |
+| Mutant rat | 3 | 45 | 30 | 12 | 3 | 18 | 21 | 9 |
+| Giant bat | 4 | 60 | 20 | 24 | 40 | 32 | 16 | 12 |
+| Drunk customer | 2 | 40 | 14 | 4 | 2 | 4 | 2 | 6 | 
+| Captain Rat-eye | 7 | 175 | 105 | 56 | 14 | 84 | 98 | 42 | 
 
 ## Abilities
 
