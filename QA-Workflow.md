@@ -21,16 +21,21 @@ There are 2 different workflows that we will use during production of the game i
 7. Define work and individual tasks for the following week.
 8. Record everything on the [Record of the meetings](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#record-of-the-meetings).
 
+![Sprint workflow](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/sprint_workflow.png)
+
 ### ***QA session***
 
 Dates of these seasions are specified in the [General calendar 0f work](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#general-calendar-of-work)
 
 1. Create playtesting document.
 2. Brief explanation of the game so far.
+3. Previous questionnaire to see the type of player
 3. Play the game, analizing every step the tester makes.
 4. Complete the playtesting document.
 5. Share the results with the team.
 6. Talk about them on the next sprint.
+
+![QA workflow](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/qa_workflow.png)
 
 # Software
 
@@ -149,14 +154,14 @@ As said before, we are using github issues to repor bugs. The following is a tem
 
 ![Issue template](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/bug_report_template.PNG)
 
-  - Bug name: a short name for the bug that makes it easy to understand what it is about.
-  - Expected result: how it should behave
-  - Actual result: how it's actually behaving
-  - Type: category of the bug. What aspect of the game does it afects?
-  - Frequency: how much does it happen?
-  - Reproduce the bug: a step by step guide on hoy to make the bug appear.
-  - Assignees: the people assigned to solve it.
-  - Labels: define the state of the bug. There are 3 states:
+  - **Bug name**: a short name for the bug that makes it easy to understand what it is about.
+  - **Expected result**: how it should behave
+  - **Actual result**: how it's actually behaving
+  - **Type**: category of the bug. What aspect of the game does it afects?
+  - **Frequency**: how much does it happen?
+  - **Reproduce the bug**: a step by step guide on hoy to make the bug appear.
+  - **Assignees**: the people assigned to solve it.
+  - **Labels**: define the state of the bug. There are 3 states:
 
 ![Labels](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/labels.PNG)
 
