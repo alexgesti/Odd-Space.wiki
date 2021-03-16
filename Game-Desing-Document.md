@@ -1,5 +1,5 @@
 # Index
-- [Game pilars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#game-pilars-diagram)
+- [Game pillars diagram](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#game-pilars-diagram)
 - [Narrative structure](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#narrative-structure)
   - [Story](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#story)
 - [The game's controls](https://github.com/alexgesti/PROYECTO-2/wiki/Game-Desing-Document#the-games-controls)
@@ -19,8 +19,8 @@
 
 ***
 
-# Game pilars diagram
-![Game Pilars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/game_pilars.png)
+# Game pillars diagram
+![Game Pillars](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GDD/game_pilars.png)
 > Diagram of the game pillars that we base our project on, with three characteristics of each one.
 
 # Narrative structure
