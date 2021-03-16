@@ -14,7 +14,7 @@
 
 
 # Introduction
-The technical design document we specify the technical guidelines and procedures of our project.
+The technical design document will specify the technical guidelines and procedures of our project.
 
 - Code Editor: [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/es/)
 - Programming Language: C, C++, XML
@@ -27,11 +27,11 @@ The technical design document we specify the technical guidelines and procedures
 Odd Space is an RPG with a top down view, where our protagonist has to go through some adventures in which he will face off some enemies in turn based combat, and make friends through them.
 
 ## Development Team
-- Lead: [Alex Gesti](https://github.com/alexgesti)
+- Leader: [Alex Gesti](https://github.com/alexgesti)
 - Manager: [Denis Deconinck](https://github.com/Denisdrk6)
 - Designer: [Pol Pallarés](https://github.com/Zeta115)
-- Artist: [Carles Garriga](https://github.com/FireAlfa), [Alex Gesti](https://github.com/alexgesti)
-- Programmer: [Òscar Canales](https://github.com/Osvak), [Raul Cano](https://github.com/ercanon), [Carles Garriga](https://github.com/FireAlfa), [Pol Pallarés](https://github.com/Zeta115)
+- Artists: [Carles Garriga](https://github.com/FireAlfa), [Alex Gesti](https://github.com/alexgesti)
+- Programmers: [Òscar Canales](https://github.com/Osvak), [Raul Cano](https://github.com/ercanon), [Carles Garriga](https://github.com/FireAlfa), [Pol Pallarés](https://github.com/Zeta115)
 
 # Technical Goals
 - #### Top-Down Tile maps
@@ -46,14 +46,14 @@ Odd Space is an RPG with a top down view, where our protagonist has to go throug
 - #### Inventory System
 - #### Scripted Battles
 - #### Random Encounters
-  To ensure that anyone can enjoy Odd Space, without being too difficult, we had the idea of having random encounters in specific locations so the player can grind levels if they can not progress in the game properly. It also solves the problem of players going straight forward to finish the game, creating an artificial obstacle in the path. This is the logic behind the loop of this type of combats:
+  To ensure that anyone can enjoy Odd Space, without it being too difficult, we had the idea of having random encounters in specific locations so that the player can grind levels if they can not progress through the game properly. It also solves the problem of players going straight forward to finish the game, creating an artificial obstacle in the path. This is the logic behind the loop of this type of combats:
 
 
 ![Random Encounters](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/TDD/RNG_encounters.png)
 
 
 - #### Artificial Intelligence
-For the enemies we developed a basic AI loop depending on their health
+For the enemies we developed a basic AI loop depending on their health:
 
 ![AI](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/TDD/enem_%20ai.png)
 
@@ -118,24 +118,24 @@ Folders use Camel case and files use Snake case.
 ### Code Editor
  - [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/es/)
     - Owner: Microsoft
-    - Explanation of use: coding and creation of the project.
+    - Explanation of use: coding and creation of the project
     - File type: .sln, .dll, .lib, .c, .cpp, .h, .exe, ...
 
  - [Beyond Compare](https://www.scootersoftware.com/)
     - Owner: Scooter Software
-    - Explanation of use: compare various folders or code files.
+    - Explanation of use: compare various folders or code files
     - File type: NONE
 
  ### Repository Platform
  - [GitHub](https://github.com/)
     - Owner: Microsoft
-    - Explanation of use: project organization, working platform and repository management.
+    - Explanation of use: project organization, working platform and repository management
     - File type: NONE
 
  ### Map Editor
  - [Tiled](https://www.mapeditor.org/)
     - Owner: Thorbjørn Lindeije
-    - Explanation of use: map creation and edition.
+    - Explanation of use: map creation and edition
     - File type: .tmx, .xml
 
  ### Sprite Editor
@@ -147,25 +147,27 @@ Folders use Camel case and files use Snake case.
  ### Audio Editor
  - [rFXGen](https://raylibtech.itch.io/rfxgen)
     - Owner: Raylib Technologies
-    - Explanation of use: creation of randomly generated fx.
+    - Explanation of use: creation of randomly generated FX
     - File type: .wav
 
  - [Adobe Audition CC 2019](https://www.adobe.com/es/products/audition.html)
     - Owner: Adobe Creative Cloud
-    - Explanation of use: creation and modification of audio files.
+    - Explanation of use: creation and modification of audio files
     - File type: .ogg, .wav
 
 ### Organization
 - [HacknPlan](https://hacknplan.com/)
     - Owner: Christian Estévez López
-    - Explanation of use: organize tasks individually with full detailed information.
-    - File type: NONE# External Libraries
+    - Explanation of use: organize tasks individually with fully detailed information
+    - File type: NONE
+
+# External Libraries
  - [Simple DirectMedia Layer](https://www.libsdl.org/)
  - [Electronic Arts Standard Template Library](https://github.com/electronicarts/EASTL)
  - [pugixml](https://pugixml.org/)
 
 # Performance Budget
-The game must not use more than 256 Mb of RAM and run at constant 60fps at a resolution of 1280x720px. This performance should be achieved by the Hardware Baseline.
+The game must not use more than 256 MB of RAM and run at constant 60fps at a resolution of 1280x720px. This performance should be achieved by the Hardware Baseline.
 
 ## Hardware Baseline
 Odd Space is PC exclusive at the moment.
