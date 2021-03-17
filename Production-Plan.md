@@ -19,6 +19,8 @@
   - [Art](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#art)
   - [Programming](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#programming)
 
+***
+
 # **General Calendar of Work**
 
 A general calendar that shows every important event in the development process. It includes deadlines, meetings and any major occurrence along the making of the project.
