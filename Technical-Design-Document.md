@@ -12,6 +12,7 @@
 - [Build Delivery Method](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#build-delivery-method)
 - [Version List](https://github.com/alexgesti/PROYECTO-2/wiki/Technical-Design-Document#version-list)
 
+***
 
 # Introduction
 The technical design document will specify the technical guidelines and procedures of our project.
