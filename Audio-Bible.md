@@ -10,7 +10,7 @@
   - [Music](https://github.com/alexgesti/PROYECTO-2/wiki/Audio-Bible#music-1)
 
 # Introduction
-Odd Space uses sound effects and music form the [Fresh Start Game Dev Assets Bundle](https://es.humblebundle.com/software/fresh-start-game-dev-assets-software) in [Humble Bundle](https://es.humblebundle.com/)
+Odd Space uses sound effects and music from the [Fresh Start Game Dev Assets Bundle](https://es.humblebundle.com/software/fresh-start-game-dev-assets-software) in [Humble Bundle](https://es.humblebundle.com/).
 # Audio Style
 The audios used are 8-bit style. The music is based on sea shanties and futuristic songs. 
 Some instruments of the music are the ones old sailors used, like accordions, hurdy gurdies, drums, etc; and futuristic instruments like theremin and synthesizers. 
