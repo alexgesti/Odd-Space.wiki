@@ -10,11 +10,13 @@
   - [Narrative Screen](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#narrative-screen)
 - [References](https://github.com/alexgesti/PROYECTO-2/wiki/GUI-Design-Document#references)
 
+***
+
 # Introduction
 
 In this page you will find any information needed for all the UI elements in our game, ambientation-wise we liked the space/pirates theme as explained in the GDD Narrative Structure and the pixel art style.
 
-We thought of keeping the UI elements as clear as posible so that any player could find it easy to navigate between menus and options. Every element in any UI screen is as self explanatory as it could be so that the players dont have to think and the transicions are as fluid as posible and everything is connected.
+We thought of keeping the UI elements as clear as possible so that any player could find it easy to navigate between menus and options. Every element in any UI screen is as self explanatory as it could be so that the players don't have to think and the transitions are as fluid as possible and everything is connected.
 
 
 # User Interface
@@ -50,21 +52,22 @@ As well as showing the controls for both gamepad and keyboard configurations.
 
 ## Credits Screen
 
-- The credits screen shows the team members, their roles and a personal quote from each of them.
+The credits screen shows the team members, their roles and a personal quote from each of them.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/credits_ui.png)
 
 ## Battle Screen
 
-- In the battle screen you can see your character's turn posible actions in the upper left.
-- In the upper right section you can acces all the special skills the character has learned.
+In the battle screen you can:
+- See your character's possible actions for this turn in the upper left.
+- In the upper right section you can access all the special skills the character has learned.
 - In the bottom of the screen you can see the team's Health Points and Special Points.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/combat_ui.png)
 
 ## Pause Screen
 
-- From the pause screen you can:
+From the pause screen you can:
 - Resume your game
 - Load from the last save file
 - Enter the settings menu
@@ -74,23 +77,23 @@ As well as showing the controls for both gamepad and keyboard configurations.
 
 ## Win/Lose Screen
 
-- The win screen appears at the end of your adventure. It lets you decide if you want to start the game, keeping your level and items previously aquired or exit to the main title.
+- The win screen appears at the end of your adventure. It lets you decide if you want to start the game, keeping your level and items previously acquired or exit to the main title.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/win_screen_ui.png)
 
-- The game over screen trigers upon team's defeat, it lets you retry from the last saved file or leave to the main menu.
+- The game over screen triggers upon the team's defeat, it lets you retry from the last saved file or leave to the main menu.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/lose_screen_ui.png)
 
-## Narrative screen
+## Narrative Screen
 
-- This screen shows up in within the cutscenes and any written dialog will be shown below.
+- This screen shows up during the cutscenes and any written dialog will be shown below.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/narrative_ui.png)
 
 # References
 
-As for the references we based our UIs on some clasic RPG games such as Final Fantasy VII, Mother and Dragon quest.
+As for the references we based our UIs on some classic RPG games such as Final Fantasy VII, Mother and Dragon quest.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/refence_1.jpg)
 
