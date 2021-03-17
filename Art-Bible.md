@@ -112,7 +112,7 @@ The Head Chef we encounter in the first Scene has to appear like a working man, 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/head_cheff_palette.png)
 
 ## Old Captain
-This character has dark tones in his clothes and has a white (or blonde) beard, he has a pink skin typical of the classical drunk men skin.
+This character has dark tones in his clothes and has a white (or blonde) beard, he has a pink skin typical of the classical drunk men's skin.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/old_captain_palette_1.png)
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/old_captain_palette_2.png)
 
@@ -125,7 +125,7 @@ The bat will be the first enemy we find in the wild, we will give them bright co
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/bat_palette.png)
 
 ## Rat
-The small rats will be a smaller enemy in a space where we will also find a boss, that's why we keep the colors simple with minor red touches.
+The small rats will be a weak enemy in a space where we will also find a boss, that's why we keep the colors simple with minor red touches.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/colorPalettes/rat_palette.png)
 
 ## Giant Rat Boss
@@ -142,7 +142,7 @@ This rusty ship will have used metal and rusty tones, along with dirty green.
 
 # Character Design
 ## Main Character
-The main character is a young adult that has a carefree personality, he is also witty and tries to make things go his way, although he is always shocked by the minor weird things that happen. He weilds an amazing spatula to attack his enemies as he is only a kitchen boy aspiring to be a pirate.
+The main character is a young adult that has a carefree personality, he is also witty and tries to make things go his way, although he is always shocked by the minor weird things that happen. He wields an amazing spatula to attack his enemies as he is only a kitchen boy aspiring to be a pirate.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/characterDesign/main_character_mood_board.png)
 
 ## Old Captain
@@ -150,14 +150,14 @@ He is a crazy man with crazy ideas and even crazier drinking. He looks like a gr
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/characterDesign/old_captain_mood_board.png)
 
 ## Rat enemies
-The rats are the classic enemies that will annoy you. They look like they've fought a lot, maybe even between themselves, that's why the're scarred. Their leader will be a much bigger rat with a scar on it's eye.
+The rats are the classic enemies that will annoy you. They look like they've fought a lot, maybe even between themselves, that's why they're scarred. Their leader will be a much bigger rat with a scar on it's eye.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/characterDesign/giant_rat_mood_board.png)
 
 
 # Environment Design
 ## Mood Boards
 ### Ships
-The ships will have a bit of a steampunk style and draws inspiration from the Treasure Planet ship. Depending on the quality of the ship, they'll be more or less futuristic and have different levels of cleanliness.
+The ships will have a bit of a steampunk style and draw inspiration from the Treasure Planet ship. Depending on the quality of the ship, they'll be more or less futuristic and have different levels of cleanliness.
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/artBible/environment/ships_mood_board.png)
 
 ### Space Bar
