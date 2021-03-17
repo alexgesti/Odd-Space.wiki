@@ -14,16 +14,17 @@
     - [Internal Quality Assurance](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#internal-quality-assurance)
     - [External Quality Assurance](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow#external-quality-assurance)
 
+***
 
 # Workflow
 
-There are 2 different workflows that we will use during production of the game in preproduction, alpha and beta stages:
+There are 2 different workflows that we will use during production of the game in pre-production, alpha and beta stages:
 
 ### ***Sprint workflow***
 
 1. Presentation of what has been done that week by each team member.
 2. Compare that to what was planned to do during that week.
-3. Analize problems that have appeared and how those have affected to complete the tasks.
+3. Analize problems that have appeared and how those have affected the completion of tasks.
 4. Propose solutions for said problems and tag them on a high priority rank for the following week.
 5. Mark important bugs on github issues with as much information as possible.
 6. Advices on how to correct the bugs.
@@ -32,17 +33,17 @@ There are 2 different workflows that we will use during production of the game i
 
 ![Sprint workflow](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/sprint_workflow.png)
 
-### ***QA session***
+### ***QA Session***
 
-Dates of these seasions are specified in the [General calendar of work](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#general-calendar-of-work)
+Dates of these sessions are specified in the [General calendar of work](https://github.com/alexgesti/PROYECTO-2/wiki/Production-Plan#general-calendar-of-work)
 
-1. Create playtesting document.
+1. Create a playtesting document.
 2. Brief explanation of the game so far.
 3. Previous questionnaire to see the type of player
-3. Play the game, analizing every step the tester makes.
-4. Complete the playtesting document.
-5. Share the results with the team.
-6. Talk about them on the next sprint.
+4. Play the game, analyzing every step the tester makes.
+5. Complete the playtesting document.
+6. Share the results with the team.
+7. Talk about them in the next sprint.
 
 ![QA workflow](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/qa_workflow.png)
 
@@ -96,19 +97,19 @@ Dates of these seasions are specified in the [General calendar of work](https://
 
 # Milestone delivery protocol
 
-In order to organize the development of the project, our team has two different tipes of milestones: internal and external ones.
+In order to organize the development of the project, our team has two different types of milestones: internal and external ones.
 
-Internal milestones refers to weekly objectives that we try to achive in order to create the game at the correct pace so we have to crunch as little as possible.
+Internal milestones refers to weekly objectives that we try to achieve in order to create the game at the correct pace so we have to crunch as little as possible.
 
 External ones are those set by the university calendar. There are 4: concept discovery, vertical slice, alpha and gold, but we are centering the delivery protocol only for the last 3.
 
 ## Internal milestone
 
-Each week, on saturdays, the team gets reunited to do a sprint meeting. In these, each member will expose the work they have done during the week, and that information will be processed to check if the weekly objectives have been fulfilled.
+Each week, on Saturdays, the team gets reunited to do a sprint meeting. In these, each member will expose the work they have done during the week, and that information will be processed to check if the weekly objectives have been fulfilled.
 
 After that, new objectives for the following week will be set.
 
-You can see the sprint process in more detail in the [sprint workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#sprint-workflow)
+You can see the sprint process in more detail in the [sprint workflow](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow/#sprint-workflow).
 
 ## External milestone
 
@@ -116,7 +117,7 @@ For the external milestones, our team will conduct 2 QA sessions (friday and sat
 
 The following week, the one with the milestone deadline, will be dedicated to solve the various issues found in the QA sessions and on saturday, a sprint meeting will be done to check if everything is fixed.
 
-The external milestones that are stablished as of 14/03/2021 are:
+The external milestones that are established as of 14/03/2021 are:
 
 ### Vertical slice
 
@@ -154,21 +155,21 @@ A bug, frequently has the following properties:
 
   - Type: defines a category for the bug. It could be a UI bug, a memory leak or a mechanic related one to name a few.
   - Frequency: how often the bug happens.
-  - Step by step of how to reproduce it: is very important to explain this property in detail as it can be key on solving the problem.
+  - Step by step of how to reproduce it: is very important to explain this property in detail as it can be key in solving the problem.
   - State: what's the bug current state. Is it fixed? been worked on? solved?
 
 ### Issue template
 
-As said before, we are using github issues to repor bugs. The following is a template showing how we are going to manage these:
+As said before, we are using github issues to report bugs. The following is a template showing how we are going to manage these:
 
 ![Issue template](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/QA/bug_report_template.PNG)
 
   - **Bug name**: a short name for the bug that makes it easy to understand what it is about.
   - **Expected result**: how it should behave
   - **Actual result**: how it's actually behaving
-  - **Type**: category of the bug. What aspect of the game does it afects?
+  - **Type**: category of the bug. What aspect of the game does it affect?
   - **Frequency**: how much does it happen?
-  - **Reproduce the bug**: a step by step guide on hoy to make the bug appear.
+  - **Reproduce the bug**: a step by step guide on how to make the bug appear.
   - **Assignees**: the people assigned to solve it.
   - **Labels**: define the state of the bug. There are 3 states:
 
@@ -178,25 +179,25 @@ As said before, we are using github issues to repor bugs. The following is a tem
 
 ## Internal Quality Assurance
 
-As told above, a week before from the delivery of the final product, we will make a testing build to begin on the QA sessions. 
+As told above, a week before the delivery of the final product, we will make a testing build to begin on the QA sessions. 
 
 Finishing the last *sprint meet* on Saturday, the team will create a build for *Internal QA session* on Friday and Saturday. 
 
-That build will have the current part of the game working, in case it dosen't work, the lead ammong the teammates will erase that part of the code doing the bug or crash and then release a build. Later the lead will upload an issue with the problem and spicification on how to repair that bug.
+That build will have the current part of the game working, in case it doesn't work, the lead along with the teammates will erase that part of the code doing the bug or crash and then release a build. Later the lead will upload an issue with the problem and specification on how to repair that bug.
 
 On Friday, 3 teammates, usually 1 coding, 1 designer and lead, will be performing *Internal QA sessions* 3 times during the day with 3 hours of playtesting. 
 If the lead sees that there is a major bug, the whole team will come to test the game and report the issue, but for minor bugs, they will be reported for later and then, talk with the teammates about that. 
 
-The objective of these sessions is to check if the features implemented work as expected and then try to find as many bugs as possible. When the session is finished, the lead will be checking the issues reported and begin to analize them and communicate to the teammates.
+The objective of these sessions is to check if the features implemented work as expected and then try to find as many bugs as possible. When the session is finished, the lead will be checking the issues reported and begin to analyze them and communicate to the teammates.
 
 ## External Quality Assurance
 
 Finishing the last *Internal QA session* on Friday, the team will prepare some questions for the externals testers.
 
 On Saturday, 2 teammates, usually 1 designer and the lead, will be performing *External QA sessions* with 3 different testers during a period of 2-3 hours. 
-If the testers see that there is a major bug, the lead will be communicated inmediatly and then the whole team will be informed about the issue, but for minor bugs, they will be reported for later and then, talk with the teammates about that.
+If the testers see that there is a major bug, the lead will be communicated immediatly and then the whole team will be informed about the issue, but for minor bugs, they will be reported for later and then, talk with the teammates about that.
 
-The objective of these sessions is to check if the features implemented work as expected and then try to find as many bugs as possible. When the session is finished, the lead will be checking the issues reported and begin to analize them and communicate to the teammates.
+The objective of these sessions is to check if the features implemented work as expected and then try to find as many bugs as possible. When the session is finished, the lead will be checking the issues reported and begin to analyze them and communicate to the teammates.
 
 ***
 Go [Up](https://github.com/alexgesti/PROYECTO-2/wiki/QA-Workflow) or return [Home](https://github.com/alexgesti/PROYECTO-2/wiki)
