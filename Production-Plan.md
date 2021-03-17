@@ -285,7 +285,30 @@ A record of every sprint and meeting that takes place within the team.
 
     - Define initial tasks for Vertical Slice delivery
 
-<br/><br/>
+<br/>
+
+### ***Meeting 08 - Changes***
+- Date: 17/03/2021
+
+- Outcome:
+
+  - Change BATTLE UI, MENU UI.
+
+  - Make a list with all the SUBMENUS will have the MENU.
+
+- TODO:
+
+  - Make sketch in clean.
+
+- Next meeting:
+
+  - Type: sprint
+
+  - Date: 20/03/2021
+
+  - Expected outcome: Vertical Slice organitation and set the week work.
+
+<br/>
 
 # Average Estimation Deviation
 
