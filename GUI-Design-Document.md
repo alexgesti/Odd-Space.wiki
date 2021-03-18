@@ -68,10 +68,8 @@ In the battle screen you can:
 ## Pause Screen
 
 From the pause screen you can:
-- Resume your game
-- Load from the last save file
-- Enter the settings menu
-- Go back to the game's main title screen
+- Navigate through diferent menus such as Items, Skills, Equipment, Settings and the Save/Load game functionality
+- See you character's state (current HP,SP and Exp required to level up)
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/pause_ui.png)
 
