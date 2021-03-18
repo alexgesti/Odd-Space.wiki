@@ -27,28 +27,13 @@ This is the main menu of our game from here you can:
 
 - Start a new game
 - Continue from last save file
-- Open the options menu
+- Open the settings menu
 - Show the credits screen 
 - Exit the game
 
 The menu also shows an animation of your current ship if the options screen is disabled and you are in the game's title screen.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/main_menu_ui.png)
-
-
-## Settings Screen
-
-From the options menu you can:
-
-- Adjust the volume of the music 
-- Adjust the volume of the sound effects in the game
-- Enable fullscreen mode
-- Enable the Vsync feature
-- Enable the gamepad configuration 
-
-As well as showing the controls for both gamepad and keyboard configurations.
-
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/settings_menu_ui.png)
 
 ## Credits Screen
 
@@ -72,6 +57,26 @@ From the pause screen you can:
 - See you character's state (current HP,SP and Exp required to level up)
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/pause_ui.png)
+
+## Items Screen
+
+## Skills Screen
+
+## Equipment Screen
+
+## Settings Screen
+
+From the settings menu you can:
+
+- Adjust the volume of the music 
+- Adjust the volume of the sound effects in the game
+- Enable fullscreen mode
+- Enable the Vsync feature
+- Enable the gamepad configuration 
+
+As well as showing and changing the controls for both gamepad and keyboard configurations.
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/settings_menu_ui.png)
 
 ## Win/Lose Screen
 
