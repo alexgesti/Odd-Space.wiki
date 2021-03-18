@@ -59,9 +59,9 @@ The credits screen shows the team members, their roles and a personal quote from
 ## Battle Screen
 
 In the battle screen you can:
-- See your character's possible actions for this turn in the upper left.
-- In the upper right section you can access all the special skills the character has learned.
-- In the bottom of the screen you can see the team's Health Points and Special Points.
+- See your character's possible actions for this turn in the bottom left.
+- In the bottom right section you can access all the special skills the character has learned.
+- In the mid left of the screen you can see the team's Health Points, Special Points and who's turn is it.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/combat_ui.png)
 
