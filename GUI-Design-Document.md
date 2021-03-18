@@ -72,9 +72,7 @@ From the settings menu you can:
 - Adjust the volume of the sound effects in the game
 - Enable fullscreen mode
 - Enable the Vsync feature
-- Enable the gamepad configuration 
-
-As well as showing and changing the controls for both gamepad and keyboard configurations.
+- Show and change the controls for both gamepad and keyboard configurations.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/settings_menu_ui.png)
 
