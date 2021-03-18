@@ -60,9 +60,14 @@ From the pause screen you can:
 
 ## Items Screen
 
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/items_ui.png)
+
 ## Skills Screen
 
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/skills_ui.png)
+
 ## Equipment Screen
+
 
 ## Settings Screen
 
