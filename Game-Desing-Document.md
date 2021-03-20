@@ -387,8 +387,8 @@ These are the items that you can find and/or buy in your adventure.
 | Large raw meat | A large piece of raw meat. | + 50% HP |
 | Cooked plate | Some well cooked buffalo meat. | + 25% HP all team |
 | Elaborated plate | A nice plate of buffalo meat with roquefort cheese to boost the flavor. | + 50% HP all team |
-| 500ml beer | A nice bottle of standard beer. | + 25% SP |
-| 1L beer | A nice bottle of standard beer. | + 50% SP |
+| Pint | A nice glass of standard beer. It doesn't look really strong. | + 25% SP |
+| Jug | A nice jug of standard beer. It can satiate a pirate. | + 50% SP |
 | Ultra strong ron | The strongest ron one could find, strong enough to revive the dead. | Revives a fallen ally & + 50% HP |
 
 # Quests and puzzles solved
