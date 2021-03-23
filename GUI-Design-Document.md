@@ -93,7 +93,7 @@ From the settings menu you can:
 - You can find this screen inside the settings menu.
 - Here you can see and change all of the game's controls as well as see an image of the preset.
 
-![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/keyboard.png)
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/keyboard_ui.png)
 
 
 ## Win/Lose Screen
