@@ -60,13 +60,19 @@ From the pause screen you can:
 
 ## Items Screen
 
+- For the items screen you can see all your consumable items in one window while the rest go to the non consumable items, you can also see a short description of the object as weel as its effects on your team.
+
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/items_ui.png)
 
 ## Skills Screen
 
+- From the Skills screen you can see your character's HP and SP left as well as use the healing skills you may have learned.
+
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/skills_ui.png)
 
 ## Equipment Screen
+
+- In the equipment screen you can see all of your team's stats and how your equiped weapon affects them as well as changing weapons if you have unlocked them.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/equipment_ui.png)
 
