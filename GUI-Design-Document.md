@@ -68,6 +68,7 @@ From the pause screen you can:
 
 ## Equipment Screen
 
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/equipment_ui.png)
 
 ## Settings Screen
 
@@ -80,6 +81,14 @@ From the settings menu you can:
 - Show and change the controls for both gamepad and keyboard configurations.
 
 ![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/settings_menu_ui.png)
+
+### Keyboard and gamepad controls
+
+- You can find this screen inside the settings menu.
+- Here you can see and change all of the game's controls as well as see an image of the preset.
+
+![](https://github.com/alexgesti/PROYECTO-2/blob/main/docs/wikiResources/GUI/keyboard.png)
+
 
 ## Win/Lose Screen
 
