@@ -310,6 +310,58 @@ A record of every sprint and meeting that takes place within the team.
 
 <br/>
 
+### ***Meeting 09 - Sprint***
+- Date: 20/03/2021
+
+- Outcome:
+
+  - Checked Assignment 1 requirements
+
+  - Defined tasks for the first week
+
+- TODO:
+
+  - 
+
+- Next meeting:
+
+  - Type: sprint
+
+  - Date: 28/03/2021
+
+  - Expected outcome: Overview of current status of the project & set new tasks.
+
+### ***Meeting 10 - Sprint***
+- Date: 28/03/2021
+
+- Outcome:
+
+  - Week 2 presentation
+
+  - Discussed how to code the 2 player feature
+
+  - Redo maps on Tiled
+
+  - Name the different characters
+
+  - Discussed combat system and it's implementation
+
+  - HacknPlan organization
+
+- TODO:
+
+  - 
+
+- Next meeting:
+
+  - Type: sprint
+
+  - Date: 03/04/2021
+
+  - Expected outcome: Overview of current status of the project & set new tasks.
+
+<br/>
+
 # Average Estimation Deviation
 
 In order to log how much time we spend developing the game we will use Hack'n Plan. This website lets you indicate the estimated cost of each task (in time) and keep track of how much has already been done.
