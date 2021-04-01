@@ -282,7 +282,7 @@ With a vast experience on the field, he can barely fight anymore so he focuses o
 | Spatula-boomerang | Area of effect damage dealing skill, deals light damage to all enemies. | 4 SP | LV 4 |
 | Light recovery | The user heals himself for 10% of his max HP. | 3 SP | LV 4 |
 | Steal | Heavy damage to a single target from afar with a chance to steal an item. | 8 SP | LV 7 |
-| Triple spatula | Heavy damage to a maximum of 3 enemies but it deals damage to self. | 10 SP & - 10% HP | LV 9 |
+| Triple spatula | Heavy damage to a maximum of 3 enemies but it deals damage to itself. | 10 SP & - 10% HP | LV 9 |
 
 ### Old Captain
 
