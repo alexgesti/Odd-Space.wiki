@@ -331,6 +331,8 @@ A record of every sprint and meeting that takes place within the team.
 
   - Expected outcome: Overview of current status of the project & set new tasks.
 
+<br/>
+
 ### ***Meeting 10 - Sprint***
 - Date: 28/03/2021
 
@@ -358,7 +360,59 @@ A record of every sprint and meeting that takes place within the team.
 
   - Date: 03/04/2021
 
-  - Expected outcome: Overview of current status of the project & set new tasks.
+  - Expected outcome: .
+
+<br/>
+
+### ***Meeting 11 - Sprint***
+- Date: 03/04/2021
+
+- Outcome:
+
+  - Week 3 presentation
+
+  - 
+
+- TODO:
+
+  - 
+
+- Next meeting:
+
+  - Type: sprint
+
+  - Date: 11/04/2021
+
+  - Expected outcome: 
+
+<br/>
+
+### ***Meeting 12 - Sprint***
+- Date: 11/04/2021
+
+- Outcome:
+
+  - Week 4 presentation
+
+  - Overview on project status
+
+  - What's left to do for assignment 2
+
+  - New tasks
+
+  - Anonymous feedback for every team member using google forms
+
+- TODO:
+
+  - Finish all pending tasks for asignment 2
+
+- Next meeting:
+
+  - Type: sprint
+
+  - Date: 15/04/2021
+
+  - Expected outcome: Test game and make last changes.
 
 <br/>
 
