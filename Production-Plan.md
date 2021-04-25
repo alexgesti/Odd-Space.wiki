@@ -410,9 +410,38 @@ A record of every sprint and meeting that takes place within the team.
 
   - Type: sprint
 
-  - Date: 15/04/2021
+  - Date: 13/04/2021
 
   - Expected outcome: Test game and make last changes.
+
+<br/>
+
+### ***Meeting 13 - Sprint***
+- Date: 25/04/2021
+
+- Outcome:
+
+  - Things to change from previous release
+
+  - Week 5, 6 & 7 presentation
+
+  - New things that have to be added to the game
+
+  - Dsicuss the implementation of some features of the game
+
+  - New tasks
+
+- TODO:
+
+  - Week 5 tasks
+
+- Next meeting:
+
+  - Type: sprint
+
+  - Date: 01-02/05/2021
+
+  - Expected outcome: Check status of development and start week 6 tasks.
 
 <br/>
 
